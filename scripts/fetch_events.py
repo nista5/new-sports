@@ -8,10 +8,19 @@ import datetime
 import urllib.request
 import urllib.error
 
-API_URL     = "https://www.livexo.fun/api/public/tonight-events"
-OUTPUT_FILE = "tonight-events.json"
-RETRIES     = 3
-TIMEOUT     = 30  # seconds
+API_URL      = "https://www.livexo.fun/api/public/tonight-events"
+OUTPUT_FILE  = "tonight-events.json"
+SUMMARY_FILE = "summary.json"
+RETRIES      = 3
+TIMEOUT      = 30  # seconds
+
+
+# ---------- helpers ----------
+
+def now_utc_iso() -> str:
+    """UTC timestamp, compatible with Python 3.7+."""
+    return datetime.datetime.now(datetime.timezone.utc) \
+                   .isoformat().replace("+00:00", "Z")
 
 
 # ---------- fetching ----------
@@ -54,7 +63,6 @@ def validate(data: dict) -> None:
 # ---------- stats ----------
 
 def by_sport(events: list) -> dict:
-    """Group event count by sport."""
     out = {}
     for e in events:
         sport = e.get("sport", "Unknown")
@@ -63,7 +71,6 @@ def by_sport(events: list) -> dict:
 
 
 def events_without_sources(events: list) -> list:
-    """Return titles of events with no sources or empty streamURL."""
     bad = []
     for e in events:
         sources = e.get("sources") or []
@@ -73,54 +80,66 @@ def events_without_sources(events: list) -> list:
     return bad
 
 
-def print_stats(data: dict) -> None:
+def build_summary(data: dict) -> dict:
     live     = data.get("live", [])
     upcoming = data.get("upcoming", [])
     recent   = data.get("recent", [])
     total    = len(live) + len(upcoming) + len(recent)
 
+    return {
+        "fetchedAt":     now_utc_iso(),
+        "source":        API_URL,
+        "live":          len(live),
+        "upcoming":      len(upcoming),
+        "recent":        len(recent),
+        "total":         total,
+        "liveBySport":     by_sport(live),
+        "upcomingBySport": by_sport(upcoming),
+        "liveWithoutStream": events_without_sources(live),
+        "apiCounts": {
+            "count":         data.get("count"),
+            "liveCount":     data.get("liveCount"),
+            "upcomingCount": data.get("upcomingCount"),
+            "recentCount":   data.get("recentCount"),
+        },
+    }
+
+
+def print_stats(summary: dict) -> None:
     print("\n" + "=" * 46)
     print("📊 EVENT SUMMARY (actual array counts)")
     print("=" * 46)
-    print(f"🔴 LIVE      : {len(live)}")
-    print(f"🟡 UPCOMING  : {len(upcoming)}")
-    print(f"⚪ RECENT    : {len(recent)}")
-    print(f"📦 TOTAL     : {total}")
+    print(f"🔴 LIVE      : {summary['live']}")
+    print(f"🟡 UPCOMING  : {summary['upcoming']}")
+    print(f"⚪ RECENT    : {summary['recent']}")
+    print(f"📦 TOTAL     : {summary['total']}")
     print("=" * 46)
 
-    # API-র দাবি vs আসল সংখ্যা
-    api_claims = {
-        "liveCount":     data.get("liveCount"),
-        "upcomingCount": data.get("upcomingCount"),
-        "recentCount":   data.get("recentCount"),
-        "count":         data.get("count"),
-    }
+    api = summary["apiCounts"]
     actual = {
-        "liveCount":     len(live),
-        "upcomingCount": len(upcoming),
-        "recentCount":   len(recent),
-        "count":         total,
+        "count":         summary["total"],
+        "liveCount":     summary["live"],
+        "upcomingCount": summary["upcoming"],
+        "recentCount":   summary["recent"],
     }
-    if api_claims != actual:
+    if api != actual:
         print("\n⚠️ API-declared counts differ from actual:")
-        for k in api_claims:
-            if api_claims[k] != actual[k]:
-                print(f"   {k:14}: API={api_claims[k]}  actual={actual[k]}")
+        for k in api:
+            if api[k] != actual[k]:
+                print(f"   {k:14}: API={api[k]}  actual={actual[k]}")
 
-    # sport breakdown
     print("\n📌 LIVE by sport:")
-    for s, n in by_sport(live).items():
+    for s, n in summary["liveBySport"].items():
         print(f"   {s:12} : {n}")
 
     print("\n📌 UPCOMING by sport:")
-    for s, n in by_sport(upcoming).items():
+    for s, n in summary["upcomingBySport"].items():
         print(f"   {s:12} : {n}")
 
-    # missing streams
-    bad_live = events_without_sources(live)
-    if bad_live:
-        print(f"\n⚠️ LIVE events with no usable streamURL: {len(bad_live)}")
-        for t in bad_live:
+    if summary["liveWithoutStream"]:
+        print(f"\n⚠️ LIVE events with no usable streamURL: "
+              f"{len(summary['liveWithoutStream'])}")
+        for t in summary["liveWithoutStream"]:
             print(f"   - {t}")
 
 
@@ -136,18 +155,18 @@ def main() -> int:
 
     validate(data)
 
-    # metadata
-    data["_meta"] = {
-        "fetchedAt": datetime.datetime.now(datetime.UTC)
-                       .isoformat().replace("+00:00", "Z"),
-        "source": API_URL,
-    }
-
+    # ১. মূল JSON সেভ (API-র ডেটা অপরিবর্তিত)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
+    # ২. আলাদা summary ফাইল (counts + meta)
+    summary = build_summary(data)
+    with open(SUMMARY_FILE, "w", encoding="utf-8") as f:
+        json.dump(summary, f, ensure_ascii=False, indent=2)
+
     print(f"\n✅ Saved: {OUTPUT_FILE}")
-    print_stats(data)
+    print(f"✅ Saved: {SUMMARY_FILE}")
+    print_stats(summary)
     return 0
 
 
