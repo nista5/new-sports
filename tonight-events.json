@@ -2,75 +2,14 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:16:12 AM 18-11-2026",
-  "fetched_at_utc": "2026-11-18T11:16:12.701870Z",
+  "last_update_time": "01:20:49 PM 18-11-2026",
+  "fetched_at_utc": "2026-11-18T13:20:49.128245Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 44,
-  "liveCount": 7,
+  "count": 41,
+  "liveCount": 4,
   "upcomingCount": 37,
   "recentCount": 0,
   "live": [
-    {
-      "id": "pak-vs-sl-20261031",
-      "slug": "pak-vs-sl-20261031",
-      "title": "Pakistan vs Sri Lanka",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-18T04:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Pakistan",
-      "awayTeam": "Sri Lanka",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/pk.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/lk.svg",
-      "sources": [
-        {
-          "title": "PTV SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/RREGEGE.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w6dgdlcx03/out/v1/04ed50f3a2eb429b87ed5d70b737dd46/cenc.mpd",
-          "clearKeys": {
-            "a368bc0596cc6975605701aa79d01f3c": "d514a032036589c2a3e4ea2d958793a3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/w6dgdlcx03/out/v1/04ed50f3a2eb429b87ed5d70b737dd46/cenc.mpd",
-          "clearKeys": {
-            "a368bc0596cc6975605701aa79d01f3c": "d514a032036589c2a3e4ea2d958793a3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "al-hilal-vs-al-fateh-20261031",
       "slug": "al-hilal-vs-al-fateh-20261031",
@@ -143,25 +82,6 @@
       ]
     },
     {
-      "id": "bills-vs-ravens-20261101",
-      "slug": "bills-vs-ravens-20261101",
-      "title": "BAN-W vs THA-W",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-18T09:15:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "BAN-W",
-      "awayTeam": "THA-W",
-      "homeLogo": "/api/public/team-logo?team=BAN-W&sport=Cricket&colors=%23A2B46B%2C%238FB16B",
-      "awayLogo": "/api/public/team-logo?team=THA-W&sport=Cricket&colors=%235C4D4B%2C%2395564B",
-      "sources": []
-    },
-    {
       "id": "afg-vs-zim-20261101",
       "slug": "afg-vs-zim-20261101",
       "title": "Afghanistan vs Zimbabwe",
@@ -228,25 +148,6 @@
           "directPlaybackPreferred": true
         }
       ]
-    },
-    {
-      "id": "rangers-vs-aberdeen-20261031",
-      "slug": "rangers-vs-aberdeen-20261031",
-      "title": "NED-W vs ZIM-W",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-18T09:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "NED-W",
-      "awayTeam": "ZIM-W",
-      "homeLogo": "/api/public/team-logo?team=NED-W&sport=Cricket&colors=%23B47A65%2C%236D8465",
-      "awayLogo": "/api/public/team-logo?team=ZIM-W&sport=Cricket&colors=%23816576%2C%23485C76",
-      "sources": []
     },
     {
       "id": "atp-paris-vs-atp-paris-20261106",
@@ -492,6 +393,67 @@
       "sources": []
     },
     {
+      "id": "pak-vs-sl-20261031",
+      "slug": "pak-vs-sl-20261031",
+      "title": "Pakistan vs Sri Lanka",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Cricket",
+      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-19T04:30:00Z",
+      "featured": true,
+      "isHot": true,
+      "homeTeam": "Pakistan",
+      "awayTeam": "Sri Lanka",
+      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/pk.svg",
+      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/lk.svg",
+      "sources": [
+        {
+          "title": "PTV SPORTS",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/RREGEGE.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w6dgdlcx03/out/v1/04ed50f3a2eb429b87ed5d70b737dd46/cenc.mpd",
+          "clearKeys": {
+            "a368bc0596cc6975605701aa79d01f3c": "d514a032036589c2a3e4ea2d958793a3"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW - ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/w6dgdlcx03/out/v1/04ed50f3a2eb429b87ed5d70b737dd46/cenc.mpd",
+          "clearKeys": {
+            "a368bc0596cc6975605701aa79d01f3c": "d514a032036589c2a3e4ea2d958793a3"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
+    },
+    {
       "id": "formula-1-mexico-grand-prix-20261031",
       "slug": "formula-1-mexico-grand-prix-20261031",
       "title": "Formula 1 - Las Vegas Grand Prix",
@@ -509,107 +471,6 @@
       "homeLogo": "/api/public/team-logo?team=Formula%201&sport=Racing&colors=%237A887B%2C%2367857B",
       "awayLogo": "/api/public/team-logo?team=Las%20Vegas%20Grand%20Prix&sport=Racing&colors=%236BA686%2C%237EA986",
       "sources": []
-    },
-    {
-      "id": "sa-vs-aus-20261031",
-      "slug": "sa-vs-aus-20261031",
-      "title": "Australia vs England",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T08:15:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Australia",
-      "awayTeam": "England",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/au.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/gb-eng.svg",
-      "sources": [
-        {
-          "title": "TNT SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "clearKeys": {
-            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "EUROSPORT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "clearKeys": {
-            "12ed56d780abcfebcd23aa27e4ac5015": "6784567890abcfebcd23aa27e4ac2814"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "clearKeys": {
-            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/c2e7rezlur/out/v1/0b3472c69b48414b9b0f137d5b938196/cenc.mpd",
-          "clearKeys": {
-            "205451a6cd81dce284519a33dd57a1db": "2dcfd1bbf6616d09b01d969efa0658a6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c2e7rezlur/out/v1/0b3472c69b48414b9b0f137d5b938196/cenc.mpd",
-          "clearKeys": {
-            "205451a6cd81dce284519a33dd57a1db": "2dcfd1bbf6616d09b01d969efa0658a6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - AdFree",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ihvj6owfig/out/v1/861a82dcf0a747459a4b1ff988d70cb2/cenc.mpd?",
-          "clearKeys": {
-            "f0ca28bbef776c17b59697b2d3daaa44": "751d2876c2deab9782dffc357458f6ae"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/qqqq.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8?",
-          "directPlaybackPreferred": true
-        }
-      ]
     },
     {
       "id": "nfl-vs-redzone-20261101",
