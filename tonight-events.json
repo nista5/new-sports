@@ -2,152 +2,32 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:20:49 PM 18-11-2026",
-  "fetched_at_utc": "2026-11-18T13:20:49.128245Z",
+  "last_update_time": "09:32:12 PM 18-11-2026",
+  "fetched_at_utc": "2026-11-18T21:32:12.946332Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 41,
+  "count": 36,
   "liveCount": 4,
-  "upcomingCount": 37,
-  "recentCount": 0,
+  "upcomingCount": 31,
+  "recentCount": 1,
   "live": [
     {
-      "id": "al-hilal-vs-al-fateh-20261031",
-      "slug": "al-hilal-vs-al-fateh-20261031",
-      "title": "South Africa vs Bangladesh",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "id": "psv-vs-willem-ii-20261031",
+      "slug": "psv-vs-willem-ii-20261031",
+      "title": "Chelsea vs PSG",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "UCL Womens",
+      "logo": "/api/public/team-logo?team=UCL%20Womens&sport=football",
       "status": "live",
       "statusLabel": "LIVE",
-      "startTime": "2026-11-18T08:00:00Z",
+      "startTime": "2026-11-18T20:00:00Z",
       "featured": true,
       "isHot": true,
-      "homeTeam": "South Africa",
-      "awayTeam": "Bangladesh",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/za.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/bd.svg",
-      "sources": [
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "clearKeys": {
-            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "T SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY CRICKET",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o4wthc9din/out/v1/dc45941651d84183a56e699e697fd33c/cenc.mpd",
-          "clearKeys": {
-            "6de0d161884e8b45e47f4edc5e9db94d": "bfaccd3662dfb1d046887ecc050a576e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/o4wthc9din/out/v1/dc45941651d84183a56e699e697fd33c/cenc.mpd",
-          "clearKeys": {
-            "6de0d161884e8b45e47f4edc5e9db94d": "bfaccd3662dfb1d046887ecc050a576e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/RREGEGEAA.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "afg-vs-zim-20261101",
-      "slug": "afg-vs-zim-20261101",
-      "title": "Afghanistan vs Zimbabwe",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-18T06:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Afghanistan",
-      "awayTeam": "Zimbabwe",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/af.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/zw.svg",
-      "sources": [
-        {
-          "title": "ATN SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://stream1.liveland.af/hls/tv/ariana/playlist.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://dai-fancode.pages.dev/mumbai/4249772_english_hls_ea87fdf83461346_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vonyh71f7z/out/v1/cba5383903864de3b9477ea97bfa1b9b/cenc.mpd?",
-          "clearKeys": {
-            "d3253db6835efda5d3dc41409d9cf6c5": "f4e9b34903385fdb07bca75e4f0be40b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vonyh71f7z/out/v1/cba5383903864de3b9477ea97bfa1b9b/cenc.mpd?",
-          "clearKeys": {
-            "d3253db6835efda5d3dc41409d9cf6c5": "f4e9b34903385fdb07bca75e4f0be40b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAMASHA",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://cdn09khi-n.tamashaweb.com:8087/appcast/zim-vs-afg-t20-abr/playlist.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
+      "homeTeam": "Chelsea",
+      "awayTeam": "PSG",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/en/a/a7/Paris_Saint-Germain_F.C..svg",
+      "sources": []
     },
     {
       "id": "atp-paris-vs-atp-paris-20261106",
@@ -159,109 +39,96 @@
       "logo": "/api/public/team-logo?team=Tennis&sport=tennis",
       "status": "live",
       "statusLabel": "LIVE",
-      "startTime": "2026-11-18T10:30:00Z",
+      "startTime": "2026-11-18T17:00:00Z",
       "featured": false,
       "isHot": false,
       "homeTeam": "ATP 250",
       "awayTeam": "Stockholm Open",
       "homeLogo": "/api/public/team-logo?team=ATP%20250&sport=Tennis&colors=%23726C63%2C%235F6963",
       "awayLogo": "/api/public/team-logo?team=Stockholm%20Open&sport=Tennis&colors=%2382548D%2C%236F518D",
-      "sources": []
-    },
-    {
-      "id": "npl-vs-npl-20261031",
-      "slug": "npl-vs-npl-20261031",
-      "title": "Nepal Premier League",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "NPL",
-      "logo": "/posters/nepal-premier-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-18T11:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Nepal",
-      "awayTeam": "Premier League",
-      "homeLogo": "/posters/nepal-premier-league.svg",
-      "awayLogo": "/posters/premier-league.svg",
       "sources": [
         {
-          "title": "FANCODE - FHD",
+          "title": "ATP 250",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?",
           "clearKeys": {
-            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
+            "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281"
           },
           "directPlaybackPreferred": true
         },
         {
-          "title": "FANCODE - IN",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://dai-fancode.pages.dev/mumbai/4250374_english_hls_b7c929ff7638952_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "STAR SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://line.tivi-ott.net/play/live.php?mac=00:1B:79:F9:2A:14&stream=373201&extension=m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "NPL",
+          "title": "WTA FINALS",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://ott-edge-mtdc.nettv.com.np/npl/live_match3/index.mpd?",
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
           "clearKeys": {
-            "b4d7fc89103597185058cc4c81a1800d": "17062472ba2a3f1db709d3bb7761c936"
+            "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TENNIS CHANNEL 2",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
+          "clearKeys": {
+            "59f50679c9e60963bd0cb6640992aaaa": "8685817c4d31f322e08940feeae2855a"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORT TENNIS",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "clearKeys": {
+            "e8d550a86ee5c31e6b62f5fa287db43d": "11184b37c42d384033b966dbea535b4f"
           },
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
-      "id": "abu-dhabi-vs-t10-league-20261107",
-      "slug": "abu-dhabi-vs-t10-league-20261107",
-      "title": "Abu Dhabi vs T10 League",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-18T13:45:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Abu Dhabi",
-      "awayTeam": "T10 League",
-      "homeLogo": "/api/public/team-logo?team=Abu%20Dhabi&sport=Cricket&colors=%2362843E%2C%234F813E",
-      "awayLogo": "/posters/abu-dhabi-t10-league.svg",
+      "id": "cowboys-vs-cardinals-20261101",
+      "slug": "cowboys-vs-cardinals-20261101",
+      "title": "Darts vs Darts",
+      "sport": "Sports",
+      "sportEmoji": "🏆",
+      "eventType": "Darts",
+      "logo": "/api/public/team-logo?team=Darts&sport=sports",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-18T19:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Darts",
+      "awayTeam": "Darts",
+      "homeLogo": "/api/public/team-logo?team=Darts&sport=Sports&colors=%237C7E4E%2C%23B5874E",
+      "awayLogo": "/api/public/team-logo?team=Darts&sport=Sports&colors=%235B64A4%2C%236E67A4",
       "sources": []
     },
     {
-      "id": "psv-vs-willem-ii-20261031",
-      "slug": "psv-vs-willem-ii-20261031",
-      "title": "Chelsea vs PSG",
+      "id": "heerenveen-vs-nec-20261031",
+      "slug": "heerenveen-vs-nec-20261031",
+      "title": "Juventus vs OH Leuven",
       "sport": "Football",
       "sportEmoji": "⚽",
       "eventType": "UCL Womens",
       "logo": "/api/public/team-logo?team=UCL%20Womens&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-18T20:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Chelsea",
-      "awayTeam": "PSG",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/en/a/a7/Paris_Saint-Germain_F.C..svg",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Juventus",
+      "awayTeam": "OH Leuven",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Juventus_FC_2017_icon_%28black%29.svg",
+      "awayLogo": "/api/public/team-logo?team=OH%20Leuven&sport=Football&colors=%23468D67%2C%23B38967",
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "nz-vs-ind-20261113",
       "slug": "nz-vs-ind-20261113",
@@ -454,6 +321,77 @@
       ]
     },
     {
+      "id": "al-hilal-vs-al-fateh-20261031",
+      "slug": "al-hilal-vs-al-fateh-20261031",
+      "title": "South Africa vs Bangladesh",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Cricket",
+      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-19T08:00:00Z",
+      "featured": true,
+      "isHot": true,
+      "homeTeam": "South Africa",
+      "awayTeam": "Bangladesh",
+      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/za.svg",
+      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/bd.svg",
+      "sources": [
+        {
+          "title": "FANCODE - FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "clearKeys": {
+            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY CRICKET",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o4wthc9din/out/v1/dc45941651d84183a56e699e697fd33c/cenc.mpd",
+          "clearKeys": {
+            "6de0d161884e8b45e47f4edc5e9db94d": "bfaccd3662dfb1d046887ecc050a576e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW - ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/o4wthc9din/out/v1/dc45941651d84183a56e699e697fd33c/cenc.mpd",
+          "clearKeys": {
+            "6de0d161884e8b45e47f4edc5e9db94d": "bfaccd3662dfb1d046887ecc050a576e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.59/hls/RREGEGEAA.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "T SPORTS",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
+    },
+    {
       "id": "formula-1-mexico-grand-prix-20261031",
       "slug": "formula-1-mexico-grand-prix-20261031",
       "title": "Formula 1 - Las Vegas Grand Prix",
@@ -489,101 +427,6 @@
       "awayTeam": "REDZONE",
       "homeLogo": "/api/public/team-logo?team=NFL&sport=Football&colors=%236D7E83%2C%23B47483",
       "awayLogo": "/api/public/team-logo?team=REDZONE&sport=Football&colors=%23AA81B0%2C%23977EB0",
-      "sources": []
-    },
-    {
-      "id": "eldense-vs-granada-20261101",
-      "slug": "eldense-vs-granada-20261101",
-      "title": "Häcken vs Man City",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UCL Womens",
-      "logo": "/api/public/team-logo?team=UCL%20Womens&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-18T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Häcken",
-      "awayTeam": "Man City",
-      "homeLogo": "/api/public/team-logo?team=H%C3%A4cken&sport=Football&colors=%238DA54D%2C%23549C4D",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
-      "sources": []
-    },
-    {
-      "id": "ceuta-vs-sporting-20261101",
-      "slug": "ceuta-vs-sporting-20261101",
-      "title": "Real Madrid vs Inter",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UCL Womens",
-      "logo": "/api/public/team-logo?team=UCL%20Womens&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-18T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Real Madrid",
-      "awayTeam": "Inter",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg",
-      "sources": []
-    },
-    {
-      "id": "tenerife-vs-andorra-20261101",
-      "slug": "tenerife-vs-andorra-20261101",
-      "title": "Utebo vs Sabadell",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Copa Del Rey 🇪🇸",
-      "logo": "/api/public/team-logo?team=Copa%20Del%20Rey%20%F0%9F%87%AA%F0%9F%87%B8&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-18T18:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Utebo",
-      "awayTeam": "Sabadell",
-      "homeLogo": "/api/public/team-logo?team=Utebo&sport=Football&colors=%23B03FA8%2C%236949A8",
-      "awayLogo": "/api/public/team-logo?team=Sabadell&sport=Football&colors=%235DA053%2C%23A49653",
-      "sources": []
-    },
-    {
-      "id": "st-pauli-vs-nurnberg-20261101",
-      "slug": "st-pauli-vs-nurnberg-20261101",
-      "title": "Alcoyano vs Mallorca",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Copa Del Rey 🇪🇸",
-      "logo": "/api/public/team-logo?team=Copa%20Del%20Rey%20%F0%9F%87%AA%F0%9F%87%B8&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-18T19:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Alcoyano",
-      "awayTeam": "Mallorca",
-      "homeLogo": "/api/public/team-logo?team=Alcoyano&sport=Football&colors=%2379A3B0%2C%23409AB0",
-      "awayLogo": "/api/public/team-logo?team=Mallorca&sport=Football&colors=%23668F89%2C%23538C89",
-      "sources": []
-    },
-    {
-      "id": "heerenveen-vs-nec-20261031",
-      "slug": "heerenveen-vs-nec-20261031",
-      "title": "Juventus vs OH Leuven",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UCL Womens",
-      "logo": "/api/public/team-logo?team=UCL%20Womens&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-18T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Juventus",
-      "awayTeam": "OH Leuven",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Juventus_FC_2017_icon_%28black%29.svg",
-      "awayLogo": "/api/public/team-logo?team=OH%20Leuven&sport=Football&colors=%23468D67%2C%23B38967",
       "sources": []
     },
     {
@@ -1069,5 +912,26 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "st-pauli-vs-nurnberg-20261101",
+      "slug": "st-pauli-vs-nurnberg-20261101",
+      "title": "Alcoyano vs Mallorca",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Copa Del Rey 🇪🇸",
+      "logo": "/api/public/team-logo?team=Copa%20Del%20Rey%20%F0%9F%87%AA%F0%9F%87%B8&sport=football",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-11-18T19:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Alcoyano",
+      "awayTeam": "Mallorca",
+      "homeLogo": "/api/public/team-logo?team=Alcoyano&sport=Football&colors=%2379A3B0%2C%23409AB0",
+      "awayLogo": "/api/public/team-logo?team=Mallorca&sport=Football&colors=%23668F89%2C%23538C89",
+      "sources": [],
+      "endTime": "2026-11-18T21:30:00.000Z"
+    }
+  ]
 }
