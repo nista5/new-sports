@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:53:33 AM 20-11-2026",
-  "fetched_at_utc": "2026-11-20T06:53:33.837216Z",
+  "last_update_time": "10:21:41 AM 20-11-2026",
+  "fetched_at_utc": "2026-11-20T10:21:41.459303Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 67,
-  "liveCount": 5,
-  "upcomingCount": 62,
+  "count": 66,
+  "liveCount": 7,
+  "upcomingCount": 59,
   "recentCount": 0,
   "live": [
     {
@@ -74,103 +74,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8?",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "panthers-vs-broncos-20261108",
-      "slug": "panthers-vs-broncos-20261108",
-      "title": "SL-W vs ZIM-W",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-20T05:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "SL-W",
-      "awayTeam": "ZIM-W",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/lk.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/zw.svg",
-      "sources": [
-        {
-          "title": "ICC TV",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1795179669~acl=*%2Fchannel(vcg-01-ch-hd-07)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtNWCxDUixTVixHVCxITixOSSxQQSxBUixCTyxCUixDTCxDTyxFQyxQWSxQRSxVWSxWRSxDVSxETyxIVCxDQSxVUyxJTixQSyxMSyxBTyxCSixCVyxCRixCSSxDVixDTSxDRixURCxLTSxDRyxDRCxDSSxESixHUSxFUixFVCxHQSxHTSxHSCxHTixHVyxLRSxMUyxMUixNRyxNVyxNVSxNUixNWixOQSxORSxORyxSVyxTVCxTTixTQyxTTCxTTyxaQSxTUyxTRCxUWixURyxVRyxaTSxaVyxTWixNTA%3D%3D~hmac=ba9520c664f7cd76491a88e5d3b6b845716602a0e0cdb36b85de94ec05e58ff3/manifest.mpd?vcfilter=67846ab5-0df3-4b71-8f09-9c2f89b9ae12&",
-          "clearKeys": {
-            "39bd302cdeed3710a89fb004d232ab67": "9869f804ba18d7e508cbff781829221c"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "falcons-vs-bengals-20261108",
-      "slug": "falcons-vs-bengals-20261108",
-      "title": "SCO-W vs NED-W",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-20T05:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "SCO-W",
-      "awayTeam": "NED-W",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/gb-sct.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/nl.svg",
-      "sources": [
-        {
-          "title": "ICC TV",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1795179747~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtNWCxDUixTVixHVCxITixOSSxQQSxBUixCTyxCUixDTCxDTyxFQyxQWSxQRSxVWSxWRSxDVSxETyxIVCxDQSxVUyxJTixQSyxMSyxBTyxCSixCVyxCRixCSSxDVixDTSxDRixURCxLTSxDRyxDRCxDSSxESixHUSxFUixFVCxHQSxHTSxHSCxHTixHVyxLRSxMUyxMUixNRyxNVyxNVSxNUixNWixOQSxORSxORyxSVyxTVCxTTixTQyxTTCxTTyxaQSxTUyxTRCxUWixURyxVRyxaTSxaVyxTWixNTA%3D%3D~hmac=d3115607dc1eefa9e2b3d749eb0abe6d1b41c3a4dabb8005fcc3b25801ed829c/manifest.mpd?vcfilter=3e8be581-7b72-4ef9-9dae-3a66cbe009b0&",
-          "clearKeys": {
-            "39bd302cdeed3710a89fb004d232ab67": "9869f804ba18d7e508cbff781829221c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "india-under-19-vs-pakistan-under-19-20261108",
-      "slug": "india-under-19-vs-pakistan-under-19-20261108",
-      "title": "Western Sydney W vs Wellington Phoenix W",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "A-League",
-      "logo": "/posters/a-league-men.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-20T05:50:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Western Sydney W",
-      "awayTeam": "Wellington Phoenix W",
-      "homeLogo": "/api/public/team-logo?team=Western%20Sydney%20W&sport=Football&colors=%23944076%2C%234D4A76",
-      "awayLogo": "/api/public/team-logo?team=Wellington%20Phoenix%20W&sport=Football&colors=%234A3D62%2C%23B7B961",
-      "sources": [
-        {
-          "title": "TNT SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "clearKeys": {
-            "cc91508324ce9dcaf425a43d58f1d9d4": "643e5474d9edd87c7d9091c8c97994ca"
-          },
           "directPlaybackPreferred": true
         }
       ]
@@ -269,27 +172,6 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "heerenveen-vs-nec-20261031",
-      "slug": "heerenveen-vs-nec-20261031",
-      "title": "Cairns Taipans vs Perth Wildcats",
-      "sport": "Sports",
-      "sportEmoji": "🏆",
-      "eventType": "NBL",
-      "logo": "/api/public/team-logo?team=NBL&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-20T08:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Cairns Taipans",
-      "awayTeam": "Perth Wildcats",
-      "homeLogo": "/api/public/team-logo?team=Cairns%20Taipans&sport=Sports&colors=%235E4961%2C%234B4661",
-      "awayLogo": "/api/public/team-logo?team=Perth%20Wildcats&sport=Sports&colors=%235B64A4%2C%236E67A4",
-      "sources": []
     },
     {
       "id": "wbbl-vs-wbbl-20261031",
@@ -299,8 +181,8 @@
       "sportEmoji": "🏏",
       "eventType": "WBBL",
       "logo": "/api/public/team-logo?team=WBBL&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-20T08:10:00Z",
       "featured": false,
       "isHot": false,
@@ -356,6 +238,25 @@
       ]
     },
     {
+      "id": "heerenveen-vs-nec-20261031",
+      "slug": "heerenveen-vs-nec-20261031",
+      "title": "Cairns Taipans vs Perth Wildcats",
+      "sport": "Sports",
+      "sportEmoji": "🏆",
+      "eventType": "NBL",
+      "logo": "/api/public/team-logo?team=NBL&sport=sports",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-20T08:30:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Cairns Taipans",
+      "awayTeam": "Perth Wildcats",
+      "homeLogo": "/api/public/team-logo?team=Cairns%20Taipans&sport=Sports&colors=%235E4961%2C%234B4661",
+      "awayLogo": "/api/public/team-logo?team=Perth%20Wildcats&sport=Sports&colors=%235B64A4%2C%236E67A4",
+      "sources": []
+    },
+    {
       "id": "psv-vs-willem-ii-20261031",
       "slug": "psv-vs-willem-ii-20261031",
       "title": "Western Sydney vs Adelaide United",
@@ -363,8 +264,8 @@
       "sportEmoji": "⚽",
       "eventType": "A-League",
       "logo": "/posters/a-league-men.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-20T08:40:00Z",
       "featured": true,
       "isHot": true,
@@ -382,8 +283,8 @@
       "sportEmoji": "🏏",
       "eventType": "Cricket",
       "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-20T09:15:00Z",
       "featured": false,
       "isHot": false,
@@ -401,8 +302,8 @@
       "sportEmoji": "🏆",
       "eventType": "Asia Cup",
       "logo": "/api/public/team-logo?team=Asia%20Cup&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-20T10:00:00Z",
       "featured": false,
       "isHot": false,
@@ -410,6 +311,27 @@
       "awayTeam": "Nepal",
       "homeLogo": "https://hatscripts.github.io/circle-flags/flags/in.svg",
       "awayLogo": "https://hatscripts.github.io/circle-flags/flags/np.svg",
+      "sources": []
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "atp-paris-vs-atp-paris-20261106",
+      "slug": "atp-paris-vs-atp-paris-20261106",
+      "title": "ATP 250 vs Stockholm Open",
+      "sport": "Tennis",
+      "sportEmoji": "🎾",
+      "eventType": "Tennis",
+      "logo": "/api/public/team-logo?team=Tennis&sport=tennis",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-20T10:30:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "ATP 250",
+      "awayTeam": "Stockholm Open",
+      "homeLogo": "/api/public/team-logo?team=ATP%20250&sport=Tennis&colors=%23726C63%2C%235F6963",
+      "awayLogo": "/api/public/team-logo?team=Stockholm%20Open&sport=Tennis&colors=%2382548D%2C%236F518D",
       "sources": []
     },
     {
@@ -505,6 +427,25 @@
       "awayTeam": "Vietnam U17",
       "homeLogo": "https://hatscripts.github.io/circle-flags/flags/be.svg",
       "awayLogo": "https://hatscripts.github.io/circle-flags/flags/vn.svg",
+      "sources": []
+    },
+    {
+      "id": "abu-dhabi-vs-t10-league-20261107",
+      "slug": "abu-dhabi-vs-t10-league-20261107",
+      "title": "Abu Dhabi vs T10 League",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Cricket",
+      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-20T13:30:00Z",
+      "featured": true,
+      "isHot": true,
+      "homeTeam": "Abu Dhabi",
+      "awayTeam": "T10 League",
+      "homeLogo": "/api/public/team-logo?team=Abu%20Dhabi&sport=Cricket&colors=%2362843E%2C%234F813E",
+      "awayLogo": "/posters/abu-dhabi-t10-league.svg",
       "sources": []
     },
     {
