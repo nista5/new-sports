@@ -2,68 +2,14 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:20:43 PM 21-11-2026",
-  "fetched_at_utc": "2026-11-21T16:20:43.172590Z",
+  "last_update_time": "09:49:52 PM 21-11-2026",
+  "fetched_at_utc": "2026-11-21T21:49:52.861807Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 86,
-  "liveCount": 33,
-  "upcomingCount": 53,
+  "count": 46,
+  "liveCount": 16,
+  "upcomingCount": 30,
   "recentCount": 0,
   "live": [
-    {
-      "id": "bangladesh-a-vs-afghanistan-20261121",
-      "slug": "bangladesh-a-vs-afghanistan-20261121",
-      "title": "Bangladesh A vs Afghanistan",
-      "sport": "Sports",
-      "sportEmoji": "🏆",
-      "eventType": "Asia Cup",
-      "logo": "/api/public/team-logo?team=Asia%20Cup&sport=sports",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T10:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Bangladesh A",
-      "awayTeam": "Afghanistan",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/bd.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/af.svg",
-      "sources": [
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fceyqwjpo4/out/v1/3d62c2d3722b4801b8c7dce78217ff87/cenc.mpd",
-          "clearKeys": {
-            "46bbf645122de0df0cd0b19d4487e2ce": "45e84957268ce56d53ae6d0fadec5964"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fceyqwjpo4/out/v1/3d62c2d3722b4801b8c7dce78217ff87/cenc.mpd",
-          "clearKeys": {
-            "46bbf645122de0df0cd0b19d4487e2ce": "45e84957268ce56d53ae6d0fadec5964"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/criclive2111/ENG/std_lrh-800300010.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://dai.google.com/linear/hls/event/f9S-XIPoTna2JgKFX5SnoA/master.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "atp-paris-vs-atp-paris-20261106",
       "slug": "atp-paris-vs-atp-paris-20261106",
@@ -120,503 +66,6 @@
           "clearKeys": {
             "e8d550a86ee5c31e6b62f5fa287db43d": "11184b37c42d384033b966dbea535b4f"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "psv-vs-willem-ii-20261031",
-      "slug": "psv-vs-willem-ii-20261031",
-      "title": "Western Sydney Wanderers vs Adelaide United",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T13:15:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Western Sydney Wanderers",
-      "awayTeam": "Adelaide United",
-      "homeLogo": "/api/public/team-logo?team=Western%20Sydney%20Wanderers&sport=Cricket&colors=%23817543%2C%23486C43",
-      "awayLogo": "/api/public/team-logo?team=Adelaide%20United&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": [
-        {
-          "title": "UNBEATEN",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd",
-          "clearKeys": {
-            "5d6c647cd1b56550bd34349b68ec8c82": "09f952780ba5b30bc222439aaa3ac09b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PREMIER SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "clearKeys": {
-            "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SandBrix",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://amssandbrix.sandbrix.live/sandbrix/streams/mk139q1Mi9bHznBA775016895861.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "nurnberg-vs-darmstadt-20261107",
-      "slug": "nurnberg-vs-darmstadt-20261107",
-      "title": "Union Berlin vs Leipzig",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga 🇩🇪",
-      "logo": "/api/public/team-logo?team=Bundesliga%20%F0%9F%87%A9%F0%9F%87%AA&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Union Berlin",
-      "awayTeam": "Leipzig",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8149.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
-      "sources": [
-        {
-          "title": "QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60603/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444AAAA.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "abu-dhabi-vs-t10-league-20261107",
-      "slug": "abu-dhabi-vs-t10-league-20261107",
-      "title": "International League T20",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "International League T20",
-      "awayTeam": "Cricket",
-      "homeLogo": "/api/public/team-logo?team=International%20League%20T20&sport=Cricket&colors=%234E8697%2C%23BB8297",
-      "awayLogo": "/api/public/team-logo?team=Cricket&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": [
-        {
-          "title": "TNT SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "clearKeys": {
-            "cc91508324ce9dcaf425a43d58f1d9d4": "643e5474d9edd87c7d9091c8c97994ca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "clearKeys": {
-            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PREMIER SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "clearKeys": {
-            "1a5df53609ebc9857898c490f4724918": "77f62980d582ec541280796acf8b2d19"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "A SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0xfrvmdavw/out/v1/7124ee54ff4148b1860534204d651f31/cenc.mpd",
-          "clearKeys": {
-            "61403ba13e0032108b86ec3078314ec9": "ec2ac53d37954d51dd4d9eb11ecf322b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0xfrvmdavw/out/v1/7124ee54ff4148b1860534204d651f31/cenc.mpd",
-          "clearKeys": {
-            "61403ba13e0032108b86ec3078314ec9": "ec2ac53d37954d51dd4d9eb11ecf322b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "MYCO",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://ml-pull-rtmp-pk1.myco.io/SRT/hls/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HOTSTAR",
-          "manifestType": "mpd",
-          "drm": false,
-          "streamURL": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAMASHA",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://cdn04khi-n.tamashaweb.com:8087/appcast/abudhabi-t10-adfree-2026-abr/playlist.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "kiel-vs-bielefeld-20261107",
-      "slug": "kiel-vs-bielefeld-20261107",
-      "title": "Leverkusen vs Paderborn",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga 🇩🇪",
-      "logo": "/api/public/team-logo?team=Bundesliga%20%F0%9F%87%A9%F0%9F%87%AA&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Leverkusen",
-      "awayTeam": "Paderborn",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8178.png",
-      "awayLogo": "/api/public/team-logo?team=Paderborn&sport=Football&colors=%23AE9F54%2C%239B9C54",
-      "sources": [
-        {
-          "title": "QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60597/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444A.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "portsmouth-vs-stoke-20261107",
-      "slug": "portsmouth-vs-stoke-20261107",
-      "title": "M'gladbach vs Dortmund",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga 🇩🇪",
-      "logo": "/api/public/team-logo?team=Bundesliga%20%F0%9F%87%A9%F0%9F%87%AA&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "M'gladbach",
-      "awayTeam": "Dortmund",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9788.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60596/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "sri-lanka-u-19-vs-malaysia-u-19-20261105",
-      "slug": "sri-lanka-u-19-vs-malaysia-u-19-20261105",
-      "title": "Elversberg vs Freiburg",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga 🇩🇪",
-      "logo": "/api/public/team-logo?team=Bundesliga%20%F0%9F%87%A9%F0%9F%87%AA&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Elversberg",
-      "awayTeam": "Freiburg",
-      "homeLogo": "/api/public/team-logo?team=Elversberg&sport=Football&colors=%23B8A78A%2C%2371B18A",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8358.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444AAA.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "bristol-city-vs-norwich-20261107",
-      "slug": "bristol-city-vs-norwich-20261107",
-      "title": "Frankfurt vs Hoffenheim",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga 🇩🇪",
-      "logo": "/api/public/team-logo?team=Bundesliga%20%F0%9F%87%A9%F0%9F%87%AA&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Frankfurt",
-      "awayTeam": "Hoffenheim",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9810.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8226.png",
-      "sources": [
-        {
-          "title": "QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60604/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "dominican-republic-u17-vs-montenegro-u17-20261121",
-      "slug": "dominican-republic-u17-vs-montenegro-u17-20261121",
-      "title": "Dominican Republic U17 vs Montenegro U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Dominican Republic U17",
-      "awayTeam": "Montenegro U17",
-      "homeLogo": "/api/public/team-logo?team=Dominican%20Republic%20U17&sport=Football&colors=%23844349%2C%233D4D49",
-      "awayLogo": "/api/public/team-logo?team=Montenegro%20U17&sport=Football&colors=%2367416E%2C%237A446E",
-      "sources": [
-        {
-          "title": "FOX SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "clearKeys": {
-            "09453ce820d65fbc675de3185f9e454c": "98cff9600995fa381c76fdacf3c7edae"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "st-pauli-vs-nurnberg-20261101",
-      "slug": "st-pauli-vs-nurnberg-20261101",
-      "title": "EPL Goal Rush",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T14:55:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "EPL Goal Rush",
-      "awayTeam": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "homeLogo": "/posters/premier-league.svg",
-      "awayLogo": "/posters/premier-league.svg",
-      "sources": [
-        {
-          "title": "SKY SPORTS EPL",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
-          "clearKeys": {
-            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "bristol-bears-vs-bath-rugby-20261120",
-      "slug": "bristol-bears-vs-bath-rugby-20261120",
-      "title": "Lincoln vs Wrexham",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Lincoln",
-      "awayTeam": "Wrexham",
-      "homeLogo": "/api/public/team-logo?team=Lincoln&sport=Football&colors=%236840BB%2C%23A149BB",
-      "awayLogo": "/api/public/team-logo?team=Wrexham&sport=Football&colors=%237F7F5A%2C%2392825A",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/T666AAAAAQ.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "eldense-vs-granada-20261101",
-      "slug": "eldense-vs-granada-20261101",
-      "title": "Chelsea vs Leeds",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Chelsea",
-      "awayTeam": "Leeds",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8455.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-      "sources": [
-        {
-          "title": "FUBO SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2vymmad2st/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
-          "clearKeys": {
-            "1790bcaba3ab56be928ab458f11bac7e": "6c2b33413d2847d4e1408639b44558cf"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PEACOCK TV",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60599/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FUBO SPORTS ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/2vymmad2st/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
-          "clearKeys": {
-            "1790bcaba3ab56be928ab458f11bac7e": "6c2b33413d2847d4e1408639b44558cf"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/MMMMAA.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://www.rtmpcdn.com/live/9f2c9d62-3470-458d-bf28-846f387cef9e.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60599/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "ceuta-vs-sporting-20261101",
-      "slug": "ceuta-vs-sporting-20261101",
-      "title": "Bournemouth vs Forest",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Bournemouth",
-      "awayTeam": "Forest",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10203.png",
-      "sources": [
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60601/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/MMMM.m3u8",
           "directPlaybackPreferred": true
         }
       ]
@@ -703,762 +152,22 @@
       ]
     },
     {
-      "id": "brazil-u17-vs-ireland-u17-20261121",
-      "slug": "brazil-u17-vs-ireland-u17-20261121",
-      "title": "Brazil U17 vs Ireland U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Brazil U17",
-      "awayTeam": "Ireland U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/br.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/ie.svg",
-      "sources": [
-        {
-          "title": "SporTV BR",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "clearKeys": {
-            "51c0ef23b17297e5c01cd7f36dd0a6ce": "8823f713ba6fdb9bbe0a2ad82d309a4b"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "panthers-vs-broncos-20261108",
-      "slug": "panthers-vs-broncos-20261108",
-      "title": "Wolves vs Charlton",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Wolves",
-      "awayTeam": "Charlton",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8602.png",
-      "awayLogo": "/api/public/team-logo?team=Charlton&sport=Football&colors=%234C8E8A%2C%2385978A",
-      "sources": [
-        {
-          "title": "beIN ENGLISH",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "clearKeys": {
-            "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/7KKKAAAAQQQ.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "falcons-vs-bengals-20261108",
-      "slug": "falcons-vs-bengals-20261108",
-      "title": "West Ham vs Preston",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "West Ham",
-      "awayTeam": "Preston",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8654.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8411.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/E7777AAAAAAQ.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "india-under-19-vs-pakistan-under-19-20261108",
-      "slug": "india-under-19-vs-pakistan-under-19-20261108",
-      "title": "Swansea vs West Brom",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Swansea",
-      "awayTeam": "West Brom",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10003.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8659.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/T666AAAAAQA.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "colts-vs-cowboys-20261108",
-      "slug": "colts-vs-cowboys-20261108",
-      "title": "Celtic vs St Mirren",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Scottish Premiership",
-      "logo": "/posters/premier-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Celtic",
-      "awayTeam": "St Mirren",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
-      "awayLogo": "/api/public/team-logo?team=St%20Mirren&sport=Football&colors=%2360B68A%2C%23993F8B",
-      "sources": [
-        {
-          "title": "CELTIC TV",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60589/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.vivo155.com/live/sd-1-4557632.m3u8?txSecret=73d7dc2223da52cca54e63d8bb86abe5&txTime=6B01C5BD",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "rangers-vs-aberdeen-20261031",
-      "slug": "rangers-vs-aberdeen-20261031",
-      "title": "Tottenham vs Ipswich",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Tottenham",
-      "awayTeam": "Ipswich",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
-      "sources": [
-        {
-          "title": "SKY SPORT DE",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
-          "clearKeys": {
-            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY SPORTS EPL DE",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
-          "clearKeys": {
-            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "bills-vs-ravens-20261101",
-      "slug": "bills-vs-ravens-20261101",
-      "title": "Coventry vs Crystal Palace",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Coventry",
-      "awayTeam": "Crystal Palace",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
-      "sources": []
-    },
-    {
-      "id": "romania-vs-canada-20261120",
-      "slug": "romania-vs-canada-20261120",
-      "title": "Middlesbrough vs Bristol City",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Middlesbrough",
-      "awayTeam": "Bristol City",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8488.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8416.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/E7777AAAAAA.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "bochum-vs-karlsruher-20261108",
-      "slug": "bochum-vs-karlsruher-20261108",
-      "title": "Sheffield Utd vs Watford",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Sheffield Utd",
-      "awayTeam": "Watford",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8657.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9817.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/7KKKAAAAQQ.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "burgos-vs-castellon-20261101",
-      "slug": "burgos-vs-castellon-20261101",
-      "title": "Aston Villa vs Sunderland",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Sunderland",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
-      "sources": [
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60600/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "uae-under-19-vs-nepal-under-19-20261108",
-      "slug": "uae-under-19-vs-nepal-under-19-20261108",
-      "title": "Stoke vs Birmingham",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Stoke",
-      "awayTeam": "Birmingham",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10194.png",
-      "awayLogo": "/api/public/team-logo?team=Birmingham&sport=Football&colors=%23719293%2C%23B88893",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.55/hls/4HHHAAAAQQ.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "romania-vs-canada-20261120-1",
-      "slug": "romania-vs-canada-20261120-1",
-      "title": "Bolton vs Portsmouth",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Bolton",
-      "awayTeam": "Portsmouth",
-      "homeLogo": "/api/public/team-logo?team=Bolton&sport=Football&colors=%23595967%2C%23A04F67",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8462.png",
-      "sources": [
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.55/hls/4HHHAAAAQ.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "real-sociedad-b-vs-cadiz-20261121",
-      "slug": "real-sociedad-b-vs-cadiz-20261121",
-      "title": "Real Sociedad B vs Cádiz",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "/posters/laliga.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Real Sociedad B",
-      "awayTeam": "Cádiz",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
-      "awayLogo": "/api/public/team-logo?team=C%C3%A1diz&sport=Football&colors=%23AC93AC%2C%23659DAC",
-      "sources": [
-        {
-          "title": "Laliga Hypermotion ES",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "sporting-vs-valladolid-20261108",
-      "slug": "sporting-vs-valladolid-20261108",
-      "title": "NEC vs PSV",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Eredivisie",
-      "logo": "/api/public/team-logo?team=Eredivisie&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "NEC",
-      "awayTeam": "PSV",
-      "homeLogo": "/api/public/team-logo?team=NEC&sport=Football&colors=%2383B6A1%2C%2396B9A1",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8640.png",
-      "sources": [
-        {
-          "title": "SportDigital Fussball",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
-          "clearKeys": {
-            "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.vivo155.com/live/sd-1-4552259.m3u8?txSecret=6eace526c665b400d8aadac5c1e3fd3c&txTime=6B01CB7C",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "mexico-u17-vs-romania-u17-20261121",
-      "slug": "mexico-u17-vs-romania-u17-20261121",
-      "title": "Mexico U17 vs Romania U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Mexico U17",
-      "awayTeam": "Romania U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/mx.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/ro.svg",
-      "sources": [
-        {
-          "title": "TUDN MEXICO",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
-          "clearKeys": {
-            "763ce1ebcaf23502c8cf357c6ef423e1": "0c5e6c0820a1ea28753721db00272411"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live1.quickscoreboardz.com/live/channel12/playlist.m3u8?wsSecret=e9e20885ebd6265eaca96535131c83e2&wsABSTime=1795318765?",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "chile-u17-vs-algeria-u17-20261121",
-      "slug": "chile-u17-vs-algeria-u17-20261121",
-      "title": "Chile U17 vs Algeria U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T15:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Chile U17",
-      "awayTeam": "Algeria U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/cl.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/dz.svg",
-      "sources": [
-        {
-          "title": "D sports",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-          "clearKeys": {
-            "83f81c4cc1443991543de4e22eea7586": "ddfd7ca653d6f35543d8edb3c688e20f"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "girona-vs-almeria-20261108",
-      "slug": "girona-vs-almeria-20261108",
-      "title": "Kocaelispor vs Fenerbahçe",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Super Lig",
-      "logo": "/api/public/team-logo?team=Super%20Lig&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T16:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Kocaelispor",
-      "awayTeam": "Fenerbahçe",
-      "homeLogo": "/api/public/team-logo?team=Kocaelispor&sport=Football&colors=%23854B42%2C%234C4242",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8695.png",
-      "sources": [
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "osnabruck-vs-kaiserslautern-20261107",
-      "slug": "osnabruck-vs-kaiserslautern-20261107",
-      "title": "Nice vs PSG",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1 🇫🇷",
-      "logo": "/api/public/team-logo?team=Ligue%201%20%F0%9F%87%AB%F0%9F%87%B7&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T16:15:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Nice",
-      "awayTeam": "PSG",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9831.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
-      "sources": []
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "jets-vs-raiders-20261101",
-      "slug": "jets-vs-raiders-20261101",
-      "title": "Parma vs Roma",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A 🇮🇹",
-      "logo": "/posters/serie-a.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Parma",
-      "awayTeam": "Roma",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-      "sources": []
-    },
-    {
-      "id": "cowboys-vs-cardinals-20261101",
-      "slug": "cowboys-vs-cardinals-20261101",
-      "title": "Sevilla vs Real Betis",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "La Liga",
-      "logo": "/api/public/team-logo?team=La%20Liga&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Sevilla",
-      "awayTeam": "Real Betis",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
-      "sources": []
-    },
-    {
-      "id": "castellon-vs-eldense-20261121",
-      "slug": "castellon-vs-eldense-20261121",
-      "title": "Castellón vs Eldense",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "/posters/laliga.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Castellón",
-      "awayTeam": "Eldense",
-      "homeLogo": "/api/public/team-logo?team=Castell%C3%B3n&sport=Football&colors=%23407151%2C%23797A51",
-      "awayLogo": "/api/public/team-logo?team=Eldense&sport=Football&colors=%23495E77%2C%23905477",
-      "sources": []
-    },
-    {
-      "id": "tenerife-vs-andorra-20261101",
-      "slug": "tenerife-vs-andorra-20261101",
-      "title": "Newcastle vs Arsenal",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=EPL%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Newcastle",
-      "awayTeam": "Arsenal",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10261.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
-      "sources": []
-    },
-    {
-      "id": "bangladesh-u-19-vs-afghanistan-u-19-20261105",
-      "slug": "bangladesh-u-19-vs-afghanistan-u-19-20261105",
-      "title": "Schalke vs Stuttgart",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga 🇩🇪",
-      "logo": "/api/public/team-logo?team=Bundesliga%20%F0%9F%87%A9%F0%9F%87%AA&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Schalke",
-      "awayTeam": "Stuttgart",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9808.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10269.png",
-      "sources": []
-    },
-    {
-      "id": "cray-vs-stockport-county-20261108",
-      "slug": "cray-vs-stockport-county-20261108",
-      "title": "Feyenoord vs Excelsior",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Eredivisie",
-      "logo": "/api/public/team-logo?team=Eredivisie&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Feyenoord",
-      "awayTeam": "Excelsior",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10235.png",
-      "awayLogo": "/api/public/team-logo?team=Excelsior&sport=Football&colors=%23A37D80%2C%23B68080",
-      "sources": []
-    },
-    {
-      "id": "chiefs-vs-jets-20261108",
-      "slug": "chiefs-vs-jets-20261108",
-      "title": "Dundee vs Hearts",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Scottish Premiership",
-      "logo": "/posters/premier-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Dundee",
-      "awayTeam": "Hearts",
-      "homeLogo": "/api/public/team-logo?team=Dundee&sport=Football&colors=%23864A8D%2C%2373478D",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9926.png",
-      "sources": []
-    },
-    {
-      "id": "las-palmas-vs-eldense-20261108",
-      "slug": "las-palmas-vs-eldense-20261108",
-      "title": "Utrecht vs Cambuur",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Eredivisie",
-      "logo": "/api/public/team-logo?team=Eredivisie&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Utrecht",
-      "awayTeam": "Cambuur",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9908.png",
-      "awayLogo": "/api/public/team-logo?team=Cambuur&sport=Football&colors=%2396A7BB%2C%2383A4BB",
-      "sources": []
-    },
-    {
-      "id": "oldham-vs-sheffield-wed-20261108",
-      "slug": "oldham-vs-sheffield-wed-20261108",
-      "title": "Sporting CP vs União Desportiva da Serra",
+      "id": "central-coast-mariners-vs-perth-glory-20261121",
+      "slug": "central-coast-mariners-vs-perth-glory-20261121",
+      "title": "DARTS PDC vs DARTS PDC",
       "sport": "Sports",
       "sportEmoji": "🏆",
-      "eventType": "Taça de Portugal",
-      "logo": "/api/public/team-logo?team=Ta%C3%A7a%20de%20Portugal&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T18:00:00Z",
+      "eventType": "Darts",
+      "logo": "/api/public/team-logo?team=Darts&sport=sports",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-21T19:00:00Z",
       "featured": false,
       "isHot": false,
-      "homeTeam": "Sporting CP",
-      "awayTeam": "União Desportiva da Serra",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
-      "awayLogo": "/api/public/team-logo?team=Uni%C3%A3o%20Desportiva%20da%20Serra&sport=Sports&colors=%235B64A4%2C%236E67A4",
-      "sources": []
-    },
-    {
-      "id": "sri-lanka-under-19-vs-bangladesh-under-19-20261107",
-      "slug": "sri-lanka-under-19-vs-bangladesh-under-19-20261107",
-      "title": "Hurricanes vs Edmonton Oilers",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T18:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Hurricanes",
-      "awayTeam": "Edmonton Oilers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
-      "sources": []
-    },
-    {
-      "id": "jazz-vs-trail-blazers-20261031",
-      "slug": "jazz-vs-trail-blazers-20261031",
-      "title": "76ers vs Bucks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T18:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "76ers",
-      "awayTeam": "Bucks",
-      "homeLogo": "/api/public/team-logo?team=76ers&sport=Basketball&colors=%237050B8%2C%23A959B8",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-      "sources": []
-    },
-    {
-      "id": "stafford-vs-grimsby-20261108",
-      "slug": "stafford-vs-grimsby-20261108",
-      "title": "St. Pauli vs Bochum",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "2. Bundesliga",
-      "logo": "/api/public/team-logo?team=2.%20Bundesliga&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-21T19:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "St. Pauli",
-      "awayTeam": "Bochum",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8152.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9911.png",
+      "homeTeam": "DARTS PDC",
+      "awayTeam": "DARTS PDC",
+      "homeLogo": "/api/public/team-logo?team=DARTS%20PDC&sport=Sports&colors=%235C5FB0%2C%239568B0",
+      "awayLogo": "/api/public/team-logo?team=DARTS%20PDC&sport=Sports&colors=%235B64A4%2C%236E67A4",
       "sources": []
     },
     {
@@ -1469,8 +178,8 @@
       "sportEmoji": "⚽",
       "eventType": "Ligue 1 🇫🇷",
       "logo": "/api/public/team-logo?team=Ligue%201%20%F0%9F%87%AB%F0%9F%87%B7&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T19:45:00Z",
       "featured": false,
       "isHot": false,
@@ -1488,8 +197,8 @@
       "sportEmoji": "⚽",
       "eventType": "Ligue 1 🇫🇷",
       "logo": "/api/public/team-logo?team=Ligue%201%20%F0%9F%87%AB%F0%9F%87%B7&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T19:45:00Z",
       "featured": false,
       "isHot": false,
@@ -1507,8 +216,8 @@
       "sportEmoji": "⚽",
       "eventType": "Pro League Belgium",
       "logo": "/api/public/team-logo?team=Pro%20League%20Belgium&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T19:45:00Z",
       "featured": false,
       "isHot": false,
@@ -1526,8 +235,8 @@
       "sportEmoji": "⚽",
       "eventType": "Ligue 1 🇫🇷",
       "logo": "/api/public/team-logo?team=Ligue%201%20%F0%9F%87%AB%F0%9F%87%B7&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T19:45:00Z",
       "featured": true,
       "isHot": true,
@@ -1545,8 +254,8 @@
       "sportEmoji": "⚽",
       "eventType": "Serie A 🇮🇹",
       "logo": "/posters/serie-a.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T19:45:00Z",
       "featured": true,
       "isHot": true,
@@ -1564,8 +273,8 @@
       "sportEmoji": "⚽",
       "eventType": "Ligue 1 🇫🇷",
       "logo": "/api/public/team-logo?team=Ligue%201%20%F0%9F%87%AB%F0%9F%87%B7&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T19:45:00Z",
       "featured": false,
       "isHot": false,
@@ -1583,8 +292,8 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga 2",
       "logo": "/posters/laliga.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:00:00Z",
       "featured": false,
       "isHot": false,
@@ -1602,8 +311,8 @@
       "sportEmoji": "⚽",
       "eventType": "Scottish Premiership",
       "logo": "/posters/premier-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:00:00Z",
       "featured": false,
       "isHot": false,
@@ -1621,8 +330,8 @@
       "sportEmoji": "⚽",
       "eventType": "Eredivisie",
       "logo": "/api/public/team-logo?team=Eredivisie&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:00:00Z",
       "featured": false,
       "isHot": false,
@@ -1640,8 +349,8 @@
       "sportEmoji": "⚽",
       "eventType": "La Liga",
       "logo": "/api/public/team-logo?team=La%20Liga&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:00:00Z",
       "featured": true,
       "isHot": true,
@@ -1659,8 +368,8 @@
       "sportEmoji": "⚽",
       "eventType": "Eredivisie",
       "logo": "/api/public/team-logo?team=Eredivisie&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:00:00Z",
       "featured": false,
       "isHot": false,
@@ -1678,8 +387,8 @@
       "sportEmoji": "🏒",
       "eventType": "NHL",
       "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:30:00Z",
       "featured": true,
       "isHot": true,
@@ -1697,8 +406,8 @@
       "sportEmoji": "🏆",
       "eventType": "Brasileirão",
       "logo": "/api/public/team-logo?team=Brasileir%C3%A3o&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-21T20:30:00Z",
       "featured": true,
       "isHot": true,
@@ -1742,7 +451,9 @@
           "directPlaybackPreferred": true
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "nz-vs-ind-20261113",
       "slug": "nz-vs-ind-20261113",
@@ -1880,6 +591,25 @@
       "sources": []
     },
     {
+      "id": "melbourne-united-vs-new-zealand-breakers-20261121",
+      "slug": "melbourne-united-vs-new-zealand-breakers-20261121",
+      "title": "Inter Miami CF vs Columbus Crew",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "MLS 🇺🇸",
+      "logo": "/api/public/team-logo?team=MLS%20%F0%9F%87%BA%F0%9F%87%B8&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-21T23:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Inter Miami CF",
+      "awayTeam": "Columbus Crew",
+      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/960720.png",
+      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/6011.png",
+      "sources": []
+    },
+    {
       "id": "warriors-vs-suns-20261103",
       "slug": "warriors-vs-suns-20261103",
       "title": "Panthers vs Sabres",
@@ -1896,6 +626,25 @@
       "awayTeam": "Sabres",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+      "sources": []
+    },
+    {
+      "id": "heerenveen-vs-nec-20261031",
+      "slug": "heerenveen-vs-nec-20261031",
+      "title": "Inter Miami vs Columbus Crew",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "MLS 🇺🇸",
+      "logo": "/api/public/team-logo?team=MLS%20%F0%9F%87%BA%F0%9F%87%B8&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-21T23:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Inter Miami",
+      "awayTeam": "Columbus Crew",
+      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/960720.png",
+      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/6011.png",
       "sources": []
     },
     {
