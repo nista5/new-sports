@@ -2,66 +2,46 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:59:20 AM 22-11-2026",
-  "fetched_at_utc": "2026-11-22T01:59:20.902724Z",
+  "last_update_time": "09:40:43 AM 22-11-2026",
+  "fetched_at_utc": "2026-11-22T09:40:43.375021Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 67,
-  "liveCount": 17,
-  "upcomingCount": 50,
+  "count": 55,
+  "liveCount": 1,
+  "upcomingCount": 54,
   "recentCount": 0,
   "live": [
     {
-      "id": "nz-vs-ind-20261113",
-      "slug": "nz-vs-ind-20261113",
-      "title": "New Zealand vs India",
+      "id": "wbbl-vs-wbbl-20261031",
+      "slug": "wbbl-vs-wbbl-20261031",
+      "title": "Womens Big Bash League",
       "sport": "Cricket",
       "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "eventType": "WBBL",
+      "logo": "/api/public/team-logo?team=WBBL&sport=cricket",
       "status": "live",
       "statusLabel": "LIVE",
-      "startTime": "2026-11-21T22:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "New Zealand",
-      "awayTeam": "India",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/nz.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/in.svg",
+      "startTime": "2026-11-22T08:10:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "WBBL",
+      "awayTeam": "T20 League",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/en/0/0a/Women%27s_Big_Bash_League_Logo.svg",
+      "awayLogo": "/api/public/team-logo?team=T20%20League&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
       "sources": [
         {
-          "title": "TNT SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "clearKeys": {
-            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS",
+          "title": "SKY CRICKET",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
           "directPlaybackPreferred": true
         },
         {
-          "title": "PRIME ENG",
+          "title": "FANCODE - FHD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mebvsdzu7s/out/v1/563c92c11fff4290a160e365f6996c34/cenc.mpd",
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "clearKeys": {
-            "fda7a391d6346eb3176d0379fdc094d0": "1ee285d5bec7f6855d51e3e5f630ad1f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PRIME HINDI",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szeafaauqf/out/v1/6b31170c3b5749928bff04fc71f02b06/cenc.mpd",
-          "clearKeys": {
-            "424a04fa4464fdb9d5f3d61ddf48776a": "85a5da47db9f57cdccdbac01c980aece"
+            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
           },
           "directPlaybackPreferred": true
         },
@@ -69,9 +49,9 @@
           "title": "WILLOW",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1rio9enthp/out/v1/349d14aa7815498f8c11ab98f7100aaa/cenc.mpd",
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ilhybzuiyi/out/v1/04f4624f561f4dd69467e1e219f03568/cenc.mpd",
           "clearKeys": {
-            "a478f5af8b826d44778571031c84e257": "ceabaa285b51b50a60cf5240715a6f28"
+            "f91b8bf06f3e791e41238b4190311c9e": "eff5b8fafef1f8b3d988be38ff7e539e"
           },
           "directPlaybackPreferred": true
         },
@@ -79,571 +59,82 @@
           "title": "WILLOW - ALT",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1rio9enthp/out/v1/349d14aa7815498f8c11ab98f7100aaa/cenc.mpd",
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ilhybzuiyi/out/v1/04f4624f561f4dd69467e1e219f03568/cenc.mpd",
           "clearKeys": {
-            "a478f5af8b826d44778571031c84e257": "ceabaa285b51b50a60cf5240715a6f28"
+            "f91b8bf06f3e791e41238b4190311c9e": "eff5b8fafef1f8b3d988be38ff7e539e"
           },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2011/ENG/master.m3u8?hdnea=exp=1795253706~acl=/*~id=907cb5701dc1437947ec36f6aa35c5e8-1795210506274~hmac=f0144eeb044f8441806d957548316db72245905ba97501f5794fe8194a303e31",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Cricbuzz",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://dai.google.com/linear/hls/event/HVE4ffO0R5CLFalgAF7QtQ/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "clippers-vs-raptors-20261103",
-      "slug": "clippers-vs-raptors-20261103",
-      "title": "Predators vs Penguins",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T23:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Predators",
-      "awayTeam": "Penguins",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
-      "sources": []
-    },
-    {
-      "id": "melbourne-united-vs-new-zealand-breakers-20261121",
-      "slug": "melbourne-united-vs-new-zealand-breakers-20261121",
-      "title": "Inter Miami CF vs Columbus Crew",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "MLS 🇺🇸",
-      "logo": "/api/public/team-logo?team=MLS%20%F0%9F%87%BA%F0%9F%87%B8&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T23:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Inter Miami CF",
-      "awayTeam": "Columbus Crew",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/960720.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/6011.png",
-      "sources": []
-    },
-    {
-      "id": "warriors-vs-suns-20261103",
-      "slug": "warriors-vs-suns-20261103",
-      "title": "Panthers vs Sabres",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-21T23:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Panthers",
-      "awayTeam": "Sabres",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
-      "sources": []
-    },
-    {
-      "id": "spurs-vs-jazz-20261103",
-      "slug": "spurs-vs-jazz-20261103",
-      "title": "Canadiens vs Flyers",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Canadiens",
-      "awayTeam": "Flyers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
-      "sources": []
-    },
-    {
-      "id": "nuggets-vs-trail-blazers-20261103",
-      "slug": "nuggets-vs-trail-blazers-20261103",
-      "title": "Senators vs Kings",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Senators",
-      "awayTeam": "Kings",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-      "sources": []
-    },
-    {
-      "id": "timberwolves-vs-bucks-20261103",
-      "slug": "timberwolves-vs-bucks-20261103",
-      "title": "Red Wings vs Islanders",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Red Wings",
-      "awayTeam": "Islanders",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-      "sources": [
-        {
-          "title": "SportsNet",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60584/load-playlist-multi?&.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "NBAPASS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://justpasstheball.online/live/sacramento-kings-vs-los-angeles-lakers.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "NBA",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://fernfiber.s3.ca-central-1.amazonaws.com/lakers.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "bruins-vs-blackhawks-20261031",
-      "slug": "bruins-vs-blackhawks-20261031",
-      "title": "Blues vs Devils",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Blues",
-      "awayTeam": "Devils",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "sources": []
-    },
-    {
-      "id": "predators-vs-lightning-20261031",
-      "slug": "predators-vs-lightning-20261031",
-      "title": "Jets vs Golden Knights",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Jets",
-      "awayTeam": "Golden Knights",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
-      "sources": []
-    },
-    {
-      "id": "red-wings-vs-blues-20261031",
-      "slug": "red-wings-vs-blues-20261031",
-      "title": "Maple Leafs vs Blue Jackets",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Maple Leafs",
-      "awayTeam": "Blue Jackets",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
-      "sources": []
-    },
-    {
-      "id": "lakers-vs-heat-20261103",
-      "slug": "lakers-vs-heat-20261103",
-      "title": "Bruins vs Capitals",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Bruins",
-      "awayTeam": "Capitals",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
-      "sources": []
-    },
-    {
-      "id": "hong-kong-sixes-vs-hong-kong-sixes-20261031",
-      "slug": "hong-kong-sixes-vs-hong-kong-sixes-20261031",
-      "title": "Chapecoense vs Cruzeiro",
-      "sport": "Sports",
-      "sportEmoji": "🏆",
-      "eventType": "Brasileirão",
-      "logo": "/api/public/team-logo?team=Brasileir%C3%A3o&sport=sports",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Chapecoense",
-      "awayTeam": "Cruzeiro",
-      "homeLogo": "/api/public/team-logo?team=Chapecoense&sport=Sports&colors=%236D9A5E%2C%23B4905E",
-      "awayLogo": "/api/public/team-logo?team=Cruzeiro&sport=Sports&colors=%235B64A4%2C%236E67A4",
-      "sources": []
-    },
-    {
-      "id": "hornets-vs-76ers-20261031",
-      "slug": "hornets-vs-76ers-20261031",
-      "title": "Knicks vs Trail Blazers",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T00:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Knicks",
-      "awayTeam": "Trail Blazers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "sources": []
-    },
-    {
-      "id": "bucks-vs-cavaliers-20261101",
-      "slug": "bucks-vs-cavaliers-20261101",
-      "title": "Spurs vs Pelicans",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Spurs",
-      "awayTeam": "Pelicans",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-      "sources": []
-    },
-    {
-      "id": "grizzlies-vs-kings-20261101",
-      "slug": "grizzlies-vs-kings-20261101",
-      "title": "Timberwolves vs Grizzlies",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Timberwolves",
-      "awayTeam": "Grizzlies",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-      "sources": []
-    },
-    {
-      "id": "atlante-vs-santos-20261107",
-      "slug": "atlante-vs-santos-20261107",
-      "title": "Pumas vs Monterrey",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Liga MX",
-      "logo": "/api/public/team-logo?team=Liga%20MX&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Pumas",
-      "awayTeam": "Monterrey",
-      "homeLogo": "/api/public/team-logo?team=Pumas&sport=Football&colors=%233F6AAB%2C%23526DAB",
-      "awayLogo": "/api/public/team-logo?team=Monterrey&sport=Football&colors=%23488285%2C%23818B85",
-      "sources": []
-    },
-    {
-      "id": "pelicans-vs-hawks-20261031",
-      "slug": "pelicans-vs-hawks-20261031",
-      "title": "Mavericks vs Clippers",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-22T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Mavericks",
-      "awayTeam": "Clippers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-      "sources": []
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "islanders-vs-oilers-20261031",
-      "slug": "islanders-vs-oilers-20261031",
-      "title": "Mammoth vs Ducks",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-22T02:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Mammoth",
-      "awayTeam": "Ducks",
-      "homeLogo": "/api/public/team-logo?team=Mammoth&sport=Hockey&colors=%23AA5AA9%2C%239757A9",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
-      "sources": []
-    },
-    {
-      "id": "canadiens-vs-penguins-20261031",
-      "slug": "canadiens-vs-penguins-20261031",
-      "title": "Sharks vs Kraken",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-22T03:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Sharks",
-      "awayTeam": "Kraken",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
-      "sources": []
-    },
-    {
-      "id": "canucks-vs-maple-leafs-20261031",
-      "slug": "canucks-vs-maple-leafs-20261031",
-      "title": "Canucks vs Wild",
-      "sport": "Hockey",
-      "sportEmoji": "🏒",
-      "eventType": "NHL",
-      "logo": "/api/public/team-logo?team=NHL&sport=hockey",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-22T03:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Canucks",
-      "awayTeam": "Wild",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "sources": []
-    },
-    {
-      "id": "spurs-vs-timberwolves-20261101",
-      "slug": "spurs-vs-timberwolves-20261101",
-      "title": "Kings vs Celtics",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-22T03:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Kings",
-      "awayTeam": "Celtics",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "sources": []
-    },
-    {
-      "id": "formula-1-mexico-grand-prix-20261031",
-      "slug": "formula-1-mexico-grand-prix-20261031",
-      "title": "Formula 1 - Las Vegas Grand Prix",
-      "sport": "Racing",
-      "sportEmoji": "🏎️",
-      "eventType": "F1",
-      "logo": "/api/public/team-logo?team=F1&sport=racing",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-22T04:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Formula 1",
-      "awayTeam": "Las Vegas Grand Prix",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg",
-      "sources": [
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "clearKeys": {
-            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SporTV BR",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
-          "clearKeys": {
-            "902e5ec0e3d05e665daa32fc23f4f59e": "7b2322a273843921a43e2c61dac7cae3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "CANAL5",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
-          "clearKeys": {
-            "d695093ea3e66d75a4d213a3e2cbf360": "01be3f645e89a067d2786c295f68dde4"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Sportscast",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/0a4b8981-9dac-4551-bdfe-b23d10b10693/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY F1 Italia",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://g006-lin-it-cmaf-prd-cf.pcdn07.cssott02.com/v~1-0-0_e~1794237553_f~0_g~1_s~06401810-3867-49bc-a63e-d34f86352cde_u~87a011d41e92150808e7bdd91288d4bb95e7388a55e8b19fc38bff12e3040e928e4f7ce0cc88785be8f16abd8d7f3340_k~A_l~70_x~d64b3d893270ab7ff1a0726a3fe0bd96/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd",
-          "clearKeys": {
-            "1118d83348830358060d408a72f56f29": "648378946f2f70f43af47ff9bf3e329b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "clearKeys": {
-            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY SPORTS F1 DE",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd?",
-          "clearKeys": {
-            "0d7d09d646a2a4edd51b87563abe77a3": "a1e63461298a129daa947f42cbad4aa2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Sky Sports F1",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60456/load-playlist-multi?",
           "directPlaybackPreferred": true
         },
         {
           "title": "Live Xo Low",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "http://193.47.62.44/hls/QRRRQQQ.m3u8",
+          "streamURL": "http://193.47.62.41/hls/FFFFE.m3u8",
           "directPlaybackPreferred": true
         },
         {
-          "title": "RUSSIA FEED",
+          "title": "TAPMAD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/95c73cc7c593366f037c6226257d5999/index.m3u8?s=Cwl4gmJ5ko3uFoGUTIRGpg&e=1795307320&scheme=https",
+          "streamURL": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "abu-dhabi-vs-t10-league-20261107",
+      "slug": "abu-dhabi-vs-t10-league-20261107",
+      "title": "International League T20",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Cricket",
+      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T10:00:00Z",
+      "featured": true,
+      "isHot": true,
+      "homeTeam": "International League T20",
+      "awayTeam": "Cricket",
+      "homeLogo": "/api/public/team-logo?team=International%20League%20T20&sport=Cricket&colors=%234E8697%2C%23BB8297",
+      "awayLogo": "/api/public/team-logo?team=Cricket&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
+      "sources": []
+    },
+    {
+      "id": "india-a-vs-pakistan-a-20261122",
+      "slug": "india-a-vs-pakistan-a-20261122",
+      "title": "India A vs Pakistan A",
+      "sport": "Sports",
+      "sportEmoji": "🏆",
+      "eventType": "Asia Cup",
+      "logo": "/api/public/team-logo?team=Asia%20Cup&sport=sports",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T10:00:54Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "India A",
+      "awayTeam": "Pakistan A",
+      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/in.svg",
+      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/pk.svg",
+      "sources": [
+        {
+          "title": "SportDigital Fussball",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
+          "clearKeys": {
+            "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
+          },
           "directPlaybackPreferred": true
         },
         {
-          "title": "DAZN ESPANOL",
+          "title": "Live Xo",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://taifood-blog.asia/embed/las-vegas-grand-prix---practice-3-32450",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY SPORTS",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://taifood-blog.asia/embed/f1/2026/las-vegas/fp3",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "APPLE TV",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://taifood-blog.asia/embed/las-vegas-grand-prix---practice-3-32448",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY ITALIA",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://taifood-blog.asia/embed/so-paulo-grand-prix---race-31869",
+          "streamURL": "https://live.vivo155.com/live/sd-1-4552259.m3u8?txSecret=6eace526c665b400d8aadac5c1e3fd3c&txTime=6B01CB7C",
           "directPlaybackPreferred": true
         }
       ]
@@ -668,6 +159,25 @@
       "sources": []
     },
     {
+      "id": "psv-vs-willem-ii-20261031",
+      "slug": "psv-vs-willem-ii-20261031",
+      "title": "Italita T10",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Cricket",
+      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T10:30:00Z",
+      "featured": true,
+      "isHot": true,
+      "homeTeam": "Italita T10",
+      "awayTeam": "Cricket",
+      "homeLogo": "/posters/abu-dhabi-t10-league.svg",
+      "awayLogo": "/api/public/team-logo?team=Cricket&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
+      "sources": []
+    },
+    {
       "id": "portsmouth-vs-stoke-20261107",
       "slug": "portsmouth-vs-stoke-20261107",
       "title": "Twente vs Willem II",
@@ -684,7 +194,22 @@
       "awayTeam": "Willem II",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8611.png",
       "awayLogo": "/api/public/team-logo?team=Willem%20II&sport=Football&colors=%23A05566%2C%23595F66",
-      "sources": []
+      "sources": [
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/Y444.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60596/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "jets-vs-raiders-20261101",
@@ -779,7 +304,56 @@
       "awayTeam": "Villarreal",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
-      "sources": []
+      "sources": [
+        {
+          "title": "FUBO SPORTS",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2vymmad2st/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "clearKeys": {
+            "1790bcaba3ab56be928ab458f11bac7e": "6c2b33413d2847d4e1408639b44558cf"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PEACOCK TV",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60599/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FUBO SPORTS ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/2vymmad2st/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "clearKeys": {
+            "1790bcaba3ab56be928ab458f11bac7e": "6c2b33413d2847d4e1408639b44558cf"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/MMMMAA.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://www.rtmpcdn.com/live/9f2c9d62-3470-458d-bf28-846f387cef9e.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60599/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "nurnberg-vs-darmstadt-20261107",
@@ -798,7 +372,22 @@
       "awayTeam": "Beşiktaş",
       "homeLogo": "/api/public/team-logo?team=Konyaspor&sport=Football&colors=%23B59279%2C%237C8979",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10188.png",
-      "sources": []
+      "sources": [
+        {
+          "title": "QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60603/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/Y444AAAA.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "osnabruck-vs-kaiserslautern-20261107",
@@ -925,7 +514,15 @@
       "awayTeam": "ADO",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
       "awayLogo": "/api/public/team-logo?team=ADO&sport=Football&colors=%23BB886C%2C%234E8C6C",
-      "sources": []
+      "sources": [
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/Y444AAA.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "bristol-city-vs-norwich-20261107",
@@ -944,7 +541,15 @@
       "awayTeam": "AZ",
       "homeLogo": "/api/public/team-logo?team=Sparta&sport=Football&colors=%235E8A92%2C%234B8792",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10229.png",
-      "sources": []
+      "sources": [
+        {
+          "title": "QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60604/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "jaguars-vs-colts-20261101",
@@ -1001,7 +606,28 @@
       "awayTeam": "Mainz 05",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8406.png",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9905.png",
-      "sources": []
+      "sources": [
+        {
+          "title": "SKY SPORT DE",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
+          "clearKeys": {
+            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORTS EPL DE",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
+          "clearKeys": {
+            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "ceuta-vs-sporting-20261101",
@@ -1020,7 +646,22 @@
       "awayTeam": "Real Sociedad",
       "homeLogo": "/api/public/team-logo?team=Racing%20Club&sport=Football&colors=%239E8E70%2C%238B8B70",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
-      "sources": []
+      "sources": [
+        {
+          "title": "Live Xo",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60601/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.59/hls/MMMM.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "az-vs-groningen-20261108",
@@ -1077,7 +718,22 @@
       "awayTeam": "Eyüpspor",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10237.png",
       "awayLogo": "/api/public/team-logo?team=Ey%C3%BCpspor&sport=Football&colors=%23A85F88%2C%23616988",
-      "sources": []
+      "sources": [
+        {
+          "title": "QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60597/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/Y444A.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "isl-vs-isl-20261101",
@@ -1134,7 +790,18 @@
       "awayTeam": "Man Utd",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8650.png",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-      "sources": []
+      "sources": [
+        {
+          "title": "SKY SPORTS EPL",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
+          "clearKeys": {
+            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "cowboys-vs-cardinals-20261101",
@@ -1154,6 +821,66 @@
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9891.png",
       "sources": []
+    },
+    {
+      "id": "atp-paris-vs-atp-paris-20261106",
+      "slug": "atp-paris-vs-atp-paris-20261106",
+      "title": "ATP 250 vs Stockholm Open",
+      "sport": "Tennis",
+      "sportEmoji": "🎾",
+      "eventType": "Tennis",
+      "logo": "/api/public/team-logo?team=Tennis&sport=tennis",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T17:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "ATP 250",
+      "awayTeam": "Stockholm Open",
+      "homeLogo": "/api/public/team-logo?team=ATP%20250&sport=Tennis&colors=%23726C63%2C%235F6963",
+      "awayLogo": "/api/public/team-logo?team=Stockholm%20Open&sport=Tennis&colors=%2382548D%2C%236F518D",
+      "sources": [
+        {
+          "title": "ATP 250",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?",
+          "clearKeys": {
+            "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WTA FINALS",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
+          "clearKeys": {
+            "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TENNIS CHANNEL 2",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
+          "clearKeys": {
+            "59f50679c9e60963bd0cb6640992aaaa": "8685817c4d31f322e08940feeae2855a"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORT TENNIS",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "clearKeys": {
+            "e8d550a86ee5c31e6b62f5fa287db43d": "11184b37c42d384033b966dbea535b4f"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "heerenveen-vs-feyenoord-20261108",
@@ -1191,7 +918,15 @@
       "awayTeam": "Málaga",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
       "awayLogo": "/api/public/team-logo?team=M%C3%A1laga&sport=Football&colors=%233E8BFF%2C%2312141A",
-      "sources": []
+      "sources": [
+        {
+          "title": "Live Xo",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60600/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "stars-vs-blue-jackets-20261101",
@@ -1289,6 +1024,25 @@
       "sources": []
     },
     {
+      "id": "steelers-vs-browns-20261101",
+      "slug": "steelers-vs-browns-20261101",
+      "title": "Chiefs vs Cardinals",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "NFL",
+      "logo": "/api/public/team-logo?team=NFL&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T18:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Chiefs",
+      "awayTeam": "Cardinals",
+      "homeLogo": "/api/public/team-logo?team=Chiefs&sport=Football&colors=%23B5AE49%2C%237CA549",
+      "awayLogo": "/api/public/team-logo?team=Cardinals&sport=Football&colors=%23766396%2C%23636096",
+      "sources": []
+    },
+    {
       "id": "oldham-vs-sheffield-wed-20261108",
       "slug": "oldham-vs-sheffield-wed-20261108",
       "title": "Lions vs Buccaneers",
@@ -1305,6 +1059,25 @@
       "awayTeam": "Buccaneers",
       "homeLogo": "/api/public/team-logo?team=Lions&sport=Football&colors=%23B8A34C%2C%2371AD4C",
       "awayLogo": "/api/public/team-logo?team=Buccaneers&sport=Football&colors=%237C5A4C%2C%23B5634C",
+      "sources": []
+    },
+    {
+      "id": "buccaneers-vs-falcons-20261101",
+      "slug": "buccaneers-vs-falcons-20261101",
+      "title": "Eagles vs Steelers",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "NFL",
+      "logo": "/api/public/team-logo?team=NFL&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T18:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Eagles",
+      "awayTeam": "Steelers",
+      "homeLogo": "/api/public/team-logo?team=Eagles&sport=Football&colors=%23A85783%2C%23616183",
+      "awayLogo": "/api/public/team-logo?team=Steelers&sport=Football&colors=%236C4BA3%2C%23A554A3",
       "sources": []
     },
     {
@@ -1419,6 +1192,63 @@
       "awayTeam": "Atlético Madrid",
       "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
       "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "sources": []
+    },
+    {
+      "id": "rams-vs-chargers-20261101",
+      "slug": "rams-vs-chargers-20261101",
+      "title": "Chargers vs Jets",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "NFL",
+      "logo": "/api/public/team-logo?team=NFL&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T21:05:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Chargers",
+      "awayTeam": "Jets",
+      "homeLogo": "/api/public/team-logo?team=Chargers&sport=Football&colors=%23465377%2C%23B34F77",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
+      "sources": []
+    },
+    {
+      "id": "broncos-vs-chiefs-20261101",
+      "slug": "broncos-vs-chiefs-20261101",
+      "title": "Broncos vs Raiders",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "NFL",
+      "logo": "/api/public/team-logo?team=NFL&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T21:25:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Broncos",
+      "awayTeam": "Raiders",
+      "homeLogo": "/api/public/team-logo?team=Broncos&sport=Football&colors=%23653F5C%2C%23ACB55B",
+      "awayLogo": "/api/public/team-logo?team=Raiders&sport=Football&colors=%23AD6842%2C%23745F42",
+      "sources": []
+    },
+    {
+      "id": "dolphins-vs-patriots-20261101",
+      "slug": "dolphins-vs-patriots-20261101",
+      "title": "Giants vs Jaguars",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "NFL",
+      "logo": "/api/public/team-logo?team=NFL&sport=football",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-22T21:25:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Giants",
+      "awayTeam": "Jaguars",
+      "homeLogo": "/api/public/team-logo?team=Giants&sport=Football&colors=%23915E91%2C%23585591",
+      "awayLogo": "/api/public/team-logo?team=Jaguars&sport=Football&colors=%23409841%2C%2379A141",
       "sources": []
     },
     {
@@ -1552,7 +1382,69 @@
       "awayTeam": "Magomedov",
       "homeLogo": "/api/public/team-logo?team=UFC%20Fight%20Night%3A%20Adesanya&sport=Boxing&colors=%2370914A%2C%23A99A4A",
       "awayLogo": "/api/public/team-logo?team=Magomedov&sport=Boxing&colors=%23664F48%2C%23534C48",
-      "sources": []
+      "sources": [
+        {
+          "title": "TNT SPORTS",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "clearKeys": {
+            "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "UFC TV",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
+          "clearKeys": {
+            "a49085f8da5e65af1efff0edac830b1f": "4659bc58a85c062e3fe0c039a446fe47"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SportsNet",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd",
+          "clearKeys": {
+            "60de674d9db66df9ba090e06871d3554": "18071eac168232fc3d45549049c1de6b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/60608/load-playlist-multi?",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PARAMOUNT+",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4qdgd4mmo9/out/v1/0a47a5d7670a45809470b9f166bfe881/cenc.mpd",
+          "clearKeys": {
+            "2500035f00c78f8af6ac34417b56ad1a": "055b8962417dc85371837afe265cb0b9"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "UFC",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "Live Xo Low",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.192/hls/FEEEEQ.m3u8?",
+          "directPlaybackPreferred": true
+        }
+      ]
     }
   ],
   "recent": []
