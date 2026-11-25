@@ -2,186 +2,14 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:18:49 AM 25-11-2026",
-  "fetched_at_utc": "2026-11-25T05:18:49.621917Z",
+  "last_update_time": "03:56:45 PM 25-11-2026",
+  "fetched_at_utc": "2026-11-25T15:56:45.554558Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 68,
-  "liveCount": 3,
-  "upcomingCount": 65,
+  "count": 61,
+  "liveCount": 12,
+  "upcomingCount": 49,
   "recentCount": 0,
   "live": [
-    {
-      "id": "pelicans-vs-hawks-20261031",
-      "slug": "pelicans-vs-hawks-20261031",
-      "title": "Nuggets vs Mavericks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "/api/public/team-logo?team=NBA&sport=basketball",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-25T03:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Nuggets",
-      "awayTeam": "Mavericks",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-      "sources": [
-        {
-          "title": "SKY SPORTS MIX",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "clearKeys": {
-            "fa23a7c0d9c82f0c7b113506e202af8c": "a883237ef30932b731f71aa59a0805c0"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY TOP EVENT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "clearKeys": {
-            "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "NBA",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://taifood-blog.asia/embed/nba/2026-11-23/okc-ind",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "aston-villa-vs-fulham-20261031",
-      "slug": "aston-villa-vs-fulham-20261031",
-      "title": "San Jose vs Houston",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "MLS 🇺🇸",
-      "logo": "/api/public/team-logo?team=MLS%20%F0%9F%87%BA%F0%9F%87%B8&sport=football",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-25T03:15:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "San Jose",
-      "awayTeam": "Houston",
-      "homeLogo": "/api/public/team-logo?team=San%20Jose&sport=Football&colors=%2361B24D%2C%23A8A84D",
-      "awayLogo": "/api/public/team-logo?team=Houston&sport=Football&colors=%237F7961%2C%23927C61",
-      "sources": [
-        {
-          "title": "TSN SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "clearKeys": {
-            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN5 SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "clearKeys": {
-            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FOX DEPORTES",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "clearKeys": {
-            "d1a163914db8ffad2c3e94f979896a0d": "9728800a3959aafdd5b0bcfbf3768811"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FOX SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "clearKeys": {
-            "5466ebd70704bdeb657f0abf3c5ca4ef": "bdd79b72d8e48ed483aa623cc38a8a16"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.55/hls/TCCCAAAq.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "sl-w-vs-ire-w-20261125",
-      "slug": "sl-w-vs-ire-w-20261125",
-      "title": "SL-W vs IRE-W",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-25T05:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "SL-W",
-      "awayTeam": "IRE-W",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/lk.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/ie.svg",
-      "sources": [
-        {
-          "title": "ICC TV",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1795611667~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtNWCxDUixTVixHVCxITixOSSxQQSxBUixCTyxCUixDTCxDTyxFQyxQWSxQRSxVWSxWRSxDVSxETyxIVCxDQSxVUyxJTixQSyxMSyxBTyxCSixCVyxCRixCSSxDVixDTSxDRixURCxLTSxDRyxDRCxDSSxESixHUSxFUixFVCxHQSxHTSxHSCxHTixHVyxLRSxMUyxMUixNRyxNVyxNVSxNUixNWixOQSxORSxORyxSVyxTVCxTTixTQyxTTCxTTyxaQSxTUyxTRCxUWixURyxVRyxaTSxaVyxTWixHQixJRSxNTA%3D%3D~hmac=4ed01ab6aa29bd351e32f28d32824ab041e42cd3744ccac7d66d936605363790/manifest.mpd?vcfilter=f4fc6796-0bc7-4b43-b9a6-db875faeaa76&",
-          "clearKeys": {
-            "39bd302cdeed3710a89fb004d232ab67": "9869f804ba18d7e508cbff781829221c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/1919602814160125952/pl/t5p2RHLI21i-hXga.m3u8?variant_version=1&tag=14",
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "melbourne-victory-vs-viettel-20261125",
-      "slug": "melbourne-victory-vs-viettel-20261125",
-      "title": "Melbourne Victory vs Viettel",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T07:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Melbourne Victory",
-      "awayTeam": "Viettel",
-      "homeLogo": "/api/public/team-logo?team=Melbourne%20Victory&sport=Football&colors=%23B146A7%2C%23783DA7",
-      "awayLogo": "/api/public/team-logo?team=Viettel&sport=Football&colors=%233E78A3%2C%23AB74A3",
-      "sources": []
-    },
     {
       "id": "al-hilal-vs-al-fateh-20261031",
       "slug": "al-hilal-vs-al-fateh-20261031",
@@ -190,8 +18,8 @@
       "sportEmoji": "🏏",
       "eventType": "Cricket",
       "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T08:00:00Z",
       "featured": true,
       "isHot": true,
@@ -202,112 +30,22 @@
       "sources": []
     },
     {
-      "id": "wbbl-vs-wbbl-20261031",
-      "slug": "wbbl-vs-wbbl-20261031",
-      "title": "Womens Big Bash League",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "WBBL",
-      "logo": "/api/public/team-logo?team=WBBL&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T08:10:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "WBBL",
-      "awayTeam": "T20 League",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/en/0/0a/Women%27s_Big_Bash_League_Logo.svg",
-      "awayLogo": "/api/public/team-logo?team=T20%20League&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": [
-        {
-          "title": "SKY CRICKET",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "clearKeys": {
-            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ilhybzuiyi/out/v1/04f4624f561f4dd69467e1e219f03568/cenc.mpd",
-          "clearKeys": {
-            "f91b8bf06f3e791e41238b4190311c9e": "eff5b8fafef1f8b3d988be38ff7e539e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ilhybzuiyi/out/v1/04f4624f561f4dd69467e1e219f03568/cenc.mpd",
-          "clearKeys": {
-            "f91b8bf06f3e791e41238b4190311c9e": "eff5b8fafef1f8b3d988be38ff7e539e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/FFFFE.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
       "id": "kashima-vs-jeonbuk-20261125",
       "slug": "kashima-vs-jeonbuk-20261125",
-      "title": "Kashima vs Jeonbuk",
+      "title": "Sporting U19 vs Manchester U19",
       "sport": "Football",
       "sportEmoji": "⚽",
-      "eventType": "AFC Champions Elite",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T10:00:00Z",
+      "eventType": "UEFA Youth",
+      "logo": "/api/public/team-logo?team=UEFA%20Youth&sport=football",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-25T13:00:00Z",
       "featured": false,
       "isHot": false,
-      "homeTeam": "Kashima",
-      "awayTeam": "Jeonbuk",
-      "homeLogo": "/api/public/team-logo?team=Kashima&sport=Football&colors=%23B15A49%2C%23785149",
-      "awayLogo": "/api/public/team-logo?team=Jeonbuk&sport=Football&colors=%23438A9C%2C%23568D9C",
-      "sources": []
-    },
-    {
-      "id": "gamba-osaka-vs-port-fc-20261125",
-      "slug": "gamba-osaka-vs-port-fc-20261125",
-      "title": "Gamba Osaka vs Port FC",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Elite",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T10:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Gamba Osaka",
-      "awayTeam": "Port FC",
-      "homeLogo": "/api/public/team-logo?team=Gamba%20Osaka&sport=Football&colors=%234376AA%2C%235679AA",
-      "awayLogo": "/api/public/team-logo?team=Port%20FC&sport=Football&colors=%237242AA%2C%235F3FAA",
+      "homeTeam": "Sporting U19",
+      "awayTeam": "Manchester U19",
+      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
+      "awayLogo": "/api/public/team-logo?team=Manchester%20U19&sport=Football&colors=%2379565E%2C%23404D5E",
       "sources": []
     },
     {
@@ -318,72 +56,15 @@
       "sportEmoji": "🏏",
       "eventType": "Cricket",
       "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T11:30:00Z",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-25T13:15:00Z",
       "featured": true,
       "isHot": true,
       "homeTeam": "Italita T10",
       "awayTeam": "Cricket",
       "homeLogo": "/posters/abu-dhabi-t10-league.svg",
       "awayLogo": "/api/public/team-logo?team=Cricket&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": []
-    },
-    {
-      "id": "persib-vs-fc-seoul-20261125",
-      "slug": "persib-vs-fc-seoul-20261125",
-      "title": "Persib vs FC Seoul",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T12:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Persib",
-      "awayTeam": "FC Seoul",
-      "homeLogo": "/api/public/team-logo?team=Persib&sport=Football&colors=%237240B7%2C%235F3DB7",
-      "awayLogo": "/api/public/team-logo?team=FC%20Seoul&sport=Football&colors=%23955446%2C%235C4B46",
-      "sources": []
-    },
-    {
-      "id": "uganda-u17-vs-new-caledonia-u17-20261125",
-      "slug": "uganda-u17-vs-new-caledonia-u17-20261125",
-      "title": "Uganda U17 vs New Caledonia U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T12:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Uganda U17",
-      "awayTeam": "New Caledonia U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/ug.svg",
-      "awayLogo": "/api/public/team-logo?team=New%20Caledonia%20U17&sport=Football&colors=%237093BA%2C%23A99CBA",
-      "sources": []
-    },
-    {
-      "id": "ecuador-u17-vs-south-korea-u17-20261125",
-      "slug": "ecuador-u17-vs-south-korea-u17-20261125",
-      "title": "Ecuador U17 vs South Korea U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-25T12:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Ecuador U17",
-      "awayTeam": "South Korea U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/ec.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/kr.svg",
       "sources": []
     },
     {
@@ -394,8 +75,8 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T13:30:00Z",
       "featured": false,
       "isHot": false,
@@ -413,8 +94,8 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T13:30:00Z",
       "featured": false,
       "isHot": false,
@@ -432,8 +113,8 @@
       "sportEmoji": "⚽",
       "eventType": "AFC Champions Two",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T13:45:00Z",
       "featured": false,
       "isHot": false,
@@ -451,8 +132,8 @@
       "sportEmoji": "🏏",
       "eventType": "Cricket",
       "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T14:30:00Z",
       "featured": true,
       "isHot": true,
@@ -538,8 +219,8 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T14:30:00Z",
       "featured": false,
       "isHot": false,
@@ -557,8 +238,8 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T14:30:00Z",
       "featured": false,
       "isHot": false,
@@ -569,6 +250,25 @@
       "sources": []
     },
     {
+      "id": "gamba-osaka-vs-port-fc-20261125",
+      "slug": "gamba-osaka-vs-port-fc-20261125",
+      "title": "Italy vs South Korea",
+      "sport": "Tennis",
+      "sportEmoji": "🎾",
+      "eventType": "Tennis",
+      "logo": "/api/public/team-logo?team=Tennis&sport=tennis",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-25T15:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "Italy",
+      "awayTeam": "South Korea",
+      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/it.svg",
+      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/kr.svg",
+      "sources": []
+    },
+    {
       "id": "denmark-u17-vs-argentina-u17-20261125",
       "slug": "denmark-u17-vs-argentina-u17-20261125",
       "title": "Denmark U17 vs Argentina U17",
@@ -576,8 +276,8 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T15:30:00Z",
       "featured": false,
       "isHot": false,
@@ -595,8 +295,8 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-25T15:30:00Z",
       "featured": false,
       "isHot": false,
@@ -605,7 +305,9 @@
       "homeLogo": "https://hatscripts.github.io/circle-flags/flags/au.svg",
       "awayLogo": "https://hatscripts.github.io/circle-flags/flags/mz.svg",
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "muharraq-vs-arkadag-20261125",
       "slug": "muharraq-vs-arkadag-20261125",
@@ -1548,6 +1250,25 @@
       "awayTeam": "SmackDown",
       "homeLogo": "/posters/wwe-raw.svg",
       "awayLogo": "/posters/wwe-smackdown.svg",
+      "sources": []
+    },
+    {
+      "id": "wwe-nxt-20261104",
+      "slug": "wwe-nxt-20261104",
+      "title": "🥊 WWE NXT",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "WWE Friday Night SmackDown",
+      "logo": "/posters/wwe-smackdown.svg",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-02T01:00:00Z",
+      "featured": false,
+      "isHot": false,
+      "homeTeam": "WWE",
+      "awayTeam": "NXT",
+      "homeLogo": "/posters/wwe-raw.svg",
+      "awayLogo": "/posters/wwe-nxt.svg",
       "sources": []
     },
     {
