@@ -2,1501 +2,1695 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:47:42 AM 26-11-2026",
-  "fetched_at_utc": "2026-11-26T08:47:42.223741Z",
+  "last_update_time": "06:54:21 PM 26-11-2026",
+  "fetched_at_utc": "2026-11-26T18:54:21.441830Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 70,
-  "liveCount": 1,
-  "upcomingCount": 69,
+  "count": 84,
+  "liveCount": 84,
+  "upcomingCount": 0,
   "recentCount": 0,
   "live": [
     {
-      "id": "wbbl-vs-wbbl-20261031",
-      "slug": "wbbl-vs-wbbl-20261031",
-      "title": "Womens Big Bash League",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "WBBL",
-      "logo": "/api/public/team-logo?team=WBBL&sport=cricket",
+      "id": "21847",
+      "title": "Saudi Pro League",
+      "category": "Football",
       "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-26T08:10:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "WBBL",
-      "awayTeam": "T20 League",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/en/0/0a/Women%27s_Big_Bash_League_Logo.svg",
-      "awayLogo": "/api/public/team-logo?team=T20%20League&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": [
-        {
-          "title": "SKY CRICKET",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/taxqemjrrj/out/v1/263d4c148e61455db6b04c2413d6a152/cenc.mpd",
-          "clearKeys": {
-            "3f5ea90db87fe08afdd98d45ed35b738": "bb6170ee6b9e08576c32f534ee44c3e2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW - ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/taxqemjrrj/out/v1/263d4c148e61455db6b04c2413d6a152/cenc.mpd",
-          "clearKeys": {
-            "3f5ea90db87fe08afdd98d45ed35b738": "bb6170ee6b9e08576c32f534ee44c3e2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/FFFFE.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "great-britain-vs-germany-20261126",
-      "slug": "great-britain-vs-germany-20261126",
-      "title": "Great Britain vs Germany",
-      "sport": "Tennis",
-      "sportEmoji": "🎾",
-      "eventType": "Tennis",
-      "logo": "/api/public/team-logo?team=Tennis&sport=tennis",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T09:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Great Britain",
-      "awayTeam": "Germany",
-      "homeLogo": "/api/public/team-logo?team=Great%20Britain&sport=Tennis&colors=%23506099%2C%23896999",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/de.svg",
-      "sources": []
+      "startTime": "2026/11/26 17:30:00 +0000",
+      "channel": "Al Faisaly vs Diriyah",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "teamA": {
+        "name": "Al Faisaly",
+        "logo": "https://img.sofascore.com/api/v1/team/56035/image"
+      },
+      "teamB": {
+        "name": "Diriyah",
+        "logo": "https://img.sofascore.com/api/v1/team/853574/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "kuching-vs-ppcfc-20261126",
-      "slug": "kuching-vs-ppcfc-20261126",
-      "title": "Kuching vs PPCFC",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T10:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Kuching",
-      "awayTeam": "PPCFC",
-      "homeLogo": "/api/public/team-logo?team=Kuching&sport=Football&colors=%23AA3FA7%2C%23973CA7",
-      "awayLogo": "/api/public/team-logo?team=PPCFC&sport=Football&colors=%236B71A5%2C%237E74A5",
-      "sources": []
+      "id": "21821",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "SK Brann vs AGF",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "SK Brann",
+        "logo": "https://img.sofascore.com/api/v1/team/1159/image"
+      },
+      "teamB": {
+        "name": "AGF",
+        "logo": "https://img.sofascore.com/api/v1/team/1291/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "gangwon-vs-kitchee-20261126",
-      "slug": "gangwon-vs-kitchee-20261126",
-      "title": "Gangwon vs Kitchee",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T10:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Gangwon",
-      "awayTeam": "Kitchee",
-      "homeLogo": "/api/public/team-logo?team=Gangwon&sport=Football&colors=%236AB692%2C%2357B392",
-      "awayLogo": "/api/public/team-logo?team=Kitchee&sport=Football&colors=%235A3E81%2C%2347BB80",
-      "sources": []
+      "id": "21822",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Brighton & Hove Albion vs Universitatea Craiova",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "Brighton & Hove Albion",
+        "logo": "https://img.sofascore.com/api/v1/team/30/image"
+      },
+      "teamB": {
+        "name": "Universitatea Craiova",
+        "logo": "https://img.sofascore.com/api/v1/team/116223/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "tampines-rovers-vs-shenhua-20261126",
-      "slug": "tampines-rovers-vs-shenhua-20261126",
-      "title": "Tampines Rovers vs Shenhua",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T10:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Tampines Rovers",
-      "awayTeam": "Shenhua",
-      "homeLogo": "/api/public/team-logo?team=Tampines%20Rovers&sport=Football&colors=%23B6B85E%2C%23A3B55E",
-      "awayLogo": "/api/public/team-logo?team=Shenhua&sport=Football&colors=%23934C6C%2C%23A64F6C",
-      "sources": []
+      "id": "21827",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "FK Jablonec vs FC Lugano",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "FK Jablonec",
+        "logo": "https://img.sofascore.com/api/v1/team/2205/image"
+      },
+      "teamB": {
+        "name": "FC Lugano",
+        "logo": "https://img.sofascore.com/api/v1/team/2443/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "india-a-vs-sri-lanka-a-20261126",
-      "slug": "india-a-vs-sri-lanka-a-20261126",
-      "title": "India A vs Sri Lanka A",
-      "sport": "Sports",
-      "sportEmoji": "🏆",
-      "eventType": "Asia Cup",
-      "logo": "/api/public/team-logo?team=Asia%20Cup&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T10:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "India A",
-      "awayTeam": "Sri Lanka A",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/in.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/lk.svg",
-      "sources": []
+      "id": "21825",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Heart of Midlothian vs AS Monaco",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "Heart of Midlothian",
+        "logo": "https://img.sofascore.com/api/v1/team/2353/image"
+      },
+      "teamB": {
+        "name": "AS Monaco",
+        "logo": "https://img.sofascore.com/api/v1/team/1653/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "psv-vs-willem-ii-20261031",
-      "slug": "psv-vs-willem-ii-20261031",
-      "title": "Italita T10",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T11:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Italita T10",
-      "awayTeam": "Cricket",
-      "homeLogo": "/posters/abu-dhabi-t10-league.svg",
-      "awayLogo": "/api/public/team-logo?team=Cricket&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": []
+      "id": "21828",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Pafos FC vs FC Midtjylland",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "Pafos FC",
+        "logo": "https://img.sofascore.com/api/v1/team/171626/image"
+      },
+      "teamB": {
+        "name": "FC Midtjylland",
+        "logo": "https://img.sofascore.com/api/v1/team/1289/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "pathum-utd-vs-lion-city-sailors-20261126",
-      "slug": "pathum-utd-vs-lion-city-sailors-20261126",
-      "title": "Pathum Utd vs Lion City Sailors",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T12:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Pathum Utd",
-      "awayTeam": "Lion City Sailors",
-      "homeLogo": "/api/public/team-logo?team=Pathum%20Utd&sport=Football&colors=%2382977C%2C%236F947C",
-      "awayLogo": "/api/public/team-logo?team=Lion%20City%20Sailors&sport=Football&colors=%2397457D%2C%23AA487D",
-      "sources": []
+      "id": "21801",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Beşiktaş JK vs Hapoel Be'er Sheva",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Beşiktaş JK",
+        "logo": "https://img.sofascore.com/api/v1/team/3050/image"
+      },
+      "teamB": {
+        "name": "Hapoel Be'er Sheva",
+        "logo": "https://img.sofascore.com/api/v1/team/5202/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "tai-po-vs-adelaide-united-20261126",
-      "slug": "tai-po-vs-adelaide-united-20261126",
-      "title": "Tai Po vs Adelaide United",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "AFC Champions Two",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T12:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Tai Po",
-      "awayTeam": "Adelaide United",
-      "homeLogo": "/api/public/team-logo?team=Tai%20Po&sport=Football&colors=%2393BB4A%2C%23A63E4B",
-      "awayLogo": "/api/public/team-logo?team=Adelaide%20United&sport=Football&colors=%238861A2%2C%23416BA2",
-      "sources": []
+      "id": "21802",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Celta Vigo vs Bournemouth",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Celta Vigo",
+        "logo": "https://img.sofascore.com/api/v1/team/2821/image"
+      },
+      "teamB": {
+        "name": "Bournemouth",
+        "logo": "https://img.sofascore.com/api/v1/team/60/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "svay-rieng-vs-machida-zelvia-20261126",
-      "slug": "svay-rieng-vs-machida-zelvia-20261126",
-      "title": "Svay Rieng vs Machida Zelvia",
-      "sport": "Sports",
-      "sportEmoji": "🏆",
-      "eventType": "League Two 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=League%20Two%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T12:15:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Svay Rieng",
-      "awayTeam": "Machida Zelvia",
-      "homeLogo": "/api/public/team-logo?team=Svay%20Rieng&sport=Sports&colors=%2344AE9A%2C%237DB79A",
-      "awayLogo": "/api/public/team-logo?team=Machida%20Zelvia&sport=Sports&colors=%235B64A4%2C%236E67A4",
-      "sources": []
+      "id": "21803",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "GNK Dinamo Zagreb vs Bayer 04 Leverkusen",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "GNK Dinamo Zagreb",
+        "logo": "https://img.sofascore.com/api/v1/team/2032/image"
+      },
+      "teamB": {
+        "name": "Bayer 04 Leverkusen",
+        "logo": "https://img.sofascore.com/api/v1/team/2681/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "new-zealand-u17-vs-belgium-u17-20261126",
-      "slug": "new-zealand-u17-vs-belgium-u17-20261126",
-      "title": "New Zealand U17 vs Belgium U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T13:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "New Zealand U17",
-      "awayTeam": "Belgium U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/nz.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/be.svg",
-      "sources": []
+      "id": "21804",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Olympique de Marseille vs Levski Sofia",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Olympique de Marseille",
+        "logo": "https://img.sofascore.com/api/v1/team/1641/image"
+      },
+      "teamB": {
+        "name": "Levski Sofia",
+        "logo": "https://img.sofascore.com/api/v1/team/3273/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "vietnam-u17-vs-mali-u17-20261126",
-      "slug": "vietnam-u17-vs-mali-u17-20261126",
-      "title": "Vietnam U17 vs Mali U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T13:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Vietnam U17",
-      "awayTeam": "Mali U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/vn.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/ml.svg",
-      "sources": []
+      "id": "21805",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Olympiacos FC vs AC Milan",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Olympiacos FC",
+        "logo": "https://img.sofascore.com/api/v1/team/3245/image"
+      },
+      "teamB": {
+        "name": "AC Milan",
+        "logo": "https://img.sofascore.com/api/v1/team/2692/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "uzbekistan-u17-vs-italy-u17-20261126",
-      "slug": "uzbekistan-u17-vs-italy-u17-20261126",
-      "title": "Uzbekistan U17 vs Italy U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T14:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Uzbekistan U17",
-      "awayTeam": "Italy U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/uz.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/it.svg",
-      "sources": []
+      "id": "21806",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Royale Union Saint-Gilloise vs Lech Poznań",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Royale Union Saint-Gilloise",
+        "logo": "https://img.sofascore.com/api/v1/team/4860/image"
+      },
+      "teamB": {
+        "name": "Lech Poznań",
+        "logo": "https://img.sofascore.com/api/v1/team/3121/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "jamaica-u17-vs-cote-d-ivoire-u17-20261126",
-      "slug": "jamaica-u17-vs-cote-d-ivoire-u17-20261126",
-      "title": "Jamaica U17 vs Côte d'Ivoire U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T14:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Jamaica U17",
-      "awayTeam": "Côte d'Ivoire U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/jm.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/ci.svg",
-      "sources": []
+      "id": "21807",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "Red Bull Salzburg vs FC Ararat-Armenia",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Red Bull Salzburg",
+        "logo": "https://img.sofascore.com/api/v1/team/2046/image"
+      },
+      "teamB": {
+        "name": "FC Ararat-Armenia",
+        "logo": "https://img.sofascore.com/api/v1/team/262229/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "al-fateh-vs-al-riyadh-20261126",
-      "slug": "al-fateh-vs-al-riyadh-20261126",
-      "title": "Al-Fateh vs Al-Riyadh",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Pro League 🇸🇦",
-      "logo": "/api/public/team-logo?team=Pro%20League%20%F0%9F%87%B8%F0%9F%87%A6&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T14:25:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Al-Fateh",
-      "awayTeam": "Al-Riyadh",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/101920.png",
-      "awayLogo": "/api/public/team-logo?team=Al-Riyadh&sport=Football&colors=%2390669C%2C%2349709C",
-      "sources": []
+      "id": "21808",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "FC Viktoria Plzeň vs Benfica",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "FC Viktoria Plzeň",
+        "logo": "https://img.sofascore.com/api/v1/team/4502/image"
+      },
+      "teamB": {
+        "name": "Benfica",
+        "logo": "https://img.sofascore.com/api/v1/team/3006/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "abu-dhabi-vs-t10-league-20261107",
-      "slug": "abu-dhabi-vs-t10-league-20261107",
+      "id": "21826",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "FC Iberia 1999 vs Getafe",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "FC Iberia 1999",
+        "logo": "https://img.sofascore.com/api/v1/team/116312/image"
+      },
+      "teamB": {
+        "name": "Getafe",
+        "logo": "https://img.sofascore.com/api/v1/team/2859/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21824",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "FK Kauno Žalgiris vs Riga FC",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "FK Kauno Žalgiris",
+        "logo": "https://img.sofascore.com/api/v1/team/80741/image"
+      },
+      "teamB": {
+        "name": "Riga FC",
+        "logo": "https://img.sofascore.com/api/v1/team/162368/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21823",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "KF Egnatia vs Lincoln Red Imps",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "KF Egnatia",
+        "logo": "https://img.sofascore.com/api/v1/team/264619/image"
+      },
+      "teamB": {
+        "name": "Lincoln Red Imps",
+        "logo": "https://img.sofascore.com/api/v1/team/126304/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21820",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:00 +0000",
+      "channel": "AFC Ajax vs FC Thun",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "AFC Ajax",
+        "logo": "https://img.sofascore.com/api/v1/team/2953/image"
+      },
+      "teamB": {
+        "name": "FC Thun",
+        "logo": "https://img.sofascore.com/api/v1/team/2454/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "18571",
+      "title": "UEFA Europa League Simulcast",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 17:45:28 +0000",
+      "channel": "UEFA Europa League Simulcast",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "The Golazo Show",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark"
+      },
+      "teamB": {
+        "name": "The Golazo Show",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21855",
+      "title": "NFL",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 18:00:00 +0000",
+      "channel": "Detroit Lions vs Chicago Bears",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "teamA": {
+        "name": "Detroit Lions",
+        "logo": "https://img.sofascore.com/api/v1/team/4419/image"
+      },
+      "teamB": {
+        "name": "Chicago Bears",
+        "logo": "https://img.sofascore.com/api/v1/team/4391/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21835",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "HNK Hajduk Split vs Sint-Truidense VV",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "HNK Hajduk Split",
+        "logo": "https://img.sofascore.com/api/v1/team/2036/image"
+      },
+      "teamB": {
+        "name": "Sint-Truidense VV",
+        "logo": "https://img.sofascore.com/api/v1/team/2895/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21836",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Inter Club d'Escaldes vs FC København",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "Inter Club d'Escaldes",
+        "logo": "https://img.sofascore.com/api/v1/team/37946/image"
+      },
+      "teamB": {
+        "name": "FC København",
+        "logo": "https://img.sofascore.com/api/v1/team/1284/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21813",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Olympique Lyonnais vs Lillestrøm SK",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Olympique Lyonnais",
+        "logo": "https://img.sofascore.com/api/v1/team/1649/image"
+      },
+      "teamB": {
+        "name": "Lillestrøm SK",
+        "logo": "https://img.sofascore.com/api/v1/team/664/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21811",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "TSG Hoffenheim vs SK Sturm Graz",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "TSG Hoffenheim",
+        "logo": "https://img.sofascore.com/api/v1/team/2569/image"
+      },
+      "teamB": {
+        "name": "SK Sturm Graz",
+        "logo": "https://img.sofascore.com/api/v1/team/2051/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21812",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Juventus vs Omonia Nicosia",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Juventus",
+        "logo": "https://img.sofascore.com/api/v1/team/2687/image"
+      },
+      "teamB": {
+        "name": "Omonia Nicosia",
+        "logo": "https://img.sofascore.com/api/v1/team/3395/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21830",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Sporting Braga vs Kuopion Palloseura",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "Sporting Braga",
+        "logo": "https://img.sofascore.com/api/v1/team/2999/image"
+      },
+      "teamB": {
+        "name": "Kuopion Palloseura",
+        "logo": "https://img.sofascore.com/api/v1/team/2244/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21834",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "KAA Gent vs FK Crvena zvezda",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "KAA Gent",
+        "logo": "https://img.sofascore.com/api/v1/team/2903/image"
+      },
+      "teamB": {
+        "name": "FK Crvena zvezda",
+        "logo": "https://img.sofascore.com/api/v1/team/5149/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21829",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "FK Borac Banja Luka vs Atalanta",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "FK Borac Banja Luka",
+        "logo": "https://img.sofascore.com/api/v1/team/5235/image"
+      },
+      "teamB": {
+        "name": "Atalanta",
+        "logo": "https://img.sofascore.com/api/v1/team/2686/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21809",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Ferencváros TC vs NK Celje",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Ferencváros TC",
+        "logo": "https://img.sofascore.com/api/v1/team/1925/image"
+      },
+      "teamB": {
+        "name": "NK Celje",
+        "logo": "https://img.sofascore.com/api/v1/team/2413/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21810",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Crystal Palace vs Real Sociedad",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Crystal Palace",
+        "logo": "https://img.sofascore.com/api/v1/team/7/image"
+      },
+      "teamB": {
+        "name": "Real Sociedad",
+        "logo": "https://img.sofascore.com/api/v1/team/2824/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21832",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "FC Nordsjælland vs Panathinaikos FC",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "FC Nordsjælland",
+        "logo": "https://img.sofascore.com/api/v1/team/1292/image"
+      },
+      "teamB": {
+        "name": "Panathinaikos FC",
+        "logo": "https://img.sofascore.com/api/v1/team/3248/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21831",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "CSKA Sofia vs Trabzonspor",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "CSKA Sofia",
+        "logo": "https://img.sofascore.com/api/v1/team/3275/image"
+      },
+      "teamB": {
+        "name": "Trabzonspor",
+        "logo": "https://img.sofascore.com/api/v1/team/3051/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21833",
+      "title": "UEFA Conference League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "SC Freiburg vs FC Twente",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "teamA": {
+        "name": "SC Freiburg",
+        "logo": "https://img.sofascore.com/api/v1/team/2538/image"
+      },
+      "teamB": {
+        "name": "FC Twente",
+        "logo": "https://img.sofascore.com/api/v1/team/2955/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21814",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "NEC Nijmegen vs Stade Rennais",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "NEC Nijmegen",
+        "logo": "https://img.sofascore.com/api/v1/team/2962/image"
+      },
+      "teamB": {
+        "name": "Stade Rennais",
+        "logo": "https://img.sofascore.com/api/v1/team/1658/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21815",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "OFI Crete vs RSC Anderlecht",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "OFI Crete",
+        "logo": "https://img.sofascore.com/api/v1/team/3241/image"
+      },
+      "teamB": {
+        "name": "RSC Anderlecht",
+        "logo": "https://img.sofascore.com/api/v1/team/2900/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21816",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "AC Sparta Praha vs AZ Alkmaar",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "AC Sparta Praha",
+        "logo": "https://img.sofascore.com/api/v1/team/2218/image"
+      },
+      "teamB": {
+        "name": "AZ Alkmaar",
+        "logo": "https://img.sofascore.com/api/v1/team/2950/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21817",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Sunderland vs Jagiellonia Białystok",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Sunderland",
+        "logo": "https://img.sofascore.com/api/v1/team/41/image"
+      },
+      "teamB": {
+        "name": "Jagiellonia Białystok",
+        "logo": "https://img.sofascore.com/api/v1/team/7691/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21818",
+      "title": "UEFA Europa League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 20:00:00 +0000",
+      "channel": "Torreense vs Celtic",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+      "teamA": {
+        "name": "Torreense",
+        "logo": "https://img.sofascore.com/api/v1/team/25787/image"
+      },
+      "teamB": {
+        "name": "Celtic",
+        "logo": "https://img.sofascore.com/api/v1/team/2352/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21856",
+      "title": "NFL",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 21:30:00 +0000",
+      "channel": "Dallas Cowboys vs Philadelphia Eagles",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "teamA": {
+        "name": "Dallas Cowboys",
+        "logo": "https://img.sofascore.com/api/v1/team/4392/image"
+      },
+      "teamB": {
+        "name": "Philadelphia Eagles",
+        "logo": "https://img.sofascore.com/api/v1/team/4428/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "20060",
+      "title": "ICC World Test Championship",
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/11/26 22:00:50 +0000",
+      "channel": "New Zealand vs India",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image",
+      "teamA": {
+        "name": "New Zealand",
+        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
+      },
+      "teamB": {
+        "name": "India",
+        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21854",
+      "title": "Campeonato Brasileiro Série A",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/26 23:00:00 +0000",
+      "channel": "São Paulo vs Remo",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+      "teamA": {
+        "name": "São Paulo",
+        "logo": "https://img.sofascore.com/api/v1/team/1981/image"
+      },
+      "teamB": {
+        "name": "Remo",
+        "logo": "https://img.sofascore.com/api/v1/team/2012/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21857",
+      "title": "NFL",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 01:20:00 +0000",
+      "channel": "Buffalo Bills vs Kansas City Chiefs",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "teamA": {
+        "name": "Buffalo Bills",
+        "logo": "https://img.sofascore.com/api/v1/team/4414/image"
+      },
+      "teamB": {
+        "name": "Kansas City Chiefs",
+        "logo": "https://img.sofascore.com/api/v1/team/4422/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21137",
+      "title": "T20 International",
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/11/27 08:15:23 +0000",
+      "channel": "Australia vs England",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "teamA": {
+        "name": "Australia",
+        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
+      },
+      "teamB": {
+        "name": "England",
+        "logo": "https://img.sofascore.com/api/v1/team/187757/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "8",
+      "title": "MotoGP",
+      "category": "Racing",
+      "status": "live",
+      "startTime": "2026/11/27 09:45:41 +0000",
+      "channel": "MotoGP",
+      "badge": "LIVE",
+      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
+      "teamA": {
+        "name": "MotoGP",
+        "logo": "https://img.sofascore.com/api/v1/category/1325/image"
+      },
+      "teamB": {
+        "name": "MotoGP",
+        "logo": "https://img.sofascore.com/api/v1/category/1325/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21483",
+      "title": "Men's Asia Cup Rising Stars 2026",
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/11/27 10:00:27 +0000",
+      "channel": "Asia Cup 2",
+      "badge": "LIVE",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
+      "teamA": {
+        "name": "Pakistan A",
+        "logo": "https://img.sofascore.com/api/v1/team/187754/image"
+      },
+      "teamB": {
+        "name": "Bangladesh A",
+        "logo": "https://img.sofascore.com/api/v1/team/187744/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21225",
+      "title": "Women's Big Bash League",
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/11/27 10:10:02 +0000",
+      "channel": "WBBL Women Big Bash League",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+      "teamA": {
+        "name": "WBBL",
+        "logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
+      },
+      "teamB": {
+        "name": "WBBL",
+        "logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21561",
+      "title": "Italia T10 League",
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/11/27 11:00:58 +0000",
+      "channel": "Italia T10 League",
+      "badge": "LIVE",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10",
+      "teamA": {
+        "name": "Italia T10",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10"
+      },
+      "teamB": {
+        "name": "Italia T10",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21864",
+      "title": "Saudi Pro League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 12:15:00 +0000",
+      "channel": "Al-Kholood vs Al-Khaleej",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "teamA": {
+        "name": "Al-Kholood",
+        "logo": "https://img.sofascore.com/api/v1/team/269199/image"
+      },
+      "teamB": {
+        "name": "Al-Khaleej",
+        "logo": "https://img.sofascore.com/api/v1/team/167228/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "1259",
+      "title": "ONE Fighting Championship",
+      "category": "Boxing",
+      "status": "live",
+      "startTime": "2026/11/27 12:30:54 +0000",
+      "channel": "ONE Fighting Championship",
+      "badge": "LIVE",
+      "banner": "https://iili.io/BihxDjj.png",
+      "teamA": {
+        "name": "Friday Fights",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
+      },
+      "teamB": {
+        "name": "Friday Fights",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21871",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 13:00:00 +0000",
+      "channel": "Colombia U17 vs Serbia U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Colombia U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22592/image"
+      },
+      "teamB": {
+        "name": "Serbia U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22478/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21872",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 13:00:00 +0000",
+      "channel": "Honduras U17 vs Japan U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Honduras U17",
+        "logo": "https://img.sofascore.com/api/v1/team/7764/image"
+      },
+      "teamB": {
+        "name": "Japan U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22618/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "7",
+      "title": "Formula 1",
+      "category": "Racing",
+      "status": "live",
+      "startTime": "2026/11/27 13:30:44 +0000",
+      "channel": "Formula 1",
+      "badge": "LIVE",
+      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+      "teamA": {
+        "name": "Formula 1",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png"
+      },
+      "teamB": {
+        "name": "Formula 1",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21873",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 14:00:00 +0000",
+      "channel": "Costa Rica U17 vs Brazil U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Costa Rica U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22593/image"
+      },
+      "teamB": {
+        "name": "Brazil U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22586/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21875",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 14:00:00 +0000",
+      "channel": "Ireland U17 vs Tanzania U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Ireland U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22476/image"
+      },
+      "teamB": {
+        "name": "Tanzania U17",
+        "logo": "https://img.sofascore.com/api/v1/team/1231931/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "10371",
+      "title": "Indian Super League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 14:00:47 +0000",
+      "channel": "Indian Super League ISL",
+      "badge": "LIVE",
+      "banner": "https://iili.io/qqnkOG9.png",
+      "teamA": {
+        "name": "ISL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
+      },
+      "teamB": {
+        "name": "ISL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21865",
+      "title": "Saudi Pro League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 14:20:00 +0000",
+      "channel": "Al-Qadsiah vs Al-Fayha",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "teamA": {
+        "name": "Al-Qadsiah",
+        "logo": "https://img.sofascore.com/api/v1/team/56027/image"
+      },
+      "teamB": {
+        "name": "Al-Fayha",
+        "logo": "https://img.sofascore.com/api/v1/team/168094/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
+    },
+    {
+      "id": "21554",
       "title": "International League T20",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T14:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "International League T20",
-      "awayTeam": "Cricket",
-      "homeLogo": "/api/public/team-logo?team=International%20League%20T20&sport=Cricket&colors=%234E8697%2C%23BB8297",
-      "awayLogo": "/api/public/team-logo?team=Cricket&sport=Cricket&colors=%23AFB5B1%2C%2342B9B1",
-      "sources": []
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/11/27 14:30:32 +0000",
+      "channel": "ILT International League T20",
+      "badge": "LIVE",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "teamA": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "teamB": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "morocco-u17-vs-spain-u17-20261126",
-      "slug": "morocco-u17-vs-spain-u17-20261126",
-      "title": "Morocco U17 vs Spain U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Morocco U17",
-      "awayTeam": "Spain U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/ma.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/es.svg",
-      "sources": []
+      "id": "21874",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 15:00:00 +0000",
+      "channel": "Algeria U17 vs Dominican Republic U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Algeria U17",
+        "logo": "https://img.sofascore.com/api/v1/team/37321/image"
+      },
+      "teamB": {
+        "name": "Dominican Republic U17",
+        "logo": "https://img.sofascore.com/api/v1/team/316489/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "china-u17-vs-fiji-u17-20261126",
-      "slug": "china-u17-vs-fiji-u17-20261126",
-      "title": "China U17 vs Fiji U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T15:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "China U17",
-      "awayTeam": "Fiji U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/cn.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/fj.svg",
-      "sources": []
+      "id": "21876",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 15:00:00 +0000",
+      "channel": "Montenegro U17 vs Chile U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Montenegro U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22631/image"
+      },
+      "teamB": {
+        "name": "Chile U17",
+        "logo": "https://img.sofascore.com/api/v1/team/48830/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "abha-vs-al-shabab-20261126",
-      "slug": "abha-vs-al-shabab-20261126",
-      "title": "Abha vs Al-Shabab",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Pro League 🇸🇦",
-      "logo": "/api/public/team-logo?team=Pro%20League%20%F0%9F%87%B8%F0%9F%87%A6&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T15:05:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Abha",
-      "awayTeam": "Al-Shabab",
-      "homeLogo": "/api/public/team-logo?team=Abha&sport=Football&colors=%238B6F52%2C%239E7252",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8578.png",
-      "sources": []
+      "id": "21877",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 16:00:00 +0000",
+      "channel": "Romania U17 vs Cameroon U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Romania U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22645/image"
+      },
+      "teamB": {
+        "name": "Cameroon U17",
+        "logo": "https://img.sofascore.com/api/v1/team/313112/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "kairat-vs-mjallby-20261126",
-      "slug": "kairat-vs-mjallby-20261126",
-      "title": "Kairat vs Mjällby",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T15:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Kairat",
-      "awayTeam": "Mjällby",
-      "homeLogo": "/api/public/team-logo?team=Kairat&sport=Football&colors=%235D7249%2C%23A46849",
-      "awayLogo": "/api/public/team-logo?team=Mj%C3%A4llby&sport=Football&colors=%23B86FAC%2C%237179AC",
-      "sources": []
+      "id": "21878",
+      "title": "U17 World Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 16:00:00 +0000",
+      "channel": "Venezuela U17 vs Mexico U17",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "teamA": {
+        "name": "Venezuela U17",
+        "logo": "https://img.sofascore.com/api/v1/team/48841/image"
+      },
+      "teamB": {
+        "name": "Mexico U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22629/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "tajikistan-u17-vs-senegal-u17-20261126",
-      "slug": "tajikistan-u17-vs-senegal-u17-20261126",
-      "title": "Tajikistan U17 vs Senegal U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T16:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Tajikistan U17",
-      "awayTeam": "Senegal U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/tj.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/sn.svg",
-      "sources": []
+      "id": "21869",
+      "title": "Trendyol Süper Lig",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 17:00:00 +0000",
+      "channel": "Alanyaspor vs Konyaspor",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "teamA": {
+        "name": "Alanyaspor",
+        "logo": "https://img.sofascore.com/api/v1/team/6362/image"
+      },
+      "teamB": {
+        "name": "Konyaspor",
+        "logo": "https://img.sofascore.com/api/v1/team/3085/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "austria-vs-spain-20261126",
-      "slug": "austria-vs-spain-20261126",
-      "title": "Austria vs Spain",
-      "sport": "Tennis",
-      "sportEmoji": "🎾",
-      "eventType": "Tennis",
-      "logo": "/api/public/team-logo?team=Tennis&sport=tennis",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T16:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Austria",
-      "awayTeam": "Spain",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/at.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/es.svg",
-      "sources": []
+      "id": "21870",
+      "title": "Trendyol Süper Lig",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 17:00:00 +0000",
+      "channel": "Çaykur Rizespor vs Kasımpaşa",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "teamA": {
+        "name": "Çaykur Rizespor",
+        "logo": "https://img.sofascore.com/api/v1/team/3064/image"
+      },
+      "teamB": {
+        "name": "Kasımpaşa",
+        "logo": "https://img.sofascore.com/api/v1/team/6063/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "croatia-u17-vs-cuba-u17-20261126",
-      "slug": "croatia-u17-vs-cuba-u17-20261126",
-      "title": "Croatia U17 vs Cuba U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "/posters/uefa-champions-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T16:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Croatia U17",
-      "awayTeam": "Cuba U17",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/hr.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/cu.svg",
-      "sources": []
+      "id": "21866",
+      "title": "Saudi Pro League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 17:30:00 +0000",
+      "channel": "Al-Ittihad vs Neom SC",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "teamA": {
+        "name": "Al-Ittihad",
+        "logo": "https://img.sofascore.com/api/v1/team/34315/image"
+      },
+      "teamB": {
+        "name": "Neom SC",
+        "logo": "https://img.sofascore.com/api/v1/team/530631/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "al-faisaly-vs-diriyah-20261126",
-      "slug": "al-faisaly-vs-diriyah-20261126",
-      "title": "Al-Faisaly vs Diriyah",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Pro League 🇸🇦",
-      "logo": "/api/public/team-logo?team=Pro%20League%20%F0%9F%87%B8%F0%9F%87%A6&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Al-Faisaly",
-      "awayTeam": "Diriyah",
-      "homeLogo": "/api/public/team-logo?team=Al-Faisaly&sport=Football&colors=%235A9D7D%2C%23479A7D",
-      "awayLogo": "/api/public/team-logo?team=Diriyah&sport=Football&colors=%233D6E8C%2C%2384648C",
-      "sources": []
+      "id": "21867",
+      "title": "2. Bundesliga",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 17:30:00 +0000",
+      "channel": "VfL Bochum 1848 vs Darmstadt 98",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "teamA": {
+        "name": "VfL Bochum 1848",
+        "logo": "https://img.sofascore.com/api/v1/team/2542/image"
+      },
+      "teamB": {
+        "name": "Darmstadt 98",
+        "logo": "https://img.sofascore.com/api/v1/team/2576/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "kauno-algiris-vs-riga-20261126",
-      "slug": "kauno-algiris-vs-riga-20261126",
-      "title": "Kauno Žalgiris vs Riga",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Kauno Žalgiris",
-      "awayTeam": "Riga",
-      "homeLogo": "/api/public/team-logo?team=Kauno%20%C5%BDalgiris&sport=Football&colors=%23B19D59%2C%23789459",
-      "awayLogo": "/api/public/team-logo?team=Riga&sport=Football&colors=%23B43C8E%2C%236D468E",
-      "sources": []
+      "id": "21868",
+      "title": "2. Bundesliga",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 17:30:00 +0000",
+      "channel": "1. FC Heidenheim vs 1. FC Nürnberg",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "teamA": {
+        "name": "1. FC Heidenheim",
+        "logo": "https://img.sofascore.com/api/v1/team/5885/image"
+      },
+      "teamB": {
+        "name": "1. FC Nürnberg",
+        "logo": "https://img.sofascore.com/api/v1/team/2523/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "usg-vs-lech-20261126",
-      "slug": "usg-vs-lech-20261126",
-      "title": "USG vs Lech",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "USG",
-      "awayTeam": "Lech",
-      "homeLogo": "/api/public/team-logo?team=USG&sport=Football&colors=%239AB9B5%2C%2387B6B5",
-      "awayLogo": "/api/public/team-logo?team=Lech&sport=Football&colors=%23A79979%2C%23BA9C79",
-      "sources": []
+      "id": "21887",
+      "title": "VriendenLoterij Eredivisie",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 19:00:00 +0000",
+      "channel": "FC Groningen vs Willem II Tilburg",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "teamA": {
+        "name": "FC Groningen",
+        "logo": "https://img.sofascore.com/api/v1/team/2951/image"
+      },
+      "teamB": {
+        "name": "Willem II Tilburg",
+        "logo": "https://img.sofascore.com/api/v1/team/2961/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "marseille-vs-levski-sofia-20261126",
-      "slug": "marseille-vs-levski-sofia-20261126",
-      "title": "Marseille vs Levski Sofia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Marseille",
-      "awayTeam": "Levski Sofia",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8592.png",
-      "awayLogo": "/api/public/team-logo?team=Levski%20Sofia&sport=Football&colors=%23B65D68%2C%23A35A68",
-      "sources": []
+      "id": "21889",
+      "title": "LaLiga 2",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 19:30:00 +0000",
+      "channel": "Leganés vs CE Sabadell",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "teamA": {
+        "name": "Leganés",
+        "logo": "https://img.sofascore.com/api/v1/team/2845/image"
+      },
+      "teamB": {
+        "name": "CE Sabadell",
+        "logo": "https://img.sofascore.com/api/v1/team/24335/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "rb-salzburg-vs-ararat-armenia-20261126",
-      "slug": "rb-salzburg-vs-ararat-armenia-20261126",
-      "title": "RB Salzburg vs Ararat-Armenia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "RB Salzburg",
-      "awayTeam": "Ararat-Armenia",
-      "homeLogo": "/api/public/team-logo?team=RB%20Salzburg&sport=Football&colors=%23B44077%2C%236D4A77",
-      "awayLogo": "/api/public/team-logo?team=Ararat-Armenia&sport=Football&colors=%235AB075%2C%2347AD75",
-      "sources": []
+      "id": "21879",
+      "title": "Bundesliga",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 19:30:00 +0000",
+      "channel": "SV Werder Bremen vs Borussia M'gladbach",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "teamA": {
+        "name": "SV Werder Bremen",
+        "logo": "https://img.sofascore.com/api/v1/team/2534/image"
+      },
+      "teamB": {
+        "name": "Borussia M'gladbach",
+        "logo": "https://img.sofascore.com/api/v1/team/2527/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "brighton-vs-u-craiova-20261126",
-      "slug": "brighton-vs-u-craiova-20261126",
-      "title": "Brighton vs U. Craiova",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Brighton",
-      "awayTeam": "U. Craiova",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
-      "awayLogo": "/api/public/team-logo?team=U.%20Craiova&sport=Football&colors=%2364529E%2C%239D5B9E",
-      "sources": []
+      "id": "21884",
+      "title": "Ligue 1",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 19:45:00 +0000",
+      "channel": "Stade Brestois vs Paris FC",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "teamA": {
+        "name": "Stade Brestois",
+        "logo": "https://img.sofascore.com/api/v1/team/1715/image"
+      },
+      "teamB": {
+        "name": "Paris FC",
+        "logo": "https://img.sofascore.com/api/v1/team/6070/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "hearts-vs-monaco-20261126",
-      "slug": "hearts-vs-monaco-20261126",
-      "title": "Hearts vs Monaco",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Hearts",
-      "awayTeam": "Monaco",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9926.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9829.png",
-      "sources": []
+      "id": "21882",
+      "title": "Serie A",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 19:45:00 +0000",
+      "channel": "Venezia vs Bologna",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "teamA": {
+        "name": "Venezia",
+        "logo": "https://img.sofascore.com/api/v1/team/2688/image"
+      },
+      "teamB": {
+        "name": "Bologna",
+        "logo": "https://img.sofascore.com/api/v1/team/2685/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "iberia-vs-getafe-20261126",
-      "slug": "iberia-vs-getafe-20261126",
-      "title": "Iberia vs Getafe",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Iberia",
-      "awayTeam": "Getafe",
-      "homeLogo": "/api/public/team-logo?team=Iberia&sport=Football&colors=%23795C3E%2C%2340533E",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
-      "sources": []
+      "id": "21885",
+      "title": "Championship",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 20:00:00 +0000",
+      "channel": "Southampton vs Middlesbrough",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "teamA": {
+        "name": "Southampton",
+        "logo": "https://img.sofascore.com/api/v1/team/45/image"
+      },
+      "teamB": {
+        "name": "Middlesbrough",
+        "logo": "https://img.sofascore.com/api/v1/team/36/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "viktoria-plze-vs-benfica-20261126",
-      "slug": "viktoria-plze-vs-benfica-20261126",
-      "title": "Viktoria Plzeň vs Benfica",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Viktoria Plzeň",
-      "awayTeam": "Benfica",
-      "homeLogo": "/api/public/team-logo?team=Viktoria%20Plze%C5%88&sport=Football&colors=%239E5DAE%2C%238B5AAE",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9772.png",
-      "sources": []
+      "id": "21883",
+      "title": "LaLiga",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 20:00:00 +0000",
+      "channel": "Levante UD vs Real Racing Club",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "teamA": {
+        "name": "Levante UD",
+        "logo": "https://img.sofascore.com/api/v1/team/2849/image"
+      },
+      "teamB": {
+        "name": "Real Racing Club",
+        "logo": "https://img.sofascore.com/api/v1/team/2835/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "olympiacos-vs-milan-20261126",
-      "slug": "olympiacos-vs-milan-20261126",
-      "title": "Olympiacos vs Milan",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Olympiacos",
-      "awayTeam": "Milan",
-      "homeLogo": "/api/public/team-logo?team=Olympiacos&sport=Football&colors=%238F768B%2C%23A2798B",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
-      "sources": []
+      "id": "21880",
+      "title": "Premier League",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 20:00:00 +0000",
+      "channel": "Nottingham Forest vs Chelsea",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "teamA": {
+        "name": "Nottingham Forest",
+        "logo": "https://img.sofascore.com/api/v1/team/14/image"
+      },
+      "teamB": {
+        "name": "Chelsea",
+        "logo": "https://img.sofascore.com/api/v1/team/38/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "celta-vs-bournemouth-20261126",
-      "slug": "celta-vs-bournemouth-20261126",
-      "title": "Celta vs Bournemouth",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Celta",
-      "awayTeam": "Bournemouth",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
-      "sources": []
+      "id": "21858",
+      "title": "NFL",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 20:00:00 +0000",
+      "channel": "Pittsburgh Steelers vs Denver Broncos",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "teamA": {
+        "name": "Pittsburgh Steelers",
+        "logo": "https://img.sofascore.com/api/v1/team/4345/image"
+      },
+      "teamB": {
+        "name": "Denver Broncos",
+        "logo": "https://img.sofascore.com/api/v1/team/4418/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "egnatia-vs-lincoln-ri-20261126",
-      "slug": "egnatia-vs-lincoln-ri-20261126",
-      "title": "Egnatia vs Lincoln RI",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Egnatia",
-      "awayTeam": "Lincoln RI",
-      "homeLogo": "/api/public/team-logo?team=Egnatia&sport=Football&colors=%23BAA49F%2C%23A7A19F",
-      "awayLogo": "/api/public/team-logo?team=Lincoln%20RI&sport=Football&colors=%235E3F5D%2C%234B3C5D",
-      "sources": []
+      "id": "21888",
+      "title": "Liga Portugal Betclic",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 20:15:00 +0000",
+      "channel": "CS Marítimo vs CD Nacional",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "teamA": {
+        "name": "CS Marítimo",
+        "logo": "https://img.sofascore.com/api/v1/team/3007/image"
+      },
+      "teamB": {
+        "name": "CD Nacional",
+        "logo": "https://img.sofascore.com/api/v1/team/3013/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "be-ikta-vs-h-be-er-sheva-20261126",
-      "slug": "be-ikta-vs-h-be-er-sheva-20261126",
-      "title": "Beşiktaş vs H. Be'er Sheva",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Beşiktaş",
-      "awayTeam": "H. Be'er Sheva",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10188.png",
-      "awayLogo": "/api/public/team-logo?team=H.%20Be'er%20Sheva&sport=Football&colors=%237140A9%2C%23B8B6A8",
-      "sources": []
+      "id": "21881",
+      "title": "Campeonato Brasileiro Série A",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/27 23:00:00 +0000",
+      "channel": "Fluminense vs Cruzeiro",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+      "teamA": {
+        "name": "Fluminense",
+        "logo": "https://img.sofascore.com/api/v1/team/1961/image"
+      },
+      "teamB": {
+        "name": "Cruzeiro",
+        "logo": "https://img.sofascore.com/api/v1/team/1954/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "ajax-vs-thun-20261126",
-      "slug": "ajax-vs-thun-20261126",
-      "title": "Ajax vs Thun",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Ajax",
-      "awayTeam": "Thun",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
-      "awayLogo": "/api/public/team-logo?team=Thun&sport=Football&colors=%239E5577%2C%238B5277",
-      "sources": []
+      "id": "5",
+      "title": "Friday Night Smackdown",
+      "category": "Boxing",
+      "status": "live",
+      "startTime": "2026/11/28 00:00:14 +0000",
+      "channel": "SmackDown",
+      "badge": "LIVE",
+      "banner": "https://iili.io/B60OM3Q.gif",
+      "teamA": {
+        "name": "Friday Night Smackdown",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
+      },
+      "teamB": {
+        "name": "Friday Night Smackdown",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "pafos-vs-midtjylland-20261126",
-      "slug": "pafos-vs-midtjylland-20261126",
-      "title": "Pafos vs Midtjylland",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Pafos",
-      "awayTeam": "Midtjylland",
-      "homeLogo": "/api/public/team-logo?team=Pafos&sport=Football&colors=%239E6951%2C%238B6651",
-      "awayLogo": "/api/public/team-logo?team=Midtjylland&sport=Football&colors=%23699B56%2C%23B09156",
-      "sources": []
+      "id": "21886",
+      "title": "MLS",
+      "category": "Football",
+      "status": "live",
+      "startTime": "2026/11/28 01:00:00 +0000",
+      "channel": "Columbus Crew vs Inter Miami CF",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+      "teamA": {
+        "name": "Columbus Crew",
+        "logo": "https://img.sofascore.com/api/v1/team/2504/image"
+      },
+      "teamB": {
+        "name": "Inter Miami CF",
+        "logo": "https://img.sofascore.com/api/v1/team/337602/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "jablonec-vs-lugano-20261126",
-      "slug": "jablonec-vs-lugano-20261126",
-      "title": "Jablonec vs Lugano",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Jablonec",
-      "awayTeam": "Lugano",
-      "homeLogo": "/api/public/team-logo?team=Jablonec&sport=Football&colors=%2345B3A9%2C%238CA9A9",
-      "awayLogo": "/api/public/team-logo?team=Lugano&sport=Football&colors=%235F4783%2C%23724A83",
-      "sources": []
+      "id": "14",
+      "title": "Monday Night Raw",
+      "category": "Boxing",
+      "status": "live",
+      "startTime": "2026/12/01 00:00:11 +0000",
+      "channel": "WWE Raw",
+      "badge": "LIVE",
+      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+      "teamA": {
+        "name": "Raw",
+        "logo": "https://iili.io/C3vwB0Q.png"
+      },
+      "teamB": {
+        "name": "Raw",
+        "logo": "https://iili.io/C3vwB0Q.png"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "brann-vs-agf-20261126",
-      "slug": "brann-vs-agf-20261126",
-      "title": "Brann vs AGF",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Brann",
-      "awayTeam": "AGF",
-      "homeLogo": "/api/public/team-logo?team=Brann&sport=Football&colors=%23844574%2C%233D4F74",
-      "awayLogo": "/api/public/team-logo?team=AGF&sport=Football&colors=%237B4474%2C%238E4774",
-      "sources": []
+      "id": "21178",
+      "title": "ICC World Test Championship",
+      "category": "Cricket",
+      "status": "live",
+      "startTime": "2026/12/01 11:30:22 +0000",
+      "channel": "South Africa vs Bangladesh",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18833/image/dark",
+      "teamA": {
+        "name": "South Africa",
+        "logo": "https://img.sofascore.com/api/v1/team/187747/image"
+      },
+      "teamB": {
+        "name": "Bangladesh",
+        "logo": "https://img.sofascore.com/api/v1/team/187744/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "dinamo-vs-leverkusen-20261126",
-      "slug": "dinamo-vs-leverkusen-20261126",
-      "title": "Dinamo vs Leverkusen",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T17:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Dinamo",
-      "awayTeam": "Leverkusen",
-      "homeLogo": "/api/public/team-logo?team=Dinamo&sport=Football&colors=%23A9467B%2C%23703D7B",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8178.png",
-      "sources": []
+      "id": "15",
+      "title": "WWE NXT",
+      "category": "Boxing",
+      "status": "live",
+      "startTime": "2026/12/02 00:00:21 +0000",
+      "channel": "WWE NXT",
+      "badge": "LIVE",
+      "banner": "https://iili.io/BiXZTx4.png",
+      "teamA": {
+        "name": "NXT",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png"
+      },
+      "teamB": {
+        "name": "NXT",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "juventus-vs-omonia-20261126",
-      "slug": "juventus-vs-omonia-20261126",
-      "title": "Juventus vs Omonia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Juventus",
-      "awayTeam": "Omonia",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
-      "awayLogo": "/api/public/team-logo?team=Omonia&sport=Football&colors=%23626A73%2C%234F6773",
-      "sources": []
+      "id": "550",
+      "title": "All Elite Wrestling: Collision",
+      "category": "Boxing",
+      "status": "live",
+      "startTime": "2026/12/03 00:00:24 +0000",
+      "channel": "All Elite Wrestling AEW",
+      "badge": "LIVE",
+      "banner": "https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png",
+      "teamA": {
+        "name": "AEW: Collision",
+        "logo": "https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png"
+      },
+      "teamB": {
+        "name": "AEW: Collision",
+        "logo": "https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     },
     {
-      "id": "borac-vs-atalanta-20261126",
-      "slug": "borac-vs-atalanta-20261126",
-      "title": "Borac vs Atalanta",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Borac",
-      "awayTeam": "Atalanta",
-      "homeLogo": "/api/public/team-logo?team=Borac&sport=Football&colors=%23486AB0%2C%238173B0",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png",
-      "sources": []
-    },
-    {
-      "id": "nordsj-lland-vs-panathinaikos-20261126",
-      "slug": "nordsj-lland-vs-panathinaikos-20261126",
-      "title": "Nordsjælland vs Panathinaikos",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Nordsjælland",
-      "awayTeam": "Panathinaikos",
-      "homeLogo": "/api/public/team-logo?team=Nordsj%C3%A6lland&sport=Football&colors=%233F4586%2C%23524886",
-      "awayLogo": "/api/public/team-logo?team=Panathinaikos&sport=Football&colors=%23976FA3%2C%23AA72A3",
-      "sources": []
-    },
-    {
-      "id": "freiburg-vs-twente-20261126",
-      "slug": "freiburg-vs-twente-20261126",
-      "title": "Freiburg vs Twente",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Freiburg",
-      "awayTeam": "Twente",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8358.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8611.png",
-      "sources": []
-    },
-    {
-      "id": "hoffenheim-vs-sturm-20261126",
-      "slug": "hoffenheim-vs-sturm-20261126",
-      "title": "Hoffenheim vs Sturm",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Hoffenheim",
-      "awayTeam": "Sturm",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8226.png",
-      "awayLogo": "/api/public/team-logo?team=Sturm&sport=Football&colors=%23B4967A%2C%236DA07A",
-      "sources": []
-    },
-    {
-      "id": "ferencvaros-vs-celje-20261126",
-      "slug": "ferencvaros-vs-celje-20261126",
-      "title": "Ferencváros vs Celje",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Ferencváros",
-      "awayTeam": "Celje",
-      "homeLogo": "/api/public/team-logo?team=Ferencv%C3%A1ros&sport=Football&colors=%23BB745B%2C%234E785B",
-      "awayLogo": "/api/public/team-logo?team=Celje&sport=Football&colors=%2342924C%2C%23AF8E4C",
-      "sources": []
-    },
-    {
-      "id": "doncaster-rovers-vs-huddersfield-town-20261126",
-      "slug": "doncaster-rovers-vs-huddersfield-town-20261126",
-      "title": "Doncaster Rovers vs Huddersfield Town",
-      "sport": "Sports",
-      "sportEmoji": "🏆",
-      "eventType": "League One 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "logo": "/api/public/team-logo?team=League%20One%20%F0%9F%8F%B4%F3%A0%81%A7%F3%A0%81%A2%F3%A0%81%A5%F3%A0%81%AE%F3%A0%81%A7%F3%A0%81%BF&sport=sports",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Doncaster Rovers",
-      "awayTeam": "Huddersfield Town",
-      "homeLogo": "/api/public/team-logo?team=Doncaster%20Rovers&sport=Sports&colors=%234D6F6D%2C%2394656D",
-      "awayLogo": "/api/public/team-logo?team=Huddersfield%20Town&sport=Sports&colors=%235B64A4%2C%236E67A4",
-      "sources": []
-    },
-    {
-      "id": "cska-sofia-vs-trabzonspor-20261126",
-      "slug": "cska-sofia-vs-trabzonspor-20261126",
-      "title": "CSKA Sofia vs Trabzonspor",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "CSKA Sofia",
-      "awayTeam": "Trabzonspor",
-      "homeLogo": "/api/public/team-logo?team=CSKA%20Sofia&sport=Football&colors=%239857B1%2C%235161B1",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10237.png",
-      "sources": []
-    },
-    {
-      "id": "lyon-vs-lillestrom-20261126",
-      "slug": "lyon-vs-lillestrom-20261126",
-      "title": "Lyon vs Lillestrøm",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Lyon",
-      "awayTeam": "Lillestrøm",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9748.png",
-      "awayLogo": "/api/public/team-logo?team=Lillestr%C3%B8m&sport=Football&colors=%23784FAC%2C%23B158AC",
-      "sources": []
-    },
-    {
-      "id": "gent-vs-crvena-zvezda-20261126",
-      "slug": "gent-vs-crvena-zvezda-20261126",
-      "title": "Gent vs Crvena zvezda",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Gent",
-      "awayTeam": "Crvena zvezda",
-      "homeLogo": "/api/public/team-logo?team=Gent&sport=Football&colors=%23B54FB2%2C%237C46B2",
-      "awayLogo": "/api/public/team-logo?team=Crvena%20zvezda&sport=Football&colors=%23893CBB%2C%2350B3BA",
-      "sources": []
-    },
-    {
-      "id": "braga-vs-kups-20261126",
-      "slug": "braga-vs-kups-20261126",
-      "title": "Braga vs KuPS",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Braga",
-      "awayTeam": "KuPS",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10264.png",
-      "awayLogo": "/api/public/team-logo?team=KuPS&sport=Football&colors=%23405395%2C%23795C95",
-      "sources": []
-    },
-    {
-      "id": "barcelona-vs-alaves-20261031",
-      "slug": "barcelona-vs-alaves-20261031",
-      "title": "Torreense vs Celtic",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Torreense",
-      "awayTeam": "Celtic",
-      "homeLogo": "/api/public/team-logo?team=Torreense&sport=Football&colors=%2348539C%2C%23815C9C",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
-      "sources": []
-    },
-    {
-      "id": "bayern-vs-dortmund-20261031",
-      "slug": "bayern-vs-dortmund-20261031",
-      "title": "Crystal Palace vs Real Sociedad",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Crystal Palace",
-      "awayTeam": "Real Sociedad",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
-      "sources": []
-    },
-    {
-      "id": "sparta-praha-vs-az-20261126",
-      "slug": "sparta-praha-vs-az-20261126",
-      "title": "Sparta Praha vs AZ",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Sparta Praha",
-      "awayTeam": "AZ",
-      "homeLogo": "/api/public/team-logo?team=Sparta%20Praha&sport=Football&colors=%239F989C%2C%23B29B9C",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10229.png",
-      "sources": []
-    },
-    {
-      "id": "milan-vs-inter-20261031",
-      "slug": "milan-vs-inter-20261031",
-      "title": "Sunderland vs Jagiellonia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Sunderland",
-      "awayTeam": "Jagiellonia",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
-      "awayLogo": "/api/public/team-logo?team=Jagiellonia&sport=Football&colors=%237444AC%2C%23AD4DAC",
-      "sources": []
-    },
-    {
-      "id": "inter-vs-kobenhavn-20261126",
-      "slug": "inter-vs-kobenhavn-20261126",
-      "title": "Inter vs København",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Inter",
-      "awayTeam": "København",
-      "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-      "awayLogo": "/api/public/team-logo?team=K%C3%B8benhavn&sport=Football&colors=%23558247%2C%239C7847",
-      "sources": []
-    },
-    {
-      "id": "nec-vs-rennes-20261126",
-      "slug": "nec-vs-rennes-20261126",
-      "title": "NEC vs Rennes",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "NEC",
-      "awayTeam": "Rennes",
-      "homeLogo": "/api/public/team-logo?team=NEC&sport=Football&colors=%2383B6A1%2C%2396B9A1",
-      "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9851.png",
-      "sources": []
-    },
-    {
-      "id": "ofi-vs-anderlecht-20261126",
-      "slug": "ofi-vs-anderlecht-20261126",
-      "title": "OFI vs Anderlecht",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Europa",
-      "logo": "/posters/uefa-europa-league.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "OFI",
-      "awayTeam": "Anderlecht",
-      "homeLogo": "/api/public/team-logo?team=OFI&sport=Football&colors=%2395645A%2C%235C5B5A",
-      "awayLogo": "/api/public/team-logo?team=Anderlecht&sport=Football&colors=%23957265%2C%235C6965",
-      "sources": []
-    },
-    {
-      "id": "hajduk-vs-st-truidense-20261126",
-      "slug": "hajduk-vs-st-truidense-20261126",
-      "title": "Hajduk vs St. Truidense",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "UEFA Conference",
-      "logo": "/api/public/team-logo?team=UEFA%20Conference&sport=football",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-26T20:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "Hajduk",
-      "awayTeam": "St. Truidense",
-      "homeLogo": "/api/public/team-logo?team=Hajduk&sport=Football&colors=%23649AAF%2C%239DA3AF",
-      "awayLogo": "/api/public/team-logo?team=St.%20Truidense&sport=Football&colors=%2360B982%2C%23994283",
-      "sources": []
-    },
-    {
-      "id": "sa-vs-aus-20261031",
-      "slug": "sa-vs-aus-20261031",
-      "title": "Australia vs England",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-27T08:15:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Australia",
-      "awayTeam": "England",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/au.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/gb-eng.svg",
-      "sources": []
-    },
-    {
-      "id": "motogp-grand-prix-of-malaysia-20261101",
-      "slug": "motogp-grand-prix-of-malaysia-20261101",
-      "title": "MotoGP - Gran Premio de la Comunitat Valenciana",
-      "sport": "Racing",
-      "sportEmoji": "🏎️",
-      "eventType": "MotoGP",
-      "logo": "/posters/motogp.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-27T09:45:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "MotoGP",
-      "awayTeam": "Gran Premio de la Comunitat Valenciana",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Moto_Gp_logo.svg",
-      "awayLogo": "/api/public/team-logo?team=Gran%20Premio%20de%20la%20Comunitat%20Valenciana&sport=Racing&colors=%236BA686%2C%237EA986",
-      "sources": [
-        {
-          "title": "SKY SPORTS MIX",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "clearKeys": {
-            "fa23a7c0d9c82f0c7b113506e202af8c": "a883237ef30932b731f71aa59a0805c0"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE - FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "clearKeys": {
-            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY TOP EVENT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "clearKeys": {
-            "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "MotoGP",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd",
-          "clearKeys": {
-            "e03f302ec4dabcccca82cc9f76731ec9": "53ea1027d2bf2893a552cf15bc0366de"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SP0TV",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd",
-          "clearKeys": {
-            "7eea72d6075245a99ee3255603d58853": "6848ef60575579bf4d415db1032153ed"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "formula-1-mexico-grand-prix-20261031",
-      "slug": "formula-1-mexico-grand-prix-20261031",
-      "title": "Formula 1 - Qatar Grand Prix",
-      "sport": "Racing",
-      "sportEmoji": "🏎️",
-      "eventType": "F1",
-      "logo": "/api/public/team-logo?team=F1&sport=racing",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-27T13:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "Formula 1",
-      "awayTeam": "Qatar Grand Prix",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg",
-      "awayLogo": "/api/public/team-logo?team=Qatar%20Grand%20Prix&sport=Racing&colors=%236BA686%2C%237EA986",
-      "sources": []
-    },
-    {
-      "id": "one-friday-fights-20261106",
-      "slug": "one-friday-fights-20261106",
-      "title": "ONE Friday Fights",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "Boxing",
-      "logo": "/api/public/team-logo?team=Boxing&sport=boxing",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-27T13:30:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "ONE",
-      "awayTeam": "Friday Fights",
-      "homeLogo": "/api/public/team-logo?team=ONE&sport=Boxing&colors=%2399698B%2C%2360608B",
-      "awayLogo": "/api/public/team-logo?team=Friday%20Fights&sport=Boxing&colors=%23714871%2C%23B83E71",
-      "sources": []
-    },
-    {
-      "id": "wwe-friday-night-smackdown-20261031",
-      "slug": "wwe-friday-night-smackdown-20261031",
-      "title": "🥊 WWE Friday Night SmackDown",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "WWE Friday Night SmackDown",
-      "logo": "/posters/wwe-smackdown.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-28T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "WWE",
-      "awayTeam": "SmackDown",
-      "homeLogo": "/posters/wwe-raw.svg",
-      "awayLogo": "/posters/wwe-smackdown.svg",
-      "sources": []
-    },
-    {
-      "id": "wwe-monday-night-raw-20261103",
-      "slug": "wwe-monday-night-raw-20261103",
-      "title": "🥊 WWE Monday Night RAW",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "WWE Friday Night SmackDown",
-      "logo": "/posters/wwe-smackdown.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-01T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "🥊 WWE Monday Night RAW",
-      "awayTeam": "WWE Friday Night SmackDown",
-      "homeLogo": "/posters/wwe-raw.svg",
-      "awayLogo": "/posters/wwe-raw.svg",
-      "sources": []
-    },
-    {
-      "id": "al-hilal-vs-al-fateh-20261031",
-      "slug": "al-hilal-vs-al-fateh-20261031",
-      "title": "South Africa vs Bangladesh",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Cricket",
-      "logo": "/api/public/team-logo?team=Cricket&sport=cricket",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-01T11:30:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "South Africa",
-      "awayTeam": "Bangladesh",
-      "homeLogo": "https://hatscripts.github.io/circle-flags/flags/za.svg",
-      "awayLogo": "https://hatscripts.github.io/circle-flags/flags/bd.svg",
-      "sources": []
-    },
-    {
-      "id": "wwe-nxt-20261104",
-      "slug": "wwe-nxt-20261104",
-      "title": "🥊 WWE NXT",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "WWE Friday Night SmackDown",
-      "logo": "/posters/wwe-smackdown.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-02T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "WWE",
-      "awayTeam": "NXT",
-      "homeLogo": "/posters/wwe-raw.svg",
-      "awayLogo": "/posters/wwe-nxt.svg",
-      "sources": []
-    },
-    {
-      "id": "aew-dynamite-20261105",
-      "slug": "aew-dynamite-20261105",
-      "title": "AEW Dynamite",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "WWE Friday Night SmackDown",
-      "logo": "/posters/wwe-smackdown.svg",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-03T01:00:00Z",
-      "featured": false,
-      "isHot": false,
-      "homeTeam": "AEW",
-      "awayTeam": "Dynamite",
-      "homeLogo": "/posters/aew-dynamite.svg",
-      "awayLogo": "/api/public/team-logo?team=Dynamite&sport=Boxing&colors=%23798C9F%2C%2340839F",
-      "sources": []
-    },
-    {
-      "id": "ufc-fight-night-moicano-vs-nolan-20261031",
-      "slug": "ufc-fight-night-moicano-vs-nolan-20261031",
-      "title": "UFC Fight Night: Adesanya vs Magomedov",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "UFC",
-      "logo": "/api/public/team-logo?team=UFC&sport=boxing",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-05T16:00:00Z",
-      "featured": true,
-      "isHot": true,
-      "homeTeam": "UFC Fight Night: Adesanya",
-      "awayTeam": "Magomedov",
-      "homeLogo": "/api/public/team-logo?team=UFC%20Fight%20Night%3A%20Adesanya&sport=Boxing&colors=%2370914A%2C%23A99A4A",
-      "awayLogo": "/api/public/team-logo?team=Magomedov&sport=Boxing&colors=%23664F48%2C%23534C48",
-      "sources": [
-        {
-          "title": "TNT SPORTS",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "clearKeys": {
-            "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UFC TV",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
-          "clearKeys": {
-            "a49085f8da5e65af1efff0edac830b1f": "4659bc58a85c062e3fe0c039a446fe47"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SportsNet",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd",
-          "clearKeys": {
-            "60de674d9db66df9ba090e06871d3554": "18071eac168232fc3d45549049c1de6b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/60608/load-playlist-multi?",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PARAMOUNT+",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4qdgd4mmo9/out/v1/0a47a5d7670a45809470b9f166bfe881/cenc.mpd",
-          "clearKeys": {
-            "2500035f00c78f8af6ac34417b56ad1a": "055b8962417dc85371837afe265cb0b9"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UFC",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "Live Xo Low",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.192/hls/FEEEEQ.m3u8?",
-          "directPlaybackPreferred": true
-        }
-      ]
+      "id": "6",
+      "title": "UFC",
+      "category": "Boxing",
+      "status": "live",
+      "startTime": "2026/12/05 16:00:17 +0000",
+      "channel": "UFC",
+      "badge": "LIVE",
+      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
+      "teamA": {
+        "name": "I. Adesanya",
+        "logo": "https://img.sofascore.com/api/v1/team/470041/image"
+      },
+      "teamB": {
+        "name": "S. Magomedov",
+        "logo": "https://img.sofascore.com/api/v1/team/494444/image"
+      },
+      "sources": [],
+      "statusLabel": "LIVE"
     }
   ],
+  "upcoming": [],
   "recent": []
 }
