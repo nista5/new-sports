@@ -2,223 +2,14 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:04:35 AM 27-11-2026",
-  "fetched_at_utc": "2026-11-27T02:04:35.675122Z",
+  "last_update_time": "11:16:21 AM 27-11-2026",
+  "fetched_at_utc": "2026-11-27T11:16:21.690376Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 45,
-  "liveCount": 2,
-  "upcomingCount": 42,
-  "recentCount": 1,
+  "count": 43,
+  "liveCount": 5,
+  "upcomingCount": 38,
+  "recentCount": 0,
   "live": [
-    {
-      "id": "20060",
-      "slug": "20060",
-      "title": "New Zealand vs India",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "ICC World Test Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-26T22:00:50.000Z",
-      "endTime": "2026-11-27T06:00:58.000Z",
-      "channel": "New Zealand vs India",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image",
-      "homeTeam": "New Zealand",
-      "awayTeam": "India",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187755/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187765/image",
-      "teamA": {
-        "name": "New Zealand",
-        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
-      },
-      "teamB": {
-        "name": "India",
-        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rmg4c4thvp/out/v1/5bd93b9533004a2fab3f1825ce4c41e6/cenc.mpd",
-          "clearKeys": {
-            "bd35d5c78d37fe5adcfd88e314d1dd3c": "673c68197d7960c4b1db2bb83f195171"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TNT SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "fa34fa8c90336dd528c7a23871cad1fe": "552a78d1aeb74f1650d68255c5749408"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rmg4c4thvp/out/v1/5bd93b9533004a2fab3f1825ce4c41e6/cenc.mpd",
-          "clearKeys": {
-            "bd35d5c78d37fe5adcfd88e314d1dd3c": "673c68197d7960c4b1db2bb83f195171"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8|referer=https://tapmad.com/",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (ENG)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://liveakdai.slivcdn.com/hls/live/2119931/cricodi_2611/ENG/master.m3u8?hdnea=exp=1795772482~acl=/*~id=fdadda49217e62ad96e832d0b99abebe-1794646289302~hmac=39750c4b5af31ad617cf7593967da96372932fd8d436d9dd194f49c97a5d3e68",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (HIN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://liveakdai.slivcdn.com/hls/live/2119921/cricodi_2611/HIN/master.m3u8?hdnea=exp=1795772482~acl=/*~id=fdadda49217e62ad96e832d0b99abebe-1794646289302~hmac=39750c4b5af31ad617cf7593967da96372932fd8d436d9dd194f49c97a5d3e68",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (TEL)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://liveakmt-p-md.slivcdn.com/hls/live/2119941/cricodi_2611/TEL/master.m3u8?hdnea=exp=1795772482~acl=/*~id=fdadda49217e62ad96e832d0b99abebe-1794646289302~hmac=39750c4b5af31ad617cf7593967da96372932fd8d436d9dd194f49c97a5d3e68",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (TAM)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://liveakdai.slivcdn.com/hls/live/2119951/cricodi_2611/TAM/master.m3u8?hdnea=exp=1795772482~acl=/*~id=fdadda49217e62ad96e832d0b99abebe-1794646289302~hmac=39750c4b5af31ad617cf7593967da96372932fd8d436d9dd194f49c97a5d3e68",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (KAN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://liveakdai.slivcdn.com/hls/live/2119782/cricodi_2611/KAN/master.m3u8?hdnea=exp=1795772482~acl=/*~id=fdadda49217e62ad96e832d0b99abebe-1794646289302~hmac=39750c4b5af31ad617cf7593967da96372932fd8d436d9dd194f49c97a5d3e68",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21857",
-      "slug": "21857",
-      "title": "Buffalo Bills vs Kansas City Chiefs",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-27T01:20:00.000Z",
-      "endTime": "2026-11-27T04:20:00.000Z",
-      "channel": "Buffalo Bills vs Kansas City Chiefs",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Buffalo Bills",
-      "awayTeam": "Kansas City Chiefs",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4414/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4422/image",
-      "teamA": {
-        "name": "Buffalo Bills",
-        "logo": "https://img.sofascore.com/api/v1/team/4414/image"
-      },
-      "teamB": {
-        "name": "Kansas City Chiefs",
-        "logo": "https://img.sofascore.com/api/v1/team/4422/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS 1 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 3 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 4 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 5 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "21137",
-      "slug": "21137",
-      "title": "Australia vs England",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "T20 International",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-27T08:15:23.000Z",
-      "endTime": "2026-11-27T12:30:01.000Z",
-      "channel": "Australia vs England",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "homeTeam": "Australia",
-      "awayTeam": "England",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187746/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187757/image",
-      "teamA": {
-        "name": "Australia",
-        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
-      },
-      "teamB": {
-        "name": "England",
-        "logo": "https://img.sofascore.com/api/v1/team/187757/image"
-      },
-      "sources": []
-    },
     {
       "id": "8",
       "slug": "8",
@@ -227,11 +18,12 @@
       "sportEmoji": "🏎️",
       "eventType": "MotoGP",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-27T09:45:41.000Z",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-27T08:00:04.000Z",
       "endTime": "2026-11-27T17:55:48.000Z",
       "channel": "MotoGP",
+      "badge": "LIVE",
       "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
       "homeTeam": "MotoGP",
       "awayTeam": "MotoGP",
@@ -245,7 +37,183 @@
         "name": "MotoGP",
         "logo": "https://img.sofascore.com/api/v1/category/1325/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "clearKeys": {
+            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORT MIX FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "fa23a7c0d9c82f0c7b113506e202af8c": "a883237ef30932b731f71aa59a0805c0"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "MotoGP FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "e03f302ec4dabcccca82cc9f76731ec9": "53ea1027d2bf2893a552cf15bc0366de"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SPOTV FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd",
+          "clearKeys": {
+            "7eea72d6075245a99ee3255603d58853": "6848ef60575579bf4d415db1032153ed"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE SD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
+          "clearKeys": {
+            "286eb7dc538143790fa9913639531920": "e3f5cb08d14d9e9c08438c673819540f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/ziii.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "21137",
+      "slug": "21137",
+      "title": "Australia vs England",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "T20 International",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-11-27T08:15:23.000Z",
+      "endTime": "2026-11-27T12:30:01.000Z",
+      "channel": "Australia vs England",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "homeTeam": "Australia",
+      "awayTeam": "England",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/187746/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187757/image",
+      "teamA": {
+        "name": "Australia",
+        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
+      },
+      "teamB": {
+        "name": "England",
+        "logo": "https://img.sofascore.com/api/v1/team/187757/image"
+      },
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u2edccnzno/out/v1/cd3ccce21dcf49b386b83b4ec4d4be78/cenc.mpd",
+          "clearKeys": {
+            "74042336c8b0ea8aec8cfff587323e45": "a0b6920e1735c7245036a2c53067fd49"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/u2edccnzno/out/v1/cd3ccce21dcf49b386b83b4ec4d4be78/cenc.mpd",
+          "clearKeys": {
+            "74042336c8b0ea8aec8cfff587323e45": "a0b6920e1735c7245036a2c53067fd49"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE SD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
+          "clearKeys": {
+            "5318e462b9e0677487cb87837f0bbdb1": "4fa0fb973b95738306005f2e8591bf8e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/C444A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "21483",
@@ -255,11 +223,12 @@
       "sportEmoji": "🏏",
       "eventType": "Men's Asia Cup Rising Stars 2026",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-27T10:00:27.000Z",
       "endTime": "2026-11-27T17:58:34.000Z",
       "channel": "Asia Cup 2",
+      "badge": "LIVE",
       "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
       "homeTeam": "Pakistan A",
       "awayTeam": "Bangladesh A",
@@ -273,7 +242,42 @@
         "name": "Bangladesh A",
         "logo": "https://img.sofascore.com/api/v1/team/187744/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7bkbqed1bj/out/v1/cc1b68d926844c0e9440675578e2a82b/cenc.mpd",
+          "clearKeys": {
+            "24dea51a9817383c884a175a7bc74549": "86e7bd926119ff53f5eda7457afd8ee3"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/7bkbqed1bj/out/v1/cc1b68d926844c0e9440675578e2a82b/cenc.mpd",
+          "clearKeys": {
+            "24dea51a9817383c884a175a7bc74549": "86e7bd926119ff53f5eda7457afd8ee3"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (Asia)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795814834~acl=/*~id=51782647347076923355059385508694~hmac=94940f6df206c8440c3f88f64b3df390c718b49c7862016462ed0b3b957e9a9e",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonymtmnew.akamaized.net/hls/live/2120299/Criclive2711/ENG/master.m3u8?hdnea=exp=1795814432~acl=/*~id=03028719362836718699102298873974~hmac=7d1de365584060b9fb2b8d7860123eb8cfbdb24d65c51eea8ca8cc6ce9f6f198",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "21225",
@@ -283,11 +287,12 @@
       "sportEmoji": "🏏",
       "eventType": "Women's Big Bash League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-27T10:10:02.000Z",
       "endTime": "2026-11-27T14:15:09.000Z",
       "channel": "WBBL Women Big Bash League",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
       "homeTeam": "WBBL",
       "awayTeam": "WBBL",
@@ -301,7 +306,59 @@
         "name": "WBBL",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dkhupmkeb/out/v1/0c49d8b659d74e618997b7c5778d9abf/cenc.mpd",
+          "clearKeys": {
+            "f73c2628577d8cc808034cb583cc16d2": "a71e14c7698b1593f7373b16dd4faf6f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2dkhupmkeb/out/v1/0c49d8b659d74e618997b7c5778d9abf/cenc.mpd",
+          "clearKeys": {
+            "f73c2628577d8cc808034cb583cc16d2": "a71e14c7698b1593f7373b16dd4faf6f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY CRICKET FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW HD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "clearKeys": {
+            "290e09c837da78d5cd961978d390515c": "b748836c71e6a4ca68ef5b5652db6247"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/R444.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "21561",
@@ -311,11 +368,12 @@
       "sportEmoji": "🏏",
       "eventType": "Italia T10 League",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-27T11:00:58.000Z",
       "endTime": "2026-11-27T15:15:02.000Z",
       "channel": "Italia T10 League",
+      "badge": "LIVE",
       "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10",
       "homeTeam": "Italia T10",
       "awayTeam": "Italia T10",
@@ -329,8 +387,28 @@
         "name": "Italia T10",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "UNBEATEN FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd",
+          "clearKeys": {
+            "5d6c647cd1b56550bd34349b68ec8c82": "09f952780ba5b30bc222439aaa3ac09b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SandBrix HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://amssandbrix.sandbrix.live/sandbrix/streams/mk139q1Mi9bHznBA775016895861.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "21864",
       "slug": "21864",
@@ -1144,6 +1222,34 @@
       "sources": []
     },
     {
+      "id": "20060",
+      "slug": "20060",
+      "title": "New Zealand vs India",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "ICC World Test Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-27T22:00:47.000Z",
+      "endTime": "2026-11-28T06:00:51.000Z",
+      "channel": "New Zealand vs India",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image",
+      "homeTeam": "New Zealand",
+      "awayTeam": "India",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/187755/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "teamA": {
+        "name": "New Zealand",
+        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
+      },
+      "teamB": {
+        "name": "India",
+        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
+      },
+      "sources": []
+    },
+    {
       "id": "21881",
       "slug": "21881",
       "title": "Fluminense vs Cruzeiro",
@@ -1368,34 +1474,5 @@
       "sources": []
     }
   ],
-  "recent": [
-    {
-      "id": "21854",
-      "slug": "21854",
-      "title": "São Paulo vs Remo",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Campeonato Brasileiro Série A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-11-26T23:00:00.000Z",
-      "endTime": "2026-11-27T01:20:00.000Z",
-      "channel": "São Paulo vs Remo",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "homeTeam": "São Paulo",
-      "awayTeam": "Remo",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1981/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2012/image",
-      "teamA": {
-        "name": "São Paulo",
-        "logo": "https://img.sofascore.com/api/v1/team/1981/image"
-      },
-      "teamB": {
-        "name": "Remo",
-        "logo": "https://img.sofascore.com/api/v1/team/2012/image"
-      },
-      "sources": []
-    }
-  ]
+  "recent": []
 }
