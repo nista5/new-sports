@@ -2,49 +2,49 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:07:20 AM 29-11-2026",
-  "fetched_at_utc": "2026-11-29T01:07:20.178834Z",
+  "last_update_time": "09:15:12 AM 29-11-2026",
+  "fetched_at_utc": "2026-11-29T09:15:12.577713Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 72,
-  "liveCount": 6,
-  "upcomingCount": 66,
+  "count": 77,
+  "liveCount": 1,
+  "upcomingCount": 76,
   "recentCount": 0,
   "live": [
     {
-      "id": "20060",
-      "slug": "20060",
-      "title": "New Zealand vs India",
+      "id": "21137",
+      "slug": "21137",
+      "title": "Australia vs England",
       "sport": "Cricket",
       "sportEmoji": "🏏",
-      "eventType": "ICC World Test Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+      "eventType": "T20 International",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
       "status": "live",
       "statusLabel": "LIVE",
-      "startTime": "2026-11-28T22:00:37.000Z",
-      "endTime": "2026-11-29T06:00:41.000Z",
-      "channel": "New Zealand vs India",
+      "startTime": "2026-11-29T08:15:51.000Z",
+      "endTime": "2026-11-29T12:30:59.000Z",
+      "channel": "Australia vs England",
       "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image",
-      "homeTeam": "New Zealand",
-      "awayTeam": "India",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187755/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "homeTeam": "Australia",
+      "awayTeam": "England",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/187746/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187757/image",
       "teamA": {
-        "name": "New Zealand",
-        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
+        "name": "Australia",
+        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
       },
       "teamB": {
-        "name": "India",
-        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
+        "name": "England",
+        "logo": "https://img.sofascore.com/api/v1/team/187757/image"
       },
       "sources": [
         {
           "title": "WILLOW FHD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd",
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vpzzgridge/out/v1/711353e48b5340baa7575e906ef88e7b/cenc.mpd",
           "clearKeys": {
-            "28fafa9deef54ae5492c4bacec4323e3": "34ccd3400fc55f457c135d10d1fa2124"
+            "f0bce3c51ad31363f1da724db1735f6d": "eaf88e8f6db5f7de84ef388339fcbf30"
           },
           "directPlaybackPreferred": true
         },
@@ -59,273 +59,12 @@
           "directPlaybackPreferred": true
         },
         {
-          "title": "WILLOW ALT",
+          "title": "FANCODE FHD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd",
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "clearKeys": {
-            "28fafa9deef54ae5492c4bacec4323e3": "34ccd3400fc55f457c135d10d1fa2124"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|referer=https://tapmad.com/",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (ENG)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (HIN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (TEL)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (TAM)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (KAN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21954",
-      "slug": "21954",
-      "title": "Charlotte Hornets vs Brooklyn Nets",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-28T23:00:00.000Z",
-      "endTime": "2026-11-29T01:30:00.000Z",
-      "channel": "Charlotte Hornets vs Brooklyn Nets",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Charlotte Hornets",
-      "awayTeam": "Brooklyn Nets",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3430/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3436/image",
-      "teamA": {
-        "name": "Charlotte Hornets",
-        "logo": "https://img.sofascore.com/api/v1/team/3430/image"
-      },
-      "teamB": {
-        "name": "Brooklyn Nets",
-        "logo": "https://img.sofascore.com/api/v1/team/3436/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61327/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/cfffAAAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21909",
-      "slug": "21909",
-      "title": "Botafogo vs Bahia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Campeonato Brasileiro Série A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T00:00:00.000Z",
-      "endTime": "2026-11-29T02:20:00.000Z",
-      "channel": "Botafogo vs Bahia",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "homeTeam": "Botafogo",
-      "awayTeam": "Bahia",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1958/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1955/image",
-      "teamA": {
-        "name": "Botafogo",
-        "logo": "https://img.sofascore.com/api/v1/team/1958/image"
-      },
-      "teamB": {
-        "name": "Bahia",
-        "logo": "https://img.sofascore.com/api/v1/team/1955/image"
-      },
-      "sources": [
-        {
-          "title": "PREMIERE BR FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "56b79c1782b30e6b6fc973b0e8fd4104": "fa38aaa865a57eda7c77444697ba8ed3"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21956",
-      "slug": "21956",
-      "title": "Chicago Bulls vs Indiana Pacers",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T01:00:00.000Z",
-      "endTime": "2026-11-29T03:30:00.000Z",
-      "channel": "Chicago Bulls vs Indiana Pacers",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Indiana Pacers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3409/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3419/image",
-      "teamA": {
-        "name": "Chicago Bulls",
-        "logo": "https://img.sofascore.com/api/v1/team/3409/image"
-      },
-      "teamB": {
-        "name": "Indiana Pacers",
-        "logo": "https://img.sofascore.com/api/v1/team/3419/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61349/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/GYYY.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21955",
-      "slug": "21955",
-      "title": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T01:00:00.000Z",
-      "endTime": "2026-11-29T03:30:00.000Z",
-      "channel": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Milwaukee Bucks",
-      "awayTeam": "Oklahoma City Thunder",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3410/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3418/image",
-      "teamA": {
-        "name": "Milwaukee Bucks",
-        "logo": "https://img.sofascore.com/api/v1/team/3410/image"
-      },
-      "teamB": {
-        "name": "Oklahoma City Thunder",
-        "logo": "https://img.sofascore.com/api/v1/team/3418/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61350/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/GYYYQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21225",
-      "slug": "21225",
-      "title": "WBBL Women Big Bash League",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Women's Big Bash League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T01:00:46.000Z",
-      "endTime": "2026-11-29T09:00:04.000Z",
-      "channel": "WBBL Women Big Bash League",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-      "homeTeam": "WBBL",
-      "awayTeam": "WBBL",
-      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-      "teamA": {
-        "name": "WBBL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
-      },
-      "teamB": {
-        "name": "WBBL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd",
-          "clearKeys": {
-            "ed6cbc6d1dd568da22abe5ab4bb705b6": "9719c35de9d4de1ae60044ffc8e04b92"
+            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
           },
           "directPlaybackPreferred": true
         },
@@ -333,103 +72,47 @@
           "title": "WILLOW ALT",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd",
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vpzzgridge/out/v1/711353e48b5340baa7575e906ef88e7b/cenc.mpd",
           "clearKeys": {
-            "ed6cbc6d1dd568da22abe5ab4bb705b6": "9719c35de9d4de1ae60044ffc8e04b92"
+            "f0bce3c51ad31363f1da724db1735f6d": "eaf88e8f6db5f7de84ef388339fcbf30"
           },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY CRICKET FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
           "directPlaybackPreferred": true
         },
         {
           "title": "TAPMAD FHD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "directPlaybackPreferred": true
         },
         {
-          "title": "WILLOW HD",
+          "title": "FANCODE SD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
           "clearKeys": {
-            "290e09c837da78d5cd961978d390515c": "b748836c71e6a4ca68ef5b5652db6247"
+            "5318e462b9e0677487cb87837f0bbdb1": "4fa0fb973b95738306005f2e8591bf8e"
           },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
           "directPlaybackPreferred": true
         },
         {
           "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "http://193.47.62.41/hls/R444.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "streamURL": "http://193.47.62.41/hls/viii.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
     }
   ],
   "upcoming": [
-    {
-      "id": "21957",
-      "slug": "21957",
-      "title": "Houston Rockets vs Philadelphia 76ers",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T01:30:00.000Z",
-      "endTime": "2026-11-29T04:00:00.000Z",
-      "channel": "Houston Rockets vs Philadelphia 76ers",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Houston Rockets",
-      "awayTeam": "Philadelphia 76ers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3412/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3420/image",
-      "teamA": {
-        "name": "Houston Rockets",
-        "logo": "https://img.sofascore.com/api/v1/team/3412/image"
-      },
-      "teamB": {
-        "name": "Philadelphia 76ers",
-        "logo": "https://img.sofascore.com/api/v1/team/3420/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21137",
-      "slug": "21137",
-      "title": "Australia vs England",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "T20 International",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T08:15:51.000Z",
-      "endTime": "2026-11-29T12:30:59.000Z",
-      "channel": "Australia vs England",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "homeTeam": "Australia",
-      "awayTeam": "England",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187746/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187757/image",
-      "teamA": {
-        "name": "Australia",
-        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
-      },
-      "teamB": {
-        "name": "England",
-        "logo": "https://img.sofascore.com/api/v1/team/187757/image"
-      },
-      "sources": []
-    },
     {
       "id": "21483",
       "slug": "21483",
@@ -1803,6 +1486,90 @@
       "sources": []
     },
     {
+      "id": "22011",
+      "slug": "22011",
+      "title": "Cleveland Cavaliers vs Miami Heat",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T20:30:00.000Z",
+      "endTime": "2026-11-29T23:00:00.000Z",
+      "channel": "Cleveland Cavaliers vs Miami Heat",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Cleveland Cavaliers",
+      "awayTeam": "Miami Heat",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3432/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3435/image",
+      "teamA": {
+        "name": "Cleveland Cavaliers",
+        "logo": "https://img.sofascore.com/api/v1/team/3432/image"
+      },
+      "teamB": {
+        "name": "Miami Heat",
+        "logo": "https://img.sofascore.com/api/v1/team/3435/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22012",
+      "slug": "22012",
+      "title": "Memphis Grizzlies vs Los Angeles Lakers",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T21:00:00.000Z",
+      "endTime": "2026-11-29T23:30:00.000Z",
+      "channel": "Memphis Grizzlies vs Los Angeles Lakers",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Memphis Grizzlies",
+      "awayTeam": "Los Angeles Lakers",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3415/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3427/image",
+      "teamA": {
+        "name": "Memphis Grizzlies",
+        "logo": "https://img.sofascore.com/api/v1/team/3415/image"
+      },
+      "teamB": {
+        "name": "Los Angeles Lakers",
+        "logo": "https://img.sofascore.com/api/v1/team/3427/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22013",
+      "slug": "22013",
+      "title": "San Antonio Spurs vs Boston Celtics",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T21:00:00.000Z",
+      "endTime": "2026-11-29T23:30:00.000Z",
+      "channel": "San Antonio Spurs vs Boston Celtics",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "San Antonio Spurs",
+      "awayTeam": "Boston Celtics",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3429/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3422/image",
+      "teamA": {
+        "name": "San Antonio Spurs",
+        "logo": "https://img.sofascore.com/api/v1/team/3429/image"
+      },
+      "teamB": {
+        "name": "Boston Celtics",
+        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22007",
       "slug": "22007",
       "title": "Los Angeles Chargers vs New England Patriots",
@@ -1971,6 +1738,62 @@
       "sources": []
     },
     {
+      "id": "20060",
+      "slug": "20060",
+      "title": "New Zealand vs India",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "ICC World Test Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T22:00:00.000Z",
+      "endTime": "2026-11-30T06:00:04.000Z",
+      "channel": "New Zealand vs India",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image",
+      "homeTeam": "New Zealand",
+      "awayTeam": "India",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/187755/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "teamA": {
+        "name": "New Zealand",
+        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
+      },
+      "teamB": {
+        "name": "India",
+        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22014",
+      "slug": "22014",
+      "title": "Utah Jazz vs Phoenix Suns",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T22:00:00.000Z",
+      "endTime": "2026-11-30T00:30:00.000Z",
+      "channel": "Utah Jazz vs Phoenix Suns",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Phoenix Suns",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3434/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3416/image",
+      "teamA": {
+        "name": "Utah Jazz",
+        "logo": "https://img.sofascore.com/api/v1/team/3434/image"
+      },
+      "teamB": {
+        "name": "Phoenix Suns",
+        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
+      },
+      "sources": []
+    },
+    {
       "id": "21973",
       "slug": "21973",
       "title": "Atlético Mineiro vs Vasco da Gama",
@@ -1995,6 +1818,118 @@
       "teamB": {
         "name": "Vasco da Gama",
         "logo": "https://img.sofascore.com/api/v1/team/1974/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22017",
+      "slug": "22017",
+      "title": "Portland Trail Blazers vs New Orleans Pelicans",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T23:00:00.000Z",
+      "endTime": "2026-11-30T01:30:00.000Z",
+      "channel": "Portland Trail Blazers vs New Orleans Pelicans",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "New Orleans Pelicans",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3414/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/5539/image",
+      "teamA": {
+        "name": "Portland Trail Blazers",
+        "logo": "https://img.sofascore.com/api/v1/team/3414/image"
+      },
+      "teamB": {
+        "name": "New Orleans Pelicans",
+        "logo": "https://img.sofascore.com/api/v1/team/5539/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22018",
+      "slug": "22018",
+      "title": "Toronto Raptors vs Denver Nuggets",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T23:00:00.000Z",
+      "endTime": "2026-11-30T01:30:00.000Z",
+      "channel": "Toronto Raptors vs Denver Nuggets",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Denver Nuggets",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3433/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3417/image",
+      "teamA": {
+        "name": "Toronto Raptors",
+        "logo": "https://img.sofascore.com/api/v1/team/3433/image"
+      },
+      "teamB": {
+        "name": "Denver Nuggets",
+        "logo": "https://img.sofascore.com/api/v1/team/3417/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22015",
+      "slug": "22015",
+      "title": "Detroit Pistons vs Orlando Magic",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T23:00:00.000Z",
+      "endTime": "2026-11-30T01:30:00.000Z",
+      "channel": "Detroit Pistons vs Orlando Magic",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Orlando Magic",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3424/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3437/image",
+      "teamA": {
+        "name": "Detroit Pistons",
+        "logo": "https://img.sofascore.com/api/v1/team/3424/image"
+      },
+      "teamB": {
+        "name": "Orlando Magic",
+        "logo": "https://img.sofascore.com/api/v1/team/3437/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22016",
+      "slug": "22016",
+      "title": "New York Knicks vs Atlanta Hawks",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-29T23:00:00.000Z",
+      "endTime": "2026-11-30T01:30:00.000Z",
+      "channel": "New York Knicks vs Atlanta Hawks",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "New York Knicks",
+      "awayTeam": "Atlanta Hawks",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3421/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
+      "teamA": {
+        "name": "New York Knicks",
+        "logo": "https://img.sofascore.com/api/v1/team/3421/image"
+      },
+      "teamB": {
+        "name": "Atlanta Hawks",
+        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
       },
       "sources": []
     },
@@ -2027,6 +1962,62 @@
       "sources": []
     },
     {
+      "id": "22019",
+      "slug": "22019",
+      "title": "Golden State Warriors vs Los Angeles Clippers",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T01:30:00.000Z",
+      "endTime": "2026-11-30T04:00:00.000Z",
+      "channel": "Golden State Warriors vs Los Angeles Clippers",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Los Angeles Clippers",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3428/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3425/image",
+      "teamA": {
+        "name": "Golden State Warriors",
+        "logo": "https://img.sofascore.com/api/v1/team/3428/image"
+      },
+      "teamB": {
+        "name": "Los Angeles Clippers",
+        "logo": "https://img.sofascore.com/api/v1/team/3425/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22020",
+      "slug": "22020",
+      "title": "Sacramento Kings vs Minnesota Timberwolves",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T02:00:00.000Z",
+      "endTime": "2026-11-30T04:30:00.000Z",
+      "channel": "Sacramento Kings vs Minnesota Timberwolves",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "Minnesota Timberwolves",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3413/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
+      "teamA": {
+        "name": "Sacramento Kings",
+        "logo": "https://img.sofascore.com/api/v1/team/3413/image"
+      },
+      "teamB": {
+        "name": "Minnesota Timberwolves",
+        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
+      },
+      "sources": []
+    },
+    {
       "id": "14",
       "slug": "14",
       "title": "WWE Raw",
@@ -2051,6 +2042,34 @@
       "teamB": {
         "name": "Raw",
         "logo": "https://iili.io/C3vwB0Q.png"
+      },
+      "sources": []
+    },
+    {
+      "id": "21225",
+      "slug": "21225",
+      "title": "WBBL Women Big Bash League",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Women's Big Bash League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-01T00:00:30.000Z",
+      "endTime": "2026-12-01T04:00:45.000Z",
+      "channel": "WBBL Women Big Bash League",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+      "homeTeam": "WBBL",
+      "awayTeam": "WBBL",
+      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+      "teamA": {
+        "name": "WBBL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
+      },
+      "teamB": {
+        "name": "WBBL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
       },
       "sources": []
     },
