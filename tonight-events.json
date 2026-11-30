@@ -2,1648 +2,14 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:07:57 PM 29-11-2026",
-  "fetched_at_utc": "2026-11-29T18:07:57.405275Z",
+  "last_update_time": "12:38:47 AM 30-11-2026",
+  "fetched_at_utc": "2026-11-30T00:38:47.953502Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 53,
-  "liveCount": 15,
-  "upcomingCount": 37,
-  "recentCount": 1,
+  "count": 43,
+  "liveCount": 6,
+  "upcomingCount": 31,
+  "recentCount": 6,
   "live": [
-    {
-      "id": "21554",
-      "slug": "21554",
-      "title": "ILT International League T20",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "International League T20",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T14:30:55.000Z",
-      "endTime": "2026-11-29T18:30:48.000Z",
-      "channel": "ILT International League T20",
-      "badge": "LIVE",
-      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "homeTeam": "ILT T20",
-      "awayTeam": "ILT T20",
-      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "teamA": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "teamB": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd",
-          "clearKeys": {
-            "28e9ba662d3bd7186890bd87e9645d6c": "d578f8b8b305687ec77544a7a7081df5"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TNT SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "fa34fa8c90336dd528c7a23871cad1fe": "552a78d1aeb74f1650d68255c5749408"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd",
-          "clearKeys": {
-            "28e9ba662d3bd7186890bd87e9645d6c": "d578f8b8b305687ec77544a7a7081df5"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ZEE ZEST (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "clearKeys": {
-            "ffa2f9e64ca542f9a13f6ebc11292468": "ac0b546c754884618e5b2c2c986e4735"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 SPORTS (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "clearKeys": {
-            "d5859726f4804398b37aa6eb9d571a4f": "11c43967054ad1765d919f854889912f"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "7",
-      "slug": "7",
-      "title": "Formula 1",
-      "sport": "Racing",
-      "sportEmoji": "🏆",
-      "eventType": "Formula 1",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T16:00:48.000Z",
-      "endTime": "2026-11-29T21:00:56.000Z",
-      "channel": "Formula 1",
-      "badge": "LIVE",
-      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
-      "homeTeam": "Formula 1",
-      "awayTeam": "Formula 1",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
-      "teamA": {
-        "name": "Formula 1",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png"
-      },
-      "teamB": {
-        "name": "Formula 1",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "1994b1df7dfd2e8a8d7b9bf3fb900285": "22a1444b3da18e139191665b3d652835"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SporTV BR FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "902e5ec0e3d05e665daa32fc23f4f59e": "7b2322a273843921a43e2c61dac7cae3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY SPORT F1 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9fm80mkzat/out/v1/c46b85c35e7b4a0086723fe79de09b6b/cenc.mpd",
-          "clearKeys": {
-            "0d7d09d646a2a4edd51b87563abe77a3": "a1e63461298a129daa947f42cbad4aa2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61383/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SPORTSCAST FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/354fdead-23a1-4f7c-a2c2-3bdf9657883b/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE SD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
-          "clearKeys": {
-            "5318e462b9e0677487cb87837f0bbdb1": "4fa0fb973b95738306005f2e8591bf8e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/AAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY F1 (ITALY)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd",
-          "clearKeys": {
-            "1118d83348830358060d408a72f56f29": "648378946f2f70f43af47ff9bf3e329b"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21983",
-      "slug": "21983",
-      "title": "Toulouse vs Stade Rennais",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T16:15:00.000Z",
-      "endTime": "2026-11-29T18:35:00.000Z",
-      "channel": "Toulouse vs Stade Rennais",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Toulouse",
-      "awayTeam": "Stade Rennais",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1681/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1658/image",
-      "teamA": {
-        "name": "Toulouse",
-        "logo": "https://img.sofascore.com/api/v1/team/1681/image"
-      },
-      "teamB": {
-        "name": "Stade Rennais",
-        "logo": "https://img.sofascore.com/api/v1/team/1658/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hcyyjlb8d6/out/v1/e8201c25a05347d7aaff0e827c847757/cenc.mpd",
-          "clearKeys": {
-            "3ff3f81d6ed4653fecf369c5042e8953": "8e0ed5bc3abb86cb00cfb9808aec30aa"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "27759a440e8ad821b800b3de00cd5851": "1b8743adee559f27845f55e8b4d639fe"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN Español FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "74cbe15488783fab07ff8c702fabafcd": "bb607803a49c2d6104f845e7886c971c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/7IIIAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21967",
-      "slug": "21967",
-      "title": "Arsenal vs Manchester City",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Premier League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T16:30:00.000Z",
-      "endTime": "2026-11-29T18:50:00.000Z",
-      "channel": "Arsenal vs Manchester City",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Manchester City",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/42/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/17/image",
-      "teamA": {
-        "name": "Arsenal",
-        "logo": "https://img.sofascore.com/api/v1/team/42/image"
-      },
-      "teamB": {
-        "name": "Manchester City",
-        "logo": "https://img.sofascore.com/api/v1/team/17/image"
-      },
-      "sources": [
-        {
-          "title": "FUBO SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "clearKeys": {
-            "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FUBO SPORTS ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "42f72c025dd53039244adc13b7e31dad": "a7bd941a19f6dd14f3004a623a6ad3a1"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY TOP EVENT FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY SPORT PL FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "USA NETWORK HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61415/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY SPORTS EPL",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61417/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://play.aarray.cn/rrty/hd-zh-1-4558528_gqzm.m3u8?auth_key=1795973138-0-0-d5783bb5773f606e41bee36e924b5886&token=b7e004536674b9e1&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://www.rtmpcdn.com/live/migu1.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.55/hls/AKKK.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21960",
-      "slug": "21960",
-      "title": "TSG Hoffenheim vs FC Augsburg",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T16:30:00.000Z",
-      "endTime": "2026-11-29T18:50:00.000Z",
-      "channel": "TSG Hoffenheim vs FC Augsburg",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "homeTeam": "TSG Hoffenheim",
-      "awayTeam": "FC Augsburg",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2569/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2600/image",
-      "teamA": {
-        "name": "TSG Hoffenheim",
-        "logo": "https://img.sofascore.com/api/v1/team/2569/image"
-      },
-      "teamB": {
-        "name": "FC Augsburg",
-        "logo": "https://img.sofascore.com/api/v1/team/2600/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y4vrupo2vh/out/v1/1b69acb726764014a38d37d2513a6bb4/cenc.mpd",
-          "clearKeys": {
-            "639d10ba12ba453d7997cc4ab8373249": "40e89cf243181fbf19d3233cd12496c6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PEACOCK ES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avgauses5i/out/v1/29ac46bdf4a14f4182414de74a49be5f/cenc.mpd",
-          "clearKeys": {
-            "ae431e76af3f0de2c11ccae9b89f5f7a": "a7e96255385c68ed033cbf4ad9a06ca1"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/7IIIAAAAQQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21976",
-      "slug": "21976",
-      "title": "AS Roma vs Monza",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T17:00:00.000Z",
-      "endTime": "2026-11-29T19:20:00.000Z",
-      "channel": "AS Roma vs Monza",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "AS Roma",
-      "awayTeam": "Monza",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2702/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2729/image",
-      "teamA": {
-        "name": "AS Roma",
-        "logo": "https://img.sofascore.com/api/v1/team/2702/image"
-      },
-      "teamB": {
-        "name": "Monza",
-        "logo": "https://img.sofascore.com/api/v1/team/2729/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kys0s1btbx/out/v1/d0b2249e07964abb925d556e296e3b32/cenc.mpd",
-          "clearKeys": {
-            "d5afcfbf533eb00a716ded3c01a13176": "3d9c1df3a31405cb6619f077a7a839e5"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PARAMOUNT+ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ay1tdqudie/out/v1/abc8ac4b3a9e4bf6bc9d68705ecb7c90/cenc.mpd",
-          "clearKeys": {
-            "89ec8df780d54f80b240bf5251aca495": "d92ec1bc6a9d75ead5aa86a88a87f5e6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FUBO SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l7ekc4o8lw/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
-          "clearKeys": {
-            "bff949cb32a3aa80017cb626b79f9757": "3a12b89dd96985bb2a179e5146de92f2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PEACOCK ES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffe0vleftf/out/v1/819774d5a1f24a77858ce8645ae5eb7f/cenc.mpd",
-          "clearKeys": {
-            "41c7f45cddd73e75564c8e0fa466d9e6": "dd26835f63d31897e8a4116174da288e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SPORT 1 CZ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "clearKeys": {
-            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PARAMOUNT+ HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61422/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/FUUUUAAAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21998",
-      "slug": "21998",
-      "title": "Cádiz vs Córdoba",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T17:30:00.000Z",
-      "endTime": "2026-11-29T19:50:00.000Z",
-      "channel": "Cádiz vs Córdoba",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Cádiz",
-      "awayTeam": "Córdoba",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4488/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2850/image",
-      "teamA": {
-        "name": "Cádiz",
-        "logo": "https://img.sofascore.com/api/v1/team/4488/image"
-      },
-      "teamB": {
-        "name": "Córdoba",
-        "logo": "https://img.sofascore.com/api/v1/team/2850/image"
-      },
-      "sources": [
-        {
-          "title": "LaLiga Hypermotion",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21981",
-      "slug": "21981",
-      "title": "Celta Vigo vs Villarreal",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T17:30:00.000Z",
-      "endTime": "2026-11-29T19:50:00.000Z",
-      "channel": "Celta Vigo vs Villarreal",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Celta Vigo",
-      "awayTeam": "Villarreal",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2821/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2819/image",
-      "teamA": {
-        "name": "Celta Vigo",
-        "logo": "https://img.sofascore.com/api/v1/team/2821/image"
-      },
-      "teamB": {
-        "name": "Villarreal",
-        "logo": "https://img.sofascore.com/api/v1/team/2819/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vlgdj9t9s4/out/v1/d47a4f232ddc4a17b47c89906bec71ab/cenc.mpd",
-          "clearKeys": {
-            "67d94ae922f0ce2f5a0e794b46cb65e0": "9ff5187699e0e7e55c1d326bd0c73305"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PREMIER SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "82dfca238e8c4b430a3269db71965db9": "a00b28caf4ac628e77a553d440c0ddca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "CazéTV BR FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "34475edab991ad5e92548aebd710410a": "501b209cccd323ac00bf5ac15b406cb4"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61424/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE SD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
-          "clearKeys": {
-            "286eb7dc538143790fa9913639531920": "e3f5cb08d14d9e9c08438c673819540f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/FUUUUAAAAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "4195",
-      "slug": "4195",
-      "title": "NFL Redzone",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL Redzone",
-      "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T17:55:01.000Z",
-      "endTime": "2026-11-29T22:00:50.000Z",
-      "channel": "NFL Redzone",
-      "badge": "LIVE",
-      "banner": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "homeTeam": "NFL Redzone",
-      "awayTeam": "NFL Redzone",
-      "homeLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "awayLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "teamA": {
-        "name": "NFL Redzone",
-        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
-      },
-      "teamB": {
-        "name": "NFL Redzone",
-        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
-      },
-      "sources": [
-        {
-          "title": "RedZone - Week 12",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hv4ahclb09/out/v1/267787ba9cc240e095558a12fe79ec21/cenc.mpd",
-          "clearKeys": {
-            "0b5762532721e83e47d59dd05dee2efb": "0c3126b1e1d2c7335b490de5041913d7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "REDZONE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "85f340146e46533b39d1415d90746352": "448aafcc613ddfd448f14d9275eda19b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "NFL RedZone HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61396/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo RedZone",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61393/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61428/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61397/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/GGGGAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22004",
-      "slug": "22004",
-      "title": "Indianapolis Colts vs New York Giants",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T18:00:00.000Z",
-      "endTime": "2026-11-29T21:00:00.000Z",
-      "channel": "Indianapolis Colts vs New York Giants",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Indianapolis Colts",
-      "awayTeam": "New York Giants",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4421/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4426/image",
-      "teamA": {
-        "name": "Indianapolis Colts",
-        "logo": "https://img.sofascore.com/api/v1/team/4421/image"
-      },
-      "teamB": {
-        "name": "New York Giants",
-        "logo": "https://img.sofascore.com/api/v1/team/4426/image"
-      },
-      "sources": [
-        {
-          "title": "NFL GAMEPASS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a60gqxbdhp/out/v1/d550260c3b9147a7a2dd6070746dae75/cenc.mpd",
-          "clearKeys": {
-            "836d0f78905c5f72c4c2d60e8d07ef88": "1283821123a79b25fe012da1c27a3beb"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61399/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61433/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/GGGGA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22005",
-      "slug": "22005",
-      "title": "Jacksonville Jaguars vs Tennessee Titans",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T18:00:00.000Z",
-      "endTime": "2026-11-29T21:00:00.000Z",
-      "channel": "Jacksonville Jaguars vs Tennessee Titans",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Jacksonville Jaguars",
-      "awayTeam": "Tennessee Titans",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4386/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4431/image",
-      "teamA": {
-        "name": "Jacksonville Jaguars",
-        "logo": "https://img.sofascore.com/api/v1/team/4386/image"
-      },
-      "teamB": {
-        "name": "Tennessee Titans",
-        "logo": "https://img.sofascore.com/api/v1/team/4431/image"
-      },
-      "sources": [
-        {
-          "title": "NFL GAMEPASS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qmkjdbmwwo/out/v1/9a41d66f8b4341feb39cb0694fb20a12/cenc.mpd",
-          "clearKeys": {
-            "7828b7e9c559c980b41ea940645fb85d": "19596a0451211010a69c7c9f1f4a2b53"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61410/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61435/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/GGGGAAAQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22006",
-      "slug": "22006",
-      "title": "Miami Dolphins vs New York Jets",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T18:00:00.000Z",
-      "endTime": "2026-11-29T21:00:00.000Z",
-      "channel": "Miami Dolphins vs New York Jets",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Miami Dolphins",
-      "awayTeam": "New York Jets",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4287/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4427/image",
-      "teamA": {
-        "name": "Miami Dolphins",
-        "logo": "https://img.sofascore.com/api/v1/team/4287/image"
-      },
-      "teamB": {
-        "name": "New York Jets",
-        "logo": "https://img.sofascore.com/api/v1/team/4427/image"
-      },
-      "sources": [
-        {
-          "title": "NFL GAMEPASS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n79exbvtuc/out/v1/cde9fe88dba74da48962cd9cdd457286/cenc.mpd",
-          "clearKeys": {
-            "55d99d57a6e72cc019b30f5f1ce33f0b": "ee5e001597d32175c712358f07c22a12"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 1 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 3 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 4 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61401/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61434/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/GGGGAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22002",
-      "slug": "22002",
-      "title": "Minnesota Vikings vs Atlanta Falcons",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T18:00:00.000Z",
-      "endTime": "2026-11-29T21:00:00.000Z",
-      "channel": "Minnesota Vikings vs Atlanta Falcons",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Minnesota Vikings",
-      "awayTeam": "Atlanta Falcons",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4423/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4393/image",
-      "teamA": {
-        "name": "Minnesota Vikings",
-        "logo": "https://img.sofascore.com/api/v1/team/4423/image"
-      },
-      "teamB": {
-        "name": "Atlanta Falcons",
-        "logo": "https://img.sofascore.com/api/v1/team/4393/image"
-      },
-      "sources": [
-        {
-          "title": "NFL GAMEPASS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ddxjv5knsf/out/v1/bcdeb709fd3a49debeee56d28534daef/cenc.mpd",
-          "clearKeys": {
-            "dd7f6a2b40cded8b8a70cc7f4aad68fe": "0d1a29e3864f581fd23ec38e9ebc4c08"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61406/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61432/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/GGGGAAAQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22003",
-      "slug": "22003",
-      "title": "Cincinnati Bengals vs New Orleans Saints",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T18:00:00.000Z",
-      "endTime": "2026-11-29T21:00:00.000Z",
-      "channel": "Cincinnati Bengals vs New Orleans Saints",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Cincinnati Bengals",
-      "awayTeam": "New Orleans Saints",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4416/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4425/image",
-      "teamA": {
-        "name": "Cincinnati Bengals",
-        "logo": "https://img.sofascore.com/api/v1/team/4416/image"
-      },
-      "teamB": {
-        "name": "New Orleans Saints",
-        "logo": "https://img.sofascore.com/api/v1/team/4425/image"
-      },
-      "sources": [
-        {
-          "title": "NFL GAMEPASS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnnv0z9zz5/out/v1/0d00f708db3246bda5e41540eec8b4eb/cenc.mpd",
-          "clearKeys": {
-            "d56d89908fe81324c51a44c106baad69": "801480cc4ce5666e2fb2e216ab7660b3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61408/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61431/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/GGGG.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22001",
-      "slug": "22001",
-      "title": "Houston Texans vs Baltimore Ravens",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-11-29T18:00:00.000Z",
-      "endTime": "2026-11-29T21:00:00.000Z",
-      "channel": "Houston Texans vs Baltimore Ravens",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Houston Texans",
-      "awayTeam": "Baltimore Ravens",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4324/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4413/image",
-      "teamA": {
-        "name": "Houston Texans",
-        "logo": "https://img.sofascore.com/api/v1/team/4324/image"
-      },
-      "teamB": {
-        "name": "Baltimore Ravens",
-        "logo": "https://img.sofascore.com/api/v1/team/4413/image"
-      },
-      "sources": [
-        {
-          "title": "NFL GAMEPASS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1rpi9nzhm/out/v1/8409c6023d8a4cc1b6bd0c243d38b6de/cenc.mpd",
-          "clearKeys": {
-            "6f2152e96ac20c46838db6b6ac32b32c": "9ceb16a9f607a899130ff12fab2d7284"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61404/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/61430/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.55/hls/GGGGAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "21961",
-      "slug": "21961",
-      "title": "Borussia Dortmund vs Bayer 04 Leverkusen",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T18:30:00.000Z",
-      "endTime": "2026-11-29T20:50:00.000Z",
-      "channel": "Borussia Dortmund vs Bayer 04 Leverkusen",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "Bayer 04 Leverkusen",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2673/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2681/image",
-      "teamA": {
-        "name": "Borussia Dortmund",
-        "logo": "https://img.sofascore.com/api/v1/team/2673/image"
-      },
-      "teamB": {
-        "name": "Bayer 04 Leverkusen",
-        "logo": "https://img.sofascore.com/api/v1/team/2681/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21968",
-      "slug": "21968",
-      "title": "Coritiba vs Flamengo",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Campeonato Brasileiro Série A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T19:00:00.000Z",
-      "endTime": "2026-11-29T21:20:00.000Z",
-      "channel": "Coritiba vs Flamengo",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "homeTeam": "Coritiba",
-      "awayTeam": "Flamengo",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1982/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/5981/image",
-      "teamA": {
-        "name": "Coritiba",
-        "logo": "https://img.sofascore.com/api/v1/team/1982/image"
-      },
-      "teamB": {
-        "name": "Flamengo",
-        "logo": "https://img.sofascore.com/api/v1/team/5981/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21970",
-      "slug": "21970",
-      "title": "Vitória vs Santos",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Campeonato Brasileiro Série A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T19:00:00.000Z",
-      "endTime": "2026-11-29T21:20:00.000Z",
-      "channel": "Vitória vs Santos",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "homeTeam": "Vitória",
-      "awayTeam": "Santos",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1962/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1968/image",
-      "teamA": {
-        "name": "Vitória",
-        "logo": "https://img.sofascore.com/api/v1/team/1962/image"
-      },
-      "teamB": {
-        "name": "Santos",
-        "logo": "https://img.sofascore.com/api/v1/team/1968/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21993",
-      "slug": "21993",
-      "title": "NEC Nijmegen vs FC Twente",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T19:00:00.000Z",
-      "endTime": "2026-11-29T21:20:00.000Z",
-      "channel": "NEC Nijmegen vs FC Twente",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "NEC Nijmegen",
-      "awayTeam": "FC Twente",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2962/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2955/image",
-      "teamA": {
-        "name": "NEC Nijmegen",
-        "logo": "https://img.sofascore.com/api/v1/team/2962/image"
-      },
-      "teamB": {
-        "name": "FC Twente",
-        "logo": "https://img.sofascore.com/api/v1/team/2955/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21977",
-      "slug": "21977",
-      "title": "Como vs Juventus",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T19:45:00.000Z",
-      "endTime": "2026-11-29T22:05:00.000Z",
-      "channel": "Como vs Juventus",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "Como",
-      "awayTeam": "Juventus",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2704/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2687/image",
-      "teamA": {
-        "name": "Como",
-        "logo": "https://img.sofascore.com/api/v1/team/2704/image"
-      },
-      "teamB": {
-        "name": "Juventus",
-        "logo": "https://img.sofascore.com/api/v1/team/2687/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21984",
-      "slug": "21984",
-      "title": "Olympique Lyonnais vs AS Monaco",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T19:45:00.000Z",
-      "endTime": "2026-11-29T22:05:00.000Z",
-      "channel": "Olympique Lyonnais vs AS Monaco",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Olympique Lyonnais",
-      "awayTeam": "AS Monaco",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1649/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1653/image",
-      "teamA": {
-        "name": "Olympique Lyonnais",
-        "logo": "https://img.sofascore.com/api/v1/team/1649/image"
-      },
-      "teamB": {
-        "name": "AS Monaco",
-        "logo": "https://img.sofascore.com/api/v1/team/1653/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21980",
-      "slug": "21980",
-      "title": "Real Sociedad vs Sevilla",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T20:00:00.000Z",
-      "endTime": "2026-11-29T22:20:00.000Z",
-      "channel": "Real Sociedad vs Sevilla",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "Sevilla",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2824/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2833/image",
-      "teamA": {
-        "name": "Real Sociedad",
-        "logo": "https://img.sofascore.com/api/v1/team/2824/image"
-      },
-      "teamB": {
-        "name": "Sevilla",
-        "logo": "https://img.sofascore.com/api/v1/team/2833/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21999",
-      "slug": "21999",
-      "title": "Almería vs Sporting Gijón",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T20:00:00.000Z",
-      "endTime": "2026-11-29T22:20:00.000Z",
-      "channel": "Almería vs Sporting Gijón",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Almería",
-      "awayTeam": "Sporting Gijón",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2858/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2852/image",
-      "teamA": {
-        "name": "Almería",
-        "logo": "https://img.sofascore.com/api/v1/team/2858/image"
-      },
-      "teamB": {
-        "name": "Sporting Gijón",
-        "logo": "https://img.sofascore.com/api/v1/team/2852/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21994",
-      "slug": "21994",
-      "title": "FC Porto vs Sporting CP",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Liga Portugal Betclic",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T20:30:00.000Z",
-      "endTime": "2026-11-29T22:50:00.000Z",
-      "channel": "FC Porto vs Sporting CP",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "homeTeam": "FC Porto",
-      "awayTeam": "Sporting CP",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3002/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3001/image",
-      "teamA": {
-        "name": "FC Porto",
-        "logo": "https://img.sofascore.com/api/v1/team/3002/image"
-      },
-      "teamB": {
-        "name": "Sporting CP",
-        "logo": "https://img.sofascore.com/api/v1/team/3001/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22011",
-      "slug": "22011",
-      "title": "Cleveland Cavaliers vs Miami Heat",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T20:30:00.000Z",
-      "endTime": "2026-11-29T23:00:00.000Z",
-      "channel": "Cleveland Cavaliers vs Miami Heat",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "Miami Heat",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3432/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3435/image",
-      "teamA": {
-        "name": "Cleveland Cavaliers",
-        "logo": "https://img.sofascore.com/api/v1/team/3432/image"
-      },
-      "teamB": {
-        "name": "Miami Heat",
-        "logo": "https://img.sofascore.com/api/v1/team/3435/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22012",
-      "slug": "22012",
-      "title": "Memphis Grizzlies vs Los Angeles Lakers",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:00:00.000Z",
-      "endTime": "2026-11-29T23:30:00.000Z",
-      "channel": "Memphis Grizzlies vs Los Angeles Lakers",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "Los Angeles Lakers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3415/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3427/image",
-      "teamA": {
-        "name": "Memphis Grizzlies",
-        "logo": "https://img.sofascore.com/api/v1/team/3415/image"
-      },
-      "teamB": {
-        "name": "Los Angeles Lakers",
-        "logo": "https://img.sofascore.com/api/v1/team/3427/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22013",
-      "slug": "22013",
-      "title": "San Antonio Spurs vs Boston Celtics",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:00:00.000Z",
-      "endTime": "2026-11-29T23:30:00.000Z",
-      "channel": "San Antonio Spurs vs Boston Celtics",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "San Antonio Spurs",
-      "awayTeam": "Boston Celtics",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3429/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3422/image",
-      "teamA": {
-        "name": "San Antonio Spurs",
-        "logo": "https://img.sofascore.com/api/v1/team/3429/image"
-      },
-      "teamB": {
-        "name": "Boston Celtics",
-        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22007",
-      "slug": "22007",
-      "title": "Los Angeles Chargers vs New England Patriots",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:05:00.000Z",
-      "endTime": "2026-11-30T00:05:00.000Z",
-      "channel": "Los Angeles Chargers vs New England Patriots",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Los Angeles Chargers",
-      "awayTeam": "New England Patriots",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4429/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4424/image",
-      "teamA": {
-        "name": "Los Angeles Chargers",
-        "logo": "https://img.sofascore.com/api/v1/team/4429/image"
-      },
-      "teamB": {
-        "name": "New England Patriots",
-        "logo": "https://img.sofascore.com/api/v1/team/4424/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22009",
-      "slug": "22009",
-      "title": "Arizona Cardinals vs Washington Commanders",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:25:00.000Z",
-      "endTime": "2026-11-30T00:25:00.000Z",
-      "channel": "Arizona Cardinals vs Washington Commanders",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Arizona Cardinals",
-      "awayTeam": "Washington Commanders",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4412/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4432/image",
-      "teamA": {
-        "name": "Arizona Cardinals",
-        "logo": "https://img.sofascore.com/api/v1/team/4412/image"
-      },
-      "teamB": {
-        "name": "Washington Commanders",
-        "logo": "https://img.sofascore.com/api/v1/team/4432/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22008",
-      "slug": "22008",
-      "title": "San Francisco 49ers vs Seattle Seahawks",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:25:00.000Z",
-      "endTime": "2026-11-30T00:25:00.000Z",
-      "channel": "San Francisco 49ers vs Seattle Seahawks",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "San Francisco 49ers",
-      "awayTeam": "Seattle Seahawks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4389/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4430/image",
-      "teamA": {
-        "name": "San Francisco 49ers",
-        "logo": "https://img.sofascore.com/api/v1/team/4389/image"
-      },
-      "teamB": {
-        "name": "Seattle Seahawks",
-        "logo": "https://img.sofascore.com/api/v1/team/4430/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21971",
-      "slug": "21971",
-      "title": "Mirassol vs Athletico",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Campeonato Brasileiro Série A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:30:00.000Z",
-      "endTime": "2026-11-29T23:50:00.000Z",
-      "channel": "Mirassol vs Athletico",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "homeTeam": "Mirassol",
-      "awayTeam": "Athletico",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/21982/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1967/image",
-      "teamA": {
-        "name": "Mirassol",
-        "logo": "https://img.sofascore.com/api/v1/team/21982/image"
-      },
-      "teamB": {
-        "name": "Athletico",
-        "logo": "https://img.sofascore.com/api/v1/team/1967/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "21972",
-      "slug": "21972",
-      "title": "Internacional vs Red Bull Bragantino",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Campeonato Brasileiro Série A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T21:30:00.000Z",
-      "endTime": "2026-11-29T23:50:00.000Z",
-      "channel": "Internacional vs Red Bull Bragantino",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "homeTeam": "Internacional",
-      "awayTeam": "Red Bull Bragantino",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1966/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1999/image",
-      "teamA": {
-        "name": "Internacional",
-        "logo": "https://img.sofascore.com/api/v1/team/1966/image"
-      },
-      "teamB": {
-        "name": "Red Bull Bragantino",
-        "logo": "https://img.sofascore.com/api/v1/team/1999/image"
-      },
-      "sources": []
-    },
     {
       "id": "20060",
       "slug": "20060",
@@ -1652,11 +18,12 @@
       "sportEmoji": "🏏",
       "eventType": "ICC World Test Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-29T22:00:00.000Z",
       "endTime": "2026-11-30T06:00:04.000Z",
       "channel": "New Zealand vs India",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image",
       "homeTeam": "New Zealand",
       "awayTeam": "India",
@@ -1670,35 +37,87 @@
         "name": "India",
         "logo": "https://img.sofascore.com/api/v1/team/187765/image"
       },
-      "sources": []
-    },
-    {
-      "id": "22014",
-      "slug": "22014",
-      "title": "Utah Jazz vs Phoenix Suns",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-11-29T22:00:00.000Z",
-      "endTime": "2026-11-30T00:30:00.000Z",
-      "channel": "Utah Jazz vs Phoenix Suns",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Utah Jazz",
-      "awayTeam": "Phoenix Suns",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3434/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3416/image",
-      "teamA": {
-        "name": "Utah Jazz",
-        "logo": "https://img.sofascore.com/api/v1/team/3434/image"
-      },
-      "teamB": {
-        "name": "Phoenix Suns",
-        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
-      },
-      "sources": []
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd",
+          "clearKeys": {
+            "bc9a3702a01b3be164436b8954a2fbbb": "2416a00c47bd045286c8592295865bd7"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd",
+          "clearKeys": {
+            "bc9a3702a01b3be164436b8954a2fbbb": "2416a00c47bd045286c8592295865bd7"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (ENG)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (HIN)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (TEL)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (TAM)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (KAN)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "21973",
@@ -1708,11 +127,12 @@
       "sportEmoji": "⚽",
       "eventType": "Campeonato Brasileiro Série A",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-29T22:30:00.000Z",
       "endTime": "2026-11-30T00:50:00.000Z",
       "channel": "Atlético Mineiro vs Vasco da Gama",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
       "homeTeam": "Atlético Mineiro",
       "awayTeam": "Vasco da Gama",
@@ -1726,7 +146,18 @@
         "name": "Vasco da Gama",
         "logo": "https://img.sofascore.com/api/v1/team/1974/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+          "clearKeys": {
+            "9dc40460c93087aea84d6315f08ecb64": "f69c8d4624fddff4ca89bd0b31bdc4a7"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22017",
@@ -1736,11 +167,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-29T23:00:00.000Z",
       "endTime": "2026-11-30T01:30:00.000Z",
       "channel": "Portland Trail Blazers vs New Orleans Pelicans",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Portland Trail Blazers",
       "awayTeam": "New Orleans Pelicans",
@@ -1754,7 +186,15 @@
         "name": "New Orleans Pelicans",
         "logo": "https://img.sofascore.com/api/v1/team/5539/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/61497/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22018",
@@ -1764,11 +204,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-29T23:00:00.000Z",
       "endTime": "2026-11-30T01:30:00.000Z",
       "channel": "Toronto Raptors vs Denver Nuggets",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Toronto Raptors",
       "awayTeam": "Denver Nuggets",
@@ -1782,7 +223,35 @@
         "name": "Denver Nuggets",
         "logo": "https://img.sofascore.com/api/v1/team/3417/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "TSN SPORTS 4 FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TSN SPORTS 5 FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/61496/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22015",
@@ -1792,11 +261,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-29T23:00:00.000Z",
       "endTime": "2026-11-30T01:30:00.000Z",
       "channel": "Detroit Pistons vs Orlando Magic",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Detroit Pistons",
       "awayTeam": "Orlando Magic",
@@ -1810,7 +280,15 @@
         "name": "Orlando Magic",
         "logo": "https://img.sofascore.com/api/v1/team/3437/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/61500/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22016",
@@ -1820,11 +298,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-11-29T23:00:00.000Z",
       "endTime": "2026-11-30T01:30:00.000Z",
       "channel": "New York Knicks vs Atlanta Hawks",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "New York Knicks",
       "awayTeam": "Atlanta Hawks",
@@ -1838,8 +317,25 @@
         "name": "Atlanta Hawks",
         "logo": "https://img.sofascore.com/api/v1/team/3423/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/61502/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/61499/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22010",
       "slug": "22010",
@@ -1925,6 +421,118 @@
       "sources": []
     },
     {
+      "id": "22030",
+      "slug": "22030",
+      "title": "Croatia U17 vs Uruguay U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T12:30:00.000Z",
+      "endTime": "2026-11-30T14:50:00.000Z",
+      "channel": "Croatia U17 vs Uruguay U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Croatia U17",
+      "awayTeam": "Uruguay U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22594/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/37322/image",
+      "teamA": {
+        "name": "Croatia U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22594/image"
+      },
+      "teamB": {
+        "name": "Uruguay U17",
+        "logo": "https://img.sofascore.com/api/v1/team/37322/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22031",
+      "slug": "22031",
+      "title": "Italy U17 vs Tajikistan U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T12:30:00.000Z",
+      "endTime": "2026-11-30T14:50:00.000Z",
+      "channel": "Italy U17 vs Tajikistan U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Italy U17",
+      "awayTeam": "Tajikistan U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22616/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/229664/image",
+      "teamA": {
+        "name": "Italy U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22616/image"
+      },
+      "teamB": {
+        "name": "Tajikistan U17",
+        "logo": "https://img.sofascore.com/api/v1/team/229664/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22032",
+      "slug": "22032",
+      "title": "Brazil U17 vs Mozambique U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T13:00:00.000Z",
+      "endTime": "2026-11-30T15:20:00.000Z",
+      "channel": "Brazil U17 vs Mozambique U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Brazil U17",
+      "awayTeam": "Mozambique U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22586/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1126751/image",
+      "teamA": {
+        "name": "Brazil U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22586/image"
+      },
+      "teamB": {
+        "name": "Mozambique U17",
+        "logo": "https://img.sofascore.com/api/v1/team/1126751/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22033",
+      "slug": "22033",
+      "title": "Belgium U17 vs Saudi Arabia U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T13:30:00.000Z",
+      "endTime": "2026-11-30T15:50:00.000Z",
+      "channel": "Belgium U17 vs Saudi Arabia U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Belgium U17",
+      "awayTeam": "Saudi Arabia U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22583/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/468403/image",
+      "teamA": {
+        "name": "Belgium U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22583/image"
+      },
+      "teamB": {
+        "name": "Saudi Arabia U17",
+        "logo": "https://img.sofascore.com/api/v1/team/468403/image"
+      },
+      "sources": []
+    },
+    {
       "id": "10371",
       "slug": "10371",
       "title": "Indian Super League ISL",
@@ -1949,6 +557,370 @@
       "teamB": {
         "name": "ISL",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22034",
+      "slug": "22034",
+      "title": "Ireland U17 vs Côte d'Ivoire U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T14:30:00.000Z",
+      "endTime": "2026-11-30T16:50:00.000Z",
+      "channel": "Ireland U17 vs Côte d'Ivoire U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Ireland U17",
+      "awayTeam": "Côte d'Ivoire U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22476/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/48857/image",
+      "teamA": {
+        "name": "Ireland U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22476/image"
+      },
+      "teamB": {
+        "name": "Côte d'Ivoire U17",
+        "logo": "https://img.sofascore.com/api/v1/team/48857/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "21554",
+      "slug": "21554",
+      "title": "ILT International League T20",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "International League T20",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T14:30:54.000Z",
+      "endTime": "2026-11-30T18:30:59.000Z",
+      "channel": "ILT International League T20",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "homeTeam": "ILT T20",
+      "awayTeam": "ILT T20",
+      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "teamA": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "teamB": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "sources": []
+    },
+    {
+      "id": "22035",
+      "slug": "22035",
+      "title": "Mexico U17 vs Argentina U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T15:00:00.000Z",
+      "endTime": "2026-11-30T17:20:00.000Z",
+      "channel": "Mexico U17 vs Argentina U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Mexico U17",
+      "awayTeam": "Argentina U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22629/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/22576/image",
+      "teamA": {
+        "name": "Mexico U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22629/image"
+      },
+      "teamB": {
+        "name": "Argentina U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22576/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22037",
+      "slug": "22037",
+      "title": "Spain U17 vs Uzbekistan U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T15:30:00.000Z",
+      "endTime": "2026-11-30T17:50:00.000Z",
+      "channel": "Spain U17 vs Uzbekistan U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Spain U17",
+      "awayTeam": "Uzbekistan U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22479/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/22662/image",
+      "teamA": {
+        "name": "Spain U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22479/image"
+      },
+      "teamB": {
+        "name": "Uzbekistan U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22662/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22036",
+      "slug": "22036",
+      "title": "Chile U17 vs Morocco U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T15:30:00.000Z",
+      "endTime": "2026-11-30T17:50:00.000Z",
+      "channel": "Chile U17 vs Morocco U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Chile U17",
+      "awayTeam": "Morocco U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/48830/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/48862/image",
+      "teamA": {
+        "name": "Chile U17",
+        "logo": "https://img.sofascore.com/api/v1/team/48830/image"
+      },
+      "teamB": {
+        "name": "Morocco U17",
+        "logo": "https://img.sofascore.com/api/v1/team/48862/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22028",
+      "slug": "22028",
+      "title": "Göztepe vs Trabzonspor",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Trendyol Süper Lig",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T16:00:00.000Z",
+      "endTime": "2026-11-30T18:20:00.000Z",
+      "channel": "Göztepe vs Trabzonspor",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "homeTeam": "Göztepe",
+      "awayTeam": "Trabzonspor",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3054/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3051/image",
+      "teamA": {
+        "name": "Göztepe",
+        "logo": "https://img.sofascore.com/api/v1/team/3054/image"
+      },
+      "teamB": {
+        "name": "Trabzonspor",
+        "logo": "https://img.sofascore.com/api/v1/team/3051/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22022",
+      "slug": "22022",
+      "title": "Lecce vs Atalanta",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Serie A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T17:30:00.000Z",
+      "endTime": "2026-11-30T19:50:00.000Z",
+      "channel": "Lecce vs Atalanta",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "homeTeam": "Lecce",
+      "awayTeam": "Atalanta",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2689/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2686/image",
+      "teamA": {
+        "name": "Lecce",
+        "logo": "https://img.sofascore.com/api/v1/team/2689/image"
+      },
+      "teamB": {
+        "name": "Atalanta",
+        "logo": "https://img.sofascore.com/api/v1/team/2686/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22029",
+      "slug": "22029",
+      "title": "Beşiktaş JK vs Galatasaray",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Trendyol Süper Lig",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T18:00:00.000Z",
+      "endTime": "2026-11-30T20:20:00.000Z",
+      "channel": "Beşiktaş JK vs Galatasaray",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "homeTeam": "Beşiktaş JK",
+      "awayTeam": "Galatasaray",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3050/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3061/image",
+      "teamA": {
+        "name": "Beşiktaş JK",
+        "logo": "https://img.sofascore.com/api/v1/team/3050/image"
+      },
+      "teamB": {
+        "name": "Galatasaray",
+        "logo": "https://img.sofascore.com/api/v1/team/3061/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22027",
+      "slug": "22027",
+      "title": "Real Oviedo vs Celta Fortuna",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T19:30:00.000Z",
+      "endTime": "2026-11-30T21:50:00.000Z",
+      "channel": "Real Oviedo vs Celta Fortuna",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "Real Oviedo",
+      "awayTeam": "Celta Fortuna",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2851/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/24336/image",
+      "teamA": {
+        "name": "Real Oviedo",
+        "logo": "https://img.sofascore.com/api/v1/team/2851/image"
+      },
+      "teamB": {
+        "name": "Celta Fortuna",
+        "logo": "https://img.sofascore.com/api/v1/team/24336/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22023",
+      "slug": "22023",
+      "title": "Cagliari vs AC Milan",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Serie A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T19:45:00.000Z",
+      "endTime": "2026-11-30T22:05:00.000Z",
+      "channel": "Cagliari vs AC Milan",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "homeTeam": "Cagliari",
+      "awayTeam": "AC Milan",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2719/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2692/image",
+      "teamA": {
+        "name": "Cagliari",
+        "logo": "https://img.sofascore.com/api/v1/team/2719/image"
+      },
+      "teamB": {
+        "name": "AC Milan",
+        "logo": "https://img.sofascore.com/api/v1/team/2692/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22024",
+      "slug": "22024",
+      "title": "Espanyol vs Getafe",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T20:00:00.000Z",
+      "endTime": "2026-11-30T22:20:00.000Z",
+      "channel": "Espanyol vs Getafe",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Espanyol",
+      "awayTeam": "Getafe",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2814/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2859/image",
+      "teamA": {
+        "name": "Espanyol",
+        "logo": "https://img.sofascore.com/api/v1/team/2814/image"
+      },
+      "teamB": {
+        "name": "Getafe",
+        "logo": "https://img.sofascore.com/api/v1/team/2859/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22026",
+      "slug": "22026",
+      "title": "Casa Pia vs Sporting Braga",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Liga Portugal Betclic",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T20:15:00.000Z",
+      "endTime": "2026-11-30T22:35:00.000Z",
+      "channel": "Casa Pia vs Sporting Braga",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "homeTeam": "Casa Pia",
+      "awayTeam": "Sporting Braga",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/36365/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2999/image",
+      "teamA": {
+        "name": "Casa Pia",
+        "logo": "https://img.sofascore.com/api/v1/team/36365/image"
+      },
+      "teamB": {
+        "name": "Sporting Braga",
+        "logo": "https://img.sofascore.com/api/v1/team/2999/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22025",
+      "slug": "22025",
+      "title": "Benfica vs Famalicão",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Liga Portugal Betclic",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-11-30T20:15:00.000Z",
+      "endTime": "2026-11-30T22:35:00.000Z",
+      "channel": "Benfica vs Famalicão",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "homeTeam": "Benfica",
+      "awayTeam": "Famalicão",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3006/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/49531/image",
+      "teamA": {
+        "name": "Benfica",
+        "logo": "https://img.sofascore.com/api/v1/team/3006/image"
+      },
+      "teamB": {
+        "name": "Famalicão",
+        "logo": "https://img.sofascore.com/api/v1/team/49531/image"
       },
       "sources": []
     },
@@ -2121,6 +1093,34 @@
       "sources": []
     },
     {
+      "id": "7",
+      "slug": "7",
+      "title": "Formula 1",
+      "sport": "Racing",
+      "sportEmoji": "🏆",
+      "eventType": "Formula 1",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-04T09:30:10.000Z",
+      "endTime": "2026-12-04T17:56:24.000Z",
+      "channel": "Formula 1",
+      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+      "homeTeam": "Formula 1",
+      "awayTeam": "Formula 1",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+      "teamA": {
+        "name": "Formula 1",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png"
+      },
+      "teamB": {
+        "name": "Formula 1",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png"
+      },
+      "sources": []
+    },
+    {
       "id": "1259",
       "slug": "1259",
       "title": "ONE Fighting Championship",
@@ -2207,30 +1207,170 @@
   ],
   "recent": [
     {
-      "id": "21483",
-      "slug": "21483",
-      "title": "Pakistan A vs Sri Lanka A",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Men's Asia Cup Rising Stars 2026",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
+      "id": "22014",
+      "slug": "22014",
+      "title": "Utah Jazz vs Phoenix Suns",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "status": "finished",
       "statusLabel": "Finished",
-      "startTime": "2026-11-29T10:00:11.000Z",
-      "endTime": "2026-11-29T17:59:18.000Z",
-      "channel": "Asia Cup 2",
-      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
-      "homeTeam": "Pakistan A",
-      "awayTeam": "Sri Lanka A",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187754/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187756/image",
+      "startTime": "2026-11-29T22:00:00.000Z",
+      "endTime": "2026-11-30T00:30:00.000Z",
+      "channel": "Utah Jazz vs Phoenix Suns",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Phoenix Suns",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3434/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3416/image",
       "teamA": {
-        "name": "Pakistan A",
-        "logo": "https://img.sofascore.com/api/v1/team/187754/image"
+        "name": "Utah Jazz",
+        "logo": "https://img.sofascore.com/api/v1/team/3434/image"
       },
       "teamB": {
-        "name": "Sri Lanka A",
-        "logo": "https://img.sofascore.com/api/v1/team/187756/image"
+        "name": "Phoenix Suns",
+        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22009",
+      "slug": "22009",
+      "title": "Arizona Cardinals vs Washington Commanders",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-11-29T21:25:00.000Z",
+      "endTime": "2026-11-30T00:25:00.000Z",
+      "channel": "Arizona Cardinals vs Washington Commanders",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "Arizona Cardinals",
+      "awayTeam": "Washington Commanders",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4412/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4432/image",
+      "teamA": {
+        "name": "Arizona Cardinals",
+        "logo": "https://img.sofascore.com/api/v1/team/4412/image"
+      },
+      "teamB": {
+        "name": "Washington Commanders",
+        "logo": "https://img.sofascore.com/api/v1/team/4432/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22008",
+      "slug": "22008",
+      "title": "San Francisco 49ers vs Seattle Seahawks",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-11-29T21:25:00.000Z",
+      "endTime": "2026-11-30T00:25:00.000Z",
+      "channel": "San Francisco 49ers vs Seattle Seahawks",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "San Francisco 49ers",
+      "awayTeam": "Seattle Seahawks",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4389/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4430/image",
+      "teamA": {
+        "name": "San Francisco 49ers",
+        "logo": "https://img.sofascore.com/api/v1/team/4389/image"
+      },
+      "teamB": {
+        "name": "Seattle Seahawks",
+        "logo": "https://img.sofascore.com/api/v1/team/4430/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22007",
+      "slug": "22007",
+      "title": "Los Angeles Chargers vs New England Patriots",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-11-29T21:05:00.000Z",
+      "endTime": "2026-11-30T00:05:00.000Z",
+      "channel": "Los Angeles Chargers vs New England Patriots",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "Los Angeles Chargers",
+      "awayTeam": "New England Patriots",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4429/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4424/image",
+      "teamA": {
+        "name": "Los Angeles Chargers",
+        "logo": "https://img.sofascore.com/api/v1/team/4429/image"
+      },
+      "teamB": {
+        "name": "New England Patriots",
+        "logo": "https://img.sofascore.com/api/v1/team/4424/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "21971",
+      "slug": "21971",
+      "title": "Mirassol vs Athletico",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Campeonato Brasileiro Série A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-11-29T21:30:00.000Z",
+      "endTime": "2026-11-29T23:50:00.000Z",
+      "channel": "Mirassol vs Athletico",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+      "homeTeam": "Mirassol",
+      "awayTeam": "Athletico",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/21982/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1967/image",
+      "teamA": {
+        "name": "Mirassol",
+        "logo": "https://img.sofascore.com/api/v1/team/21982/image"
+      },
+      "teamB": {
+        "name": "Athletico",
+        "logo": "https://img.sofascore.com/api/v1/team/1967/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "21972",
+      "slug": "21972",
+      "title": "Internacional vs Red Bull Bragantino",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Campeonato Brasileiro Série A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-11-29T21:30:00.000Z",
+      "endTime": "2026-11-29T23:50:00.000Z",
+      "channel": "Internacional vs Red Bull Bragantino",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
+      "homeTeam": "Internacional",
+      "awayTeam": "Red Bull Bragantino",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1966/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1999/image",
+      "teamA": {
+        "name": "Internacional",
+        "logo": "https://img.sofascore.com/api/v1/team/1966/image"
+      },
+      "teamB": {
+        "name": "Red Bull Bragantino",
+        "logo": "https://img.sofascore.com/api/v1/team/1999/image"
       },
       "sources": []
     }
