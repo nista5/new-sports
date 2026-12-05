@@ -2,146 +2,14 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:04:04 AM 05-12-2026",
-  "fetched_at_utc": "2026-12-05T00:04:04.734985Z",
+  "last_update_time": "08:17:13 AM 05-12-2026",
+  "fetched_at_utc": "2026-12-05T08:17:13.610571Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 72,
-  "liveCount": 2,
+  "count": 71,
+  "liveCount": 1,
   "upcomingCount": 70,
   "recentCount": 0,
   "live": [
-    {
-      "id": "22168",
-      "slug": "22168",
-      "title": "Atlanta Hawks vs Philadelphia 76ers",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-05T00:00:00.000Z",
-      "endTime": "2026-12-05T02:30:00.000Z",
-      "channel": "Atlanta Hawks vs Philadelphia 76ers",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Philadelphia 76ers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3423/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3420/image",
-      "teamA": {
-        "name": "Atlanta Hawks",
-        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
-      },
-      "teamB": {
-        "name": "Philadelphia 76ers",
-        "logo": "https://img.sofascore.com/api/v1/team/3420/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "5",
-      "slug": "5",
-      "title": "SmackDown",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "Friday Night Smackdown",
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-05T00:00:29.000Z",
-      "endTime": "2026-12-05T03:00:40.000Z",
-      "channel": "SmackDown",
-      "badge": "LIVE",
-      "banner": "https://iili.io/B60OM3Q.gif",
-      "homeTeam": "Friday Night Smackdown",
-      "awayTeam": "Friday Night Smackdown",
-      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
-      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
-      "teamA": {
-        "name": "Friday Night Smackdown",
-        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
-      },
-      "teamB": {
-        "name": "Friday Night Smackdown",
-        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?|Referer=https://gooz.aapmains.net/",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WWE LIVE FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo WWE",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ALT SERVER",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?|Referer=https://26hrwgorfcmh.windows-devs.top/",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?|referer=https://26hrwgorfcmh.windows-devs.top/",
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "22167",
-      "slug": "22167",
-      "title": "Dallas Mavericks vs San Antonio Spurs",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-05T02:30:00.000Z",
-      "endTime": "2026-12-05T05:00:00.000Z",
-      "channel": "Dallas Mavericks vs San Antonio Spurs",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "San Antonio Spurs",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3411/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3429/image",
-      "teamA": {
-        "name": "Dallas Mavericks",
-        "logo": "https://img.sofascore.com/api/v1/team/3411/image"
-      },
-      "teamB": {
-        "name": "San Antonio Spurs",
-        "logo": "https://img.sofascore.com/api/v1/team/3429/image"
-      },
-      "sources": []
-    },
     {
       "id": "21225",
       "slug": "21225",
@@ -150,11 +18,12 @@
       "sportEmoji": "🏏",
       "eventType": "Women's Big Bash League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-05T08:20:13.000Z",
       "endTime": "2026-12-05T13:00:18.000Z",
       "channel": "WBBL Women Big Bash League",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
       "homeTeam": "WBBL",
       "awayTeam": "WBBL",
@@ -168,8 +37,79 @@
         "name": "WBBL",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gfk21hiwbi/out/v1/6b27cfda560f439f8cc4e655249c20cc/cenc.mpd",
+          "clearKeys": {
+            "2b3d133a4e37fe5b638dcf7cc9aa4308": "2d8181f56c2948c16a9c0e00f3e240f2"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gfk21hiwbi/out/v1/6b27cfda560f439f8cc4e655249c20cc/cenc.mpd",
+          "clearKeys": {
+            "2b3d133a4e37fe5b638dcf7cc9aa4308": "2d8181f56c2948c16a9c0e00f3e240f2"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "clearKeys": {
+            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY CRICKET FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "EUROSPORT FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "clearKeys": {
+            "12ed56d780abcfebcd23aa27e4ac5015": "6784567890abcfebcd23aa27e4ac2814"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/VNNN.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22225",
       "slug": "22225",
@@ -2071,6 +2011,62 @@
       "teamB": {
         "name": "AEW: Collision",
         "logo": "https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png"
+      },
+      "sources": []
+    },
+    {
+      "id": "1259",
+      "slug": "1259",
+      "title": "ONE Fighting Championship",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "ONE Fighting Championship",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-11T13:30:45.000Z",
+      "endTime": "2026-12-11T17:55:55.000Z",
+      "channel": "ONE Fighting Championship",
+      "banner": "https://iili.io/BihxDjj.png",
+      "homeTeam": "Friday Fights",
+      "awayTeam": "Friday Fights",
+      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
+      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
+      "teamA": {
+        "name": "Friday Fights",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
+      },
+      "teamB": {
+        "name": "Friday Fights",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
+      },
+      "sources": []
+    },
+    {
+      "id": "5",
+      "slug": "5",
+      "title": "SmackDown",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "Friday Night Smackdown",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T00:00:12.000Z",
+      "endTime": "2026-12-12T03:00:16.000Z",
+      "channel": "SmackDown",
+      "banner": "https://iili.io/B60OM3Q.gif",
+      "homeTeam": "Friday Night Smackdown",
+      "awayTeam": "Friday Night Smackdown",
+      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
+      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
+      "teamA": {
+        "name": "Friday Night Smackdown",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
+      },
+      "teamB": {
+        "name": "Friday Night Smackdown",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
       },
       "sources": []
     }
