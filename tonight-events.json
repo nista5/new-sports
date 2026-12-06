@@ -2,13 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:25:19 PM 05-12-2026",
-  "fetched_at_utc": "2026-12-05T23:25:19.745342Z",
+  "last_update_time": "04:13:20 AM 06-12-2026",
+  "fetched_at_utc": "2026-12-06T04:13:20.633499Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 55,
-  "liveCount": 1,
-  "upcomingCount": 53,
-  "recentCount": 1,
+  "count": 53,
+  "liveCount": 2,
+  "upcomingCount": 51,
+  "recentCount": 0,
   "live": [
     {
       "id": "6",
@@ -144,36 +144,6 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "22228",
-      "slug": "22228",
-      "title": "Detroit Pistons vs Boston Celtics",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-06T00:30:00.000Z",
-      "endTime": "2026-12-06T03:00:00.000Z",
-      "channel": "Detroit Pistons vs Boston Celtics",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Boston Celtics",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3424/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3422/image",
-      "teamA": {
-        "name": "Detroit Pistons",
-        "logo": "https://img.sofascore.com/api/v1/team/3424/image"
-      },
-      "teamB": {
-        "name": "Boston Celtics",
-        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
-      },
-      "sources": []
     },
     {
       "id": "22229",
@@ -183,11 +153,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-06T03:00:00.000Z",
       "endTime": "2026-12-06T05:30:00.000Z",
       "channel": "Portland Trail Blazers vs Memphis Grizzlies",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Portland Trail Blazers",
       "awayTeam": "Memphis Grizzlies",
@@ -201,8 +172,18 @@
         "name": "Memphis Grizzlies",
         "logo": "https://img.sofascore.com/api/v1/team/3415/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "21554",
       "slug": "21554",
@@ -1632,34 +1613,5 @@
       "sources": []
     }
   ],
-  "recent": [
-    {
-      "id": "22218",
-      "slug": "22218",
-      "title": "Sporting Braga vs FC Arouca",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Liga Portugal Betclic",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-05T20:30:00.000Z",
-      "endTime": "2026-12-05T22:50:00.000Z",
-      "channel": "Sporting Braga vs FC Arouca",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "homeTeam": "Sporting Braga",
-      "awayTeam": "FC Arouca",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2999/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/25777/image",
-      "teamA": {
-        "name": "Sporting Braga",
-        "logo": "https://img.sofascore.com/api/v1/team/2999/image"
-      },
-      "teamB": {
-        "name": "FC Arouca",
-        "logo": "https://img.sofascore.com/api/v1/team/25777/image"
-      },
-      "sources": []
-    }
-  ]
+  "recent": []
 }
