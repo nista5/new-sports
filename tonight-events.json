@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:32 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T15:00:32.301573Z",
-  "count": 84,
-  "liveCount": 25,
-  "upcomingCount": 59,
+  "last_update_time": "03:15:21 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T15:15:21.102355Z",
+  "count": 80,
+  "liveCount": 22,
+  "upcomingCount": 58,
   "recentCount": 0,
   "live": [
     {
@@ -76,157 +76,6 @@
           "manifestType": "mpd",
           "drm": false,
           "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22482",
-      "slug": "22482",
-      "title": "Leganés vs AD Ceuta",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T13:00:00.000Z",
-      "endTime": "2026-12-12T15:20:00.000Z",
-      "channel": "Leganés vs AD Ceuta",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Leganés",
-      "awayTeam": "AD Ceuta",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2845/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2869/image",
-      "teamA": {
-        "name": "Leganés",
-        "logo": "https://img.sofascore.com/api/v1/team/2845/image"
-      },
-      "teamB": {
-        "name": "AD Ceuta",
-        "logo": "https://img.sofascore.com/api/v1/team/2869/image"
-      },
-      "sources": [
-        {
-          "title": "LaLiga Hypermotion",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22451",
-      "slug": "22451",
-      "title": "Levante UD vs Deportivo Alavés",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T13:00:00.000Z",
-      "endTime": "2026-12-12T15:20:00.000Z",
-      "channel": "Levante UD vs Deportivo Alavés",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Levante UD",
-      "awayTeam": "Deportivo Alavés",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2849/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2885/image",
-      "teamA": {
-        "name": "Levante UD",
-        "logo": "https://img.sofascore.com/api/v1/team/2849/image"
-      },
-      "teamB": {
-        "name": "Deportivo Alavés",
-        "logo": "https://img.sofascore.com/api/v1/team/2885/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tqqfj6jukw/out/v1/b8bad60ce8e24ecfb3e0cf9f3f52b732/cenc.mpd",
-          "clearKeys": {
-            "62f65c8b22b2e0629e106bedf0fe601b": "5aa1f6379f4f94ba6c58b996d40d13d5"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "clearKeys": {
-            "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "clearKeys": {
-            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62393/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/KIIII.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22486",
-      "slug": "22486",
-      "title": "Alanyaspor vs Samsunspor",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Trendyol Süper Lig",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T13:00:00.000Z",
-      "endTime": "2026-12-12T15:20:00.000Z",
-      "channel": "Alanyaspor vs Samsunspor",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "homeTeam": "Alanyaspor",
-      "awayTeam": "Samsunspor",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/6362/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3053/image",
-      "teamA": {
-        "name": "Alanyaspor",
-        "logo": "https://img.sofascore.com/api/v1/team/6362/image"
-      },
-      "teamB": {
-        "name": "Samsunspor",
-        "logo": "https://img.sofascore.com/api/v1/team/3053/image"
-      },
-      "sources": [
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/AAAAQQQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -852,6 +701,16 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "SKY SPORT PL - AQ",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+          "clearKeys": {
+            "fa23a7c0d9c82f0c7b113506e202af8c": "a883237ef30932b731f71aa59a0805c0"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -962,7 +821,49 @@
         "name": "Leeds United",
         "logo": "https://img.sofascore.com/api/v1/team/34/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3roajnuqbd/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "clearKeys": {
+            "4c26f962ba8453d96f199e3f3de3e37d": "788d1804817f930e5c17bdf3afbe0a65"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORT PL FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "clearKeys": {
+            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "USA SPORTS HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62400/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hlsdemo2.furcaloid.com/live/00584135.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.50/hls/LTTTTAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22468",
@@ -991,7 +892,35 @@
         "name": "Swansea City",
         "logo": "https://img.sofascore.com/api/v1/team/74/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/75ulrly4ke/out/v1/71b3bca51fcd4e6f8cd1c26cfb6a41bd/cenc.mpd",
+          "clearKeys": {
+            "ae7d0691ca310f0f39f0dacc14d0d86d": "b9514b7249ebf0822ffe5dbf098f27c4"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN ENGLISH FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "clearKeys": {
+            "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.59/hls/KSSSAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22467",
@@ -1020,36 +949,32 @@
         "name": "Southampton",
         "logo": "https://img.sofascore.com/api/v1/team/45/image"
       },
-      "sources": []
-    },
-    {
-      "id": "22466",
-      "slug": "22466",
-      "title": "Blackburn Rovers vs Derby County",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T15:00:00.000Z",
-      "endTime": "2026-12-12T17:20:00.000Z",
-      "channel": "Blackburn Rovers vs Derby County",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "homeTeam": "Blackburn Rovers",
-      "awayTeam": "Derby County",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/46/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/27/image",
-      "teamA": {
-        "name": "Blackburn Rovers",
-        "logo": "https://img.sofascore.com/api/v1/team/46/image"
-      },
-      "teamB": {
-        "name": "Derby County",
-        "logo": "https://img.sofascore.com/api/v1/team/27/image"
-      },
-      "sources": []
+      "sources": [
+        {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iftau1eokl/out/v1/dc618d225bfe44ceac0ae9b99f6c6354/cenc.mpd",
+          "clearKeys": {
+            "8e8fe2bbec998e71d1824fb61106d362": "10f32b73f2c89b10a977f4fd22fb486e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62402/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/SIIIAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22469",
@@ -1224,9 +1149,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/2818/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22477",
       "slug": "22477",
@@ -1235,11 +1158,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:30:00.000Z",
       "endTime": "2026-12-12T17:50:00.000Z",
       "channel": "FC Utrecht vs Fortuna Sittard",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "FC Utrecht",
       "awayTeam": "Fortuna Sittard",
@@ -1254,7 +1178,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/2957/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22487",
       "slug": "22487",
