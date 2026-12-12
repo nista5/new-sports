@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:38:14 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T14:38:14.627266Z",
-  "count": 85,
-  "liveCount": 14,
-  "upcomingCount": 71,
+  "last_update_time": "02:45:22 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T14:45:22.445527Z",
+  "count": 84,
+  "liveCount": 23,
+  "upcomingCount": 61,
   "recentCount": 0,
   "live": [
     {
@@ -76,50 +76,6 @@
           "manifestType": "mpd",
           "drm": false,
           "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22460",
-      "slug": "22460",
-      "title": "Neom SC vs Al-Taawoun",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Saudi Pro League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T12:40:00.000Z",
-      "endTime": "2026-12-12T15:00:00.000Z",
-      "channel": "Neom SC vs Al-Taawoun",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "homeTeam": "Neom SC",
-      "awayTeam": "Al-Taawoun",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/530631/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/56021/image",
-      "teamA": {
-        "name": "Neom SC",
-        "logo": "https://img.sofascore.com/api/v1/team/530631/image"
-      },
-      "teamB": {
-        "name": "Al-Taawoun",
-        "logo": "https://img.sofascore.com/api/v1/team/56021/image"
-      },
-      "sources": [
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/JYYYAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -816,9 +772,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22444",
       "slug": "22444",
@@ -827,11 +781,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Fulham vs Brentford",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Fulham",
       "awayTeam": "Brentford",
@@ -845,7 +800,29 @@
         "name": "Brentford",
         "logo": "https://img.sofascore.com/api/v1/team/50/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62399/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hlsdemo2.furcaloid.com/live/00584138.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/LTTTT.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22445",
@@ -855,11 +832,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Ipswich Town vs Newcastle United",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Ipswich Town",
       "awayTeam": "Newcastle United",
@@ -873,7 +851,29 @@
         "name": "Newcastle United",
         "logo": "https://img.sofascore.com/api/v1/team/39/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62398/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hlsdemo2.furcaloid.com/live/00584136.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/LTTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22446",
@@ -883,11 +883,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Liverpool FC vs Leeds United",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Liverpool FC",
       "awayTeam": "Leeds United",
@@ -911,11 +912,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Charlton Athletic vs Swansea City",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Charlton Athletic",
       "awayTeam": "Swansea City",
@@ -939,11 +941,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Cardiff City vs Southampton",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Cardiff City",
       "awayTeam": "Southampton",
@@ -967,11 +970,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Blackburn Rovers vs Derby County",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Blackburn Rovers",
       "awayTeam": "Derby County",
@@ -995,11 +999,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Portsmouth vs Birmingham City",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Portsmouth",
       "awayTeam": "Birmingham City",
@@ -1023,11 +1028,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Sheffield United vs Burnley",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Sheffield United",
       "awayTeam": "Burnley",
@@ -1051,11 +1057,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "West Ham United vs Bristol City",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "West Ham United",
       "awayTeam": "Bristol City",
@@ -1079,11 +1086,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:00:00.000Z",
       "endTime": "2026-12-12T17:20:00.000Z",
       "channel": "Wolverhampton vs Millwall",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Wolverhampton",
       "awayTeam": "Millwall",
@@ -1098,7 +1106,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/25/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22483",
       "slug": "22483",
