@@ -2,107 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:15:23 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T18:15:23.016774Z",
+  "last_update_time": "06:30:28 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T18:30:28.404847Z",
   "count": 94,
-  "liveCount": 10,
+  "liveCount": 9,
   "upcomingCount": 84,
-  "recentCount": 0,
+  "recentCount": 1,
   "live": [
-    {
-      "id": "21554",
-      "slug": "21554",
-      "title": "ILT International League T20",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "International League T20",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T14:30:18.000Z",
-      "endTime": "2026-12-12T18:30:24.000Z",
-      "channel": "ILT International League T20",
-      "badge": "LIVE",
-      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "homeTeam": "ILT T20",
-      "awayTeam": "ILT T20",
-      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "teamA": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "teamB": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2lywtw61cc/out/v1/e1fe8160d26e448ebedde6efbfd1049b/cenc.mpd",
-          "clearKeys": {
-            "d4fe485ac1217613a5035c7a2f66e465": "462d76f8a90918ade2fbebcaeef7ea20"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TNT SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "cc91508324ce9dcaf425a43d58f1d9d4": "643e5474d9edd87c7d9091c8c97994ca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2lywtw61cc/out/v1/e1fe8160d26e448ebedde6efbfd1049b/cenc.mpd",
-          "clearKeys": {
-            "d4fe485ac1217613a5035c7a2f66e465": "462d76f8a90918ade2fbebcaeef7ea20"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 HIN HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ZEE ZEST (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "clearKeys": {
-            "ffa2f9e64ca542f9a13f6ebc11292468": "ac0b546c754884618e5b2c2c986e4735"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 SPORTS (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "clearKeys": {
-            "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "21178",
       "slug": "21178",
@@ -3142,5 +3048,34 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "21554",
+      "slug": "21554",
+      "title": "ILT International League T20",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "International League T20",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T14:30:18.000Z",
+      "endTime": "2026-12-12T18:30:24.000Z",
+      "channel": "ILT International League T20",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "homeTeam": "ILT T20",
+      "awayTeam": "ILT T20",
+      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "teamA": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "teamB": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "sources": []
+    }
+  ]
 }
