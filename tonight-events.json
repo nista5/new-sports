@@ -2,181 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:15:21 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T22:15:21.466351Z",
+  "last_update_time": "10:30:26 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T22:30:26.770905Z",
   "count": 80,
-  "liveCount": 6,
-  "upcomingCount": 74,
-  "recentCount": 0,
+  "liveCount": 4,
+  "upcomingCount": 73,
+  "recentCount": 3,
   "live": [
-    {
-      "id": "22454",
-      "slug": "22454",
-      "title": "Real Betis vs Real Racing Club",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T20:00:00.000Z",
-      "endTime": "2026-12-12T22:20:00.000Z",
-      "channel": "Real Betis vs Real Racing Club",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Real Betis",
-      "awayTeam": "Real Racing Club",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2816/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2835/image",
-      "teamA": {
-        "name": "Real Betis",
-        "logo": "https://img.sofascore.com/api/v1/team/2816/image"
-      },
-      "teamB": {
-        "name": "Real Racing Club",
-        "logo": "https://img.sofascore.com/api/v1/team/2835/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN Multi Commentary",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xjmhkbohib/out/v1/f3a5b3217dd84f79ad10dfc65821810b/cenc.mpd",
-          "clearKeys": {
-            "5f64bac4703a61723c596eed1bc5cf7f": "5f5f0033db4eaa1ab0ca6633c7f8e98e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "clearKeys": {
-            "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "clearKeys": {
-            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "clearKeys": {
-            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62439/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://hlsdemo2.furcaloid.com/live/00586324.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/SZSZSZAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22479",
-      "slug": "22479",
-      "title": "PEC Zwolle vs Excelsior",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T20:00:00.000Z",
-      "endTime": "2026-12-12T22:20:00.000Z",
-      "channel": "PEC Zwolle vs Excelsior",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "PEC Zwolle",
-      "awayTeam": "Excelsior",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2971/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2967/image",
-      "teamA": {
-        "name": "PEC Zwolle",
-        "logo": "https://img.sofascore.com/api/v1/team/2971/image"
-      },
-      "teamB": {
-        "name": "Excelsior",
-        "logo": "https://img.sofascore.com/api/v1/team/2967/image"
-      },
-      "sources": [
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/SZSZSZAAAQQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22485",
-      "slug": "22485",
-      "title": "UD Las Palmas vs Celta Fortuna",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T20:00:00.000Z",
-      "endTime": "2026-12-12T22:20:00.000Z",
-      "channel": "UD Las Palmas vs Celta Fortuna",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "UD Las Palmas",
-      "awayTeam": "Celta Fortuna",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/6577/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/24336/image",
-      "teamA": {
-        "name": "UD Las Palmas",
-        "logo": "https://img.sofascore.com/api/v1/team/6577/image"
-      },
-      "teamB": {
-        "name": "Celta Fortuna",
-        "logo": "https://img.sofascore.com/api/v1/team/24336/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22480",
       "slug": "22480",
@@ -395,9 +227,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22147",
       "slug": "22147",
@@ -406,11 +236,12 @@
       "sportEmoji": "🏏",
       "eventType": "Twenty20 International Women",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T22:30:45.000Z",
       "endTime": "2026-12-13T02:30:17.000Z",
       "channel": "West Indies Women vs Pakistan Women",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
       "homeTeam": "West Indies Women",
       "awayTeam": "Pakistan Women",
@@ -424,8 +255,31 @@
         "name": "Pakistan Women",
         "logo": "https://img.sofascore.com/api/v1/team/187808/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "FANCODE FHD 1",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "59410808ba6e9198106152d447b84b3b": "06cdafdbc983147a5e19f6f3fac21e47"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE FHD 2",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "clearKeys": {
+            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22490",
       "slug": "22490",
@@ -2471,5 +2325,90 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22454",
+      "slug": "22454",
+      "title": "Real Betis vs Real Racing Club",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T20:00:00.000Z",
+      "endTime": "2026-12-12T22:20:00.000Z",
+      "channel": "Real Betis vs Real Racing Club",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Real Racing Club",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2816/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2835/image",
+      "teamA": {
+        "name": "Real Betis",
+        "logo": "https://img.sofascore.com/api/v1/team/2816/image"
+      },
+      "teamB": {
+        "name": "Real Racing Club",
+        "logo": "https://img.sofascore.com/api/v1/team/2835/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22479",
+      "slug": "22479",
+      "title": "PEC Zwolle vs Excelsior",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "VriendenLoterij Eredivisie",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T20:00:00.000Z",
+      "endTime": "2026-12-12T22:20:00.000Z",
+      "channel": "PEC Zwolle vs Excelsior",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "homeTeam": "PEC Zwolle",
+      "awayTeam": "Excelsior",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2971/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2967/image",
+      "teamA": {
+        "name": "PEC Zwolle",
+        "logo": "https://img.sofascore.com/api/v1/team/2971/image"
+      },
+      "teamB": {
+        "name": "Excelsior",
+        "logo": "https://img.sofascore.com/api/v1/team/2967/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22485",
+      "slug": "22485",
+      "title": "UD Las Palmas vs Celta Fortuna",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T20:00:00.000Z",
+      "endTime": "2026-12-12T22:20:00.000Z",
+      "channel": "UD Las Palmas vs Celta Fortuna",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "UD Las Palmas",
+      "awayTeam": "Celta Fortuna",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/6577/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/24336/image",
+      "teamA": {
+        "name": "UD Las Palmas",
+        "logo": "https://img.sofascore.com/api/v1/team/6577/image"
+      },
+      "teamB": {
+        "name": "Celta Fortuna",
+        "logo": "https://img.sofascore.com/api/v1/team/24336/image"
+      },
+      "sources": []
+    }
+  ]
 }
