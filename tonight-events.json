@@ -2,70 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:35 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T21:30:35.179169Z",
-  "count": 86,
+  "last_update_time": "09:45:23 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T21:45:23.205794Z",
+  "count": 85,
   "liveCount": 10,
-  "upcomingCount": 76,
+  "upcomingCount": 75,
   "recentCount": 0,
   "live": [
-    {
-      "id": "22475",
-      "slug": "22475",
-      "title": "SG Dynamo Dresden vs Energie Cottbus",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "2. Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T19:30:00.000Z",
-      "endTime": "2026-12-12T21:50:00.000Z",
-      "channel": "SG Dynamo Dresden vs Energie Cottbus",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "homeTeam": "SG Dynamo Dresden",
-      "awayTeam": "Energie Cottbus",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2595/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2532/image",
-      "teamA": {
-        "name": "SG Dynamo Dresden",
-        "logo": "https://img.sofascore.com/api/v1/team/2595/image"
-      },
-      "teamB": {
-        "name": "Energie Cottbus",
-        "logo": "https://img.sofascore.com/api/v1/team/2532/image"
-      },
-      "sources": [
-        {
-          "title": "SKY BUNDESLIGA FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
-          "clearKeys": {
-            "5e0ee93e86d783f011561f18ff8f34e6": "b570eceee332c7e50f87fca1f51e0966"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY TOP EVENT FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/GDDDAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22459",
       "slug": "22459",
@@ -585,9 +528,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22489",
       "slug": "22489",
@@ -596,11 +537,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T22:00:00.000Z",
       "endTime": "2026-12-13T00:30:00.000Z",
       "channel": "Memphis Grizzlies vs Milwaukee Bucks",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Memphis Grizzlies",
       "awayTeam": "Milwaukee Bucks",
@@ -614,8 +556,35 @@
         "name": "Milwaukee Bucks",
         "logo": "https://img.sofascore.com/api/v1/team/3410/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62467/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY TOP EVENT FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/NHNHNHAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "6",
       "slug": "6",
