@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:45:22 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T14:45:22.445527Z",
+  "last_update_time": "03:00:32 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T15:00:32.301573Z",
   "count": 84,
-  "liveCount": 23,
-  "upcomingCount": 61,
+  "liveCount": 25,
+  "upcomingCount": 59,
   "recentCount": 0,
   "live": [
     {
@@ -485,6 +485,16 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "SKY BUNDESLIGA FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
+          "clearKeys": {
+            "5e0ee93e86d783f011561f18ff8f34e6": "b570eceee332c7e50f87fca1f51e0966"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "HD QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -545,6 +555,16 @@
           "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "clearKeys": {
             "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY BUNDESLIGA FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
+          "clearKeys": {
+            "28c270de72ed2ffab8b477c2f3d35c61": "dfe35a85f9ba6326a2f9f8514bac99b8"
           },
           "directPlaybackPreferred": true
         },
@@ -610,6 +630,16 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "SKY BUNDESLIGA FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
+          "clearKeys": {
+            "42650c79c7a241e79d18488fef3d75da": "42c319fd698c3914b7bfbaa38d08e41e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "HD QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -660,6 +690,16 @@
           "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd",
           "clearKeys": {
             "62803ceea31d438a90cdfda7a9b6d9ca": "0a1762acc30eba2f22890e838c8ce455"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY BUNDESLIGA FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
+          "clearKeys": {
+            "f38ce843871b3e5aa97b8461a093a424": "b51d62eeec9c136513c12ea7ec291f6f"
           },
           "directPlaybackPreferred": true
         },
@@ -802,6 +842,16 @@
       },
       "sources": [
         {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
+          "clearKeys": {
+            "e09a0900100e5ac77d4adb45a602a86b": "7da511a38053d3e150d38f47ac7d8298"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -852,6 +902,16 @@
         "logo": "https://img.sofascore.com/api/v1/team/39/image"
       },
       "sources": [
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aotfafnssq/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+          "clearKeys": {
+            "5d848a88ed83d63b1b9a442a851131ca": "e5d90dc133998cc02e45c9fd245e0f63"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "LiveXo HD",
           "manifestType": "hls",
@@ -1106,9 +1166,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/25/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22483",
       "slug": "22483",
@@ -1117,11 +1175,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga 2",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:15:00.000Z",
       "endTime": "2026-12-12T17:35:00.000Z",
       "channel": "Cádiz vs CE Sabadell",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
       "homeTeam": "Cádiz",
       "awayTeam": "CE Sabadell",
@@ -1145,11 +1204,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T15:15:00.000Z",
       "endTime": "2026-12-12T17:35:00.000Z",
       "channel": "Villarreal vs Rayo Vallecano",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
       "homeTeam": "Villarreal",
       "awayTeam": "Rayo Vallecano",
@@ -1164,7 +1224,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/2818/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22477",
       "slug": "22477",
