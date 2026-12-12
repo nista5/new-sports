@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:45:20 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T20:45:20.855733Z",
-  "count": 87,
+  "last_update_time": "09:00:32 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T21:00:32.124555Z",
+  "count": 86,
   "liveCount": 10,
   "upcomingCount": 76,
-  "recentCount": 1,
+  "recentCount": 0,
   "live": [
     {
       "id": "22475",
@@ -2717,34 +2717,5 @@
       "sources": []
     }
   ],
-  "recent": [
-    {
-      "id": "22488",
-      "slug": "22488",
-      "title": "Palmeiras vs Mamelodi Sundowns",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "FIFA Intercontinental Cup",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-12T17:00:00.000Z",
-      "endTime": "2026-12-12T20:00:24.000Z",
-      "channel": "Palmeiras vs Mamelodi Sundowns",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
-      "homeTeam": "Palmeiras",
-      "awayTeam": "Mamelodi Sundowns",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1963/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/7665/image",
-      "teamA": {
-        "name": "Palmeiras",
-        "logo": "https://img.sofascore.com/api/v1/team/1963/image"
-      },
-      "teamB": {
-        "name": "Mamelodi Sundowns",
-        "logo": "https://img.sofascore.com/api/v1/team/7665/image"
-      },
-      "sources": []
-    }
-  ]
+  "recent": []
 }
