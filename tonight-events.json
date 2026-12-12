@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:33 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T18:00:33.132116Z",
-  "count": 96,
-  "liveCount": 12,
+  "last_update_time": "06:15:23 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T18:15:23.016774Z",
+  "count": 94,
+  "liveCount": 10,
   "upcomingCount": 84,
   "recentCount": 0,
   "live": [
@@ -99,114 +99,6 @@
           "clearKeys": {
             "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22487",
-      "slug": "22487",
-      "title": "Eyüpspor vs Galatasaray",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Trendyol Süper Lig",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T16:00:00.000Z",
-      "endTime": "2026-12-12T18:20:00.000Z",
-      "channel": "Eyüpspor vs Galatasaray",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "homeTeam": "Eyüpspor",
-      "awayTeam": "Galatasaray",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/7040/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3061/image",
-      "teamA": {
-        "name": "Eyüpspor",
-        "logo": "https://img.sofascore.com/api/v1/team/7040/image"
-      },
-      "teamB": {
-        "name": "Galatasaray",
-        "logo": "https://img.sofascore.com/api/v1/team/3061/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.vivo155.com/live/sd-1-4581398.m3u8?txSecret=d35f5ed200951dc8c4b5cc3ad19672ca&txTime=6B1D81C1|Referer=https://player.on8on8.com/&Origin=https://player.on8on8.com&User-Agent=Mozilla/5.0 (Linux; Android 11; RMX1993 Build/RKQ1.201112.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/J000AAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22462",
-      "slug": "22462",
-      "title": "Al-Nassr vs Al-Shabab",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Saudi Pro League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T16:00:06.000Z",
-      "endTime": "2026-12-12T19:50:00.000Z",
-      "channel": "Al-Nassr vs Al-Shabab",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "homeTeam": "Al-Nassr",
-      "awayTeam": "Al-Shabab",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/23400/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/34313/image",
-      "teamA": {
-        "name": "Al-Nassr",
-        "logo": "https://img.sofascore.com/api/v1/team/23400/image"
-      },
-      "teamB": {
-        "name": "Al-Shabab",
-        "logo": "https://img.sofascore.com/api/v1/team/34313/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cowzupwgxu/out/v1/85880cd62ac44faf97870d9daf8dc6a2/cenc.mpd",
-          "clearKeys": {
-            "b4119469f2f6caf952daffeb7b17b404": "30a076b46e5431ec41c5b4386e12d296"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FOX DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "clearKeys": {
-            "d1a163914db8ffad2c3e94f979896a0d": "9728800a3959aafdd5b0bcfbf3768811"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FOX SOCCER+ HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62385/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/J000AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
