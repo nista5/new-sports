@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:26 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T17:30:26.836738Z",
-  "count": 62,
-  "liveCount": 13,
-  "upcomingCount": 49,
+  "last_update_time": "05:45:31 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T17:45:31.514498Z",
+  "count": 60,
+  "liveCount": 12,
+  "upcomingCount": 48,
   "recentCount": 0,
   "live": [
     {
@@ -99,43 +99,6 @@
           "clearKeys": {
             "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22477",
-      "slug": "22477",
-      "title": "FC Utrecht vs Fortuna Sittard",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T15:30:00.000Z",
-      "endTime": "2026-12-12T17:50:00.000Z",
-      "channel": "FC Utrecht vs Fortuna Sittard",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "FC Utrecht",
-      "awayTeam": "Fortuna Sittard",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2948/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2957/image",
-      "teamA": {
-        "name": "FC Utrecht",
-        "logo": "https://img.sofascore.com/api/v1/team/2948/image"
-      },
-      "teamB": {
-        "name": "Fortuna Sittard",
-        "logo": "https://img.sofascore.com/api/v1/team/2957/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/J000AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -684,12 +647,32 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "NBC SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "36a385124dcdfb2f0969935065e03afa": "ccecd65514dff22eae493b975ccf9a9e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "SKY SPORT PL FHD",
           "manifestType": "mpd",
           "drm": true,
           "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "clearKeys": {
             "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FUBO SPORTS ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftysnd0q7j/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "bb880c9bea39aa11d99bb015acfd77a8": "c13b2ea5dae6af95380e99bfb61b9932"
           },
           "directPlaybackPreferred": true
         },
@@ -799,20 +782,31 @@
           "directPlaybackPreferred": true
         },
         {
-          "title": "ESPN DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "clearKeys": {
-            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
           "title": "ESPN DEPORTES HD",
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://chatgpt.hereisman.net/playlist/62417/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hlsdemo2.furcaloid.com/live/00586322.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565669_gqzm.m3u8?auth_key=1797099962-0-0-baacf5ab9f0484d8488c8185df9661f5&token=eae6972103a16978&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         },
         {
@@ -896,41 +890,13 @@
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "http://193.47.62.44/hls/K444QQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
     }
   ],
   "upcoming": [
-    {
-      "id": "22481",
-      "slug": "22481",
-      "title": "CS Marítimo vs Rio Ave",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Liga Portugal Betclic",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-12T18:00:00.000Z",
-      "endTime": "2026-12-12T20:20:00.000Z",
-      "channel": "CS Marítimo vs Rio Ave",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "homeTeam": "CS Marítimo",
-      "awayTeam": "Rio Ave",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3007/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3036/image",
-      "teamA": {
-        "name": "CS Marítimo",
-        "logo": "https://img.sofascore.com/api/v1/team/3007/image"
-      },
-      "teamB": {
-        "name": "Rio Ave",
-        "logo": "https://img.sofascore.com/api/v1/team/3036/image"
-      },
-      "sources": []
-    },
     {
       "id": "22475",
       "slug": "22475",
