@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:30 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T23:30:30.397699Z",
+  "last_update_time": "11:45:23 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T23:45:23.783187Z",
   "count": 77,
-  "liveCount": 3,
-  "upcomingCount": 73,
+  "liveCount": 4,
+  "upcomingCount": 72,
   "recentCount": 1,
   "live": [
     {
@@ -237,9 +237,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22490",
       "slug": "22490",
@@ -248,11 +246,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T00:00:00.000Z",
       "endTime": "2026-12-13T02:30:00.000Z",
       "channel": "Washington Wizards vs Charlotte Hornets",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Washington Wizards",
       "awayTeam": "Charlotte Hornets",
@@ -266,8 +265,18 @@
         "name": "Charlotte Hornets",
         "logo": "https://img.sofascore.com/api/v1/team/3430/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22491",
       "slug": "22491",
