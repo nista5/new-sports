@@ -2,141 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:31 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T16:00:31.147747Z",
-  "count": 80,
-  "liveCount": 24,
-  "upcomingCount": 55,
+  "last_update_time": "04:15:21 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T16:15:21.066787Z",
+  "count": 79,
+  "liveCount": 22,
+  "upcomingCount": 56,
   "recentCount": 1,
   "live": [
-    {
-      "id": "22448",
-      "slug": "22448",
-      "title": "Cagliari vs Venezia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T14:00:00.000Z",
-      "endTime": "2026-12-12T16:20:00.000Z",
-      "channel": "Cagliari vs Venezia",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "Cagliari",
-      "awayTeam": "Venezia",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2719/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2688/image",
-      "teamA": {
-        "name": "Cagliari",
-        "logo": "https://img.sofascore.com/api/v1/team/2719/image"
-      },
-      "teamB": {
-        "name": "Venezia",
-        "logo": "https://img.sofascore.com/api/v1/team/2688/image"
-      },
-      "sources": [
-        {
-          "title": "PARAMOUNT+ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd",
-          "clearKeys": {
-            "0cce5f2fe63c593396d69c8e594d2087": "598712eee073b7d55d5cd5ec29787fca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FUBO SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "clearKeys": {
-            "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "DAZN ITALIA FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m7vdew3f5e/out/v1/7fa243be70b444e3b4980f84904810b9/cenc.mpd",
-          "clearKeys": {
-            "d8d507e6851cfe5d085eb187beb7dfb7": "559f4dcf63210a9568e4ff62f41e50d1"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SPORT 1 CZ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "clearKeys": {
-            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62394/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "10371",
-      "slug": "10371",
-      "title": "Indian Super League ISL",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Indian Super League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T14:00:32.000Z",
-      "endTime": "2026-12-12T16:30:40.000Z",
-      "channel": "Indian Super League ISL",
-      "badge": "LIVE",
-      "banner": "https://iili.io/qqnkOG9.png",
-      "homeTeam": "ISL",
-      "awayTeam": "ISL",
-      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "teamA": {
-        "name": "ISL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
-      },
-      "teamB": {
-        "name": "ISL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
-      },
-      "sources": [
-        {
-          "title": "SonyLiv (ENG)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Footlive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=53bf277238df08cb83b70116babaa21e-1797081263682",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (HIN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1212/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=53bf277238df08cb83b70116babaa21e-1797081263682",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/FIIIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22461",
       "slug": "22461",
@@ -969,7 +841,32 @@
         "name": "Burnley",
         "logo": "https://img.sofascore.com/api/v1/team/6/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yrnrsd9jtg/out/v1/ed2b260f840643108bb6308b9f6e9c7c/cenc.mpd",
+          "clearKeys": {
+            "f201ec2fbbc2f6a1dd52563ecbc3ca28": "a39113269797ce6f7507fd73a766d717"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62404/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.55/hls/RJJJAAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22471",
@@ -998,7 +895,32 @@
         "name": "Bristol City",
         "logo": "https://img.sofascore.com/api/v1/team/58/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xul63bevxx/out/v1/35706f3a884b48fe8d976b7c00f35059/cenc.mpd",
+          "clearKeys": {
+            "f7fe542695defab3444ffd6d0f9f499b": "a8388b934568655c12d7d37ddd56c0fb"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62403/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.41/hls/SIIIAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22472",
@@ -2098,6 +2020,34 @@
       "teamB": {
         "name": "Sri Lanka",
         "logo": "https://img.sofascore.com/api/v1/team/187756/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "10371",
+      "slug": "10371",
+      "title": "Indian Super League ISL",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Indian Super League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-13T11:30:01.000Z",
+      "endTime": "2026-12-13T16:30:06.000Z",
+      "channel": "Indian Super League ISL",
+      "banner": "https://iili.io/qqnkOG9.png",
+      "homeTeam": "ISL",
+      "awayTeam": "ISL",
+      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "teamA": {
+        "name": "ISL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
+      },
+      "teamB": {
+        "name": "ISL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
       },
       "sources": []
     },
