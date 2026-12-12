@@ -1,8 +1,6 @@
 name: Update Tonight Events
 
 on:
-  schedule:
-    - cron: '*/30 * * * *'      # প্রতি ৩০ মিনিটে
   workflow_dispatch:              # ম্যানুয়াল রান
 
 permissions:
