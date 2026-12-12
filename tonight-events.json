@@ -2,53 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:45:21 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T22:45:21.233597Z",
+  "last_update_time": "11:00:33 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T23:00:33.944961Z",
   "count": 80,
-  "liveCount": 4,
+  "liveCount": 3,
   "upcomingCount": 73,
-  "recentCount": 3,
+  "recentCount": 4,
   "live": [
-    {
-      "id": "22480",
-      "slug": "22480",
-      "title": "Gil Vicente vs Sporting CP",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Liga Portugal Betclic",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T20:30:00.000Z",
-      "endTime": "2026-12-12T22:50:00.000Z",
-      "channel": "Gil Vicente vs Sporting CP",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "homeTeam": "Gil Vicente",
-      "awayTeam": "Sporting CP",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3010/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3001/image",
-      "teamA": {
-        "name": "Gil Vicente",
-        "logo": "https://img.sofascore.com/api/v1/team/3010/image"
-      },
-      "teamB": {
-        "name": "Sporting CP",
-        "logo": "https://img.sofascore.com/api/v1/team/3001/image"
-      },
-      "sources": [
-        {
-          "title": "D SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22489",
       "slug": "22489",
@@ -2326,6 +2286,34 @@
     }
   ],
   "recent": [
+    {
+      "id": "22480",
+      "slug": "22480",
+      "title": "Gil Vicente vs Sporting CP",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Liga Portugal Betclic",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T20:30:00.000Z",
+      "endTime": "2026-12-12T22:50:00.000Z",
+      "channel": "Gil Vicente vs Sporting CP",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "homeTeam": "Gil Vicente",
+      "awayTeam": "Sporting CP",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3010/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3001/image",
+      "teamA": {
+        "name": "Gil Vicente",
+        "logo": "https://img.sofascore.com/api/v1/team/3010/image"
+      },
+      "teamB": {
+        "name": "Sporting CP",
+        "logo": "https://img.sofascore.com/api/v1/team/3001/image"
+      },
+      "sources": []
+    },
     {
       "id": "22454",
       "slug": "22454",
