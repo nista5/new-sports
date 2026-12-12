@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:28 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T18:30:28.404847Z",
+  "last_update_time": "06:45:22 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T18:45:22.379229Z",
   "count": 94,
-  "liveCount": 9,
+  "liveCount": 8,
   "upcomingCount": 84,
-  "recentCount": 1,
+  "recentCount": 2,
   "live": [
     {
       "id": "21178",
@@ -93,97 +93,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.44/hls/J000AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22455",
-      "slug": "22455",
-      "title": "Paris Saint-Germain vs Paris FC",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T16:15:00.000Z",
-      "endTime": "2026-12-12T18:35:00.000Z",
-      "channel": "Paris Saint-Germain vs Paris FC",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Paris Saint-Germain",
-      "awayTeam": "Paris FC",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1644/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/6070/image",
-      "teamA": {
-        "name": "Paris Saint-Germain",
-        "logo": "https://img.sofascore.com/api/v1/team/1644/image"
-      },
-      "teamB": {
-        "name": "Paris FC",
-        "logo": "https://img.sofascore.com/api/v1/team/6070/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ddtonwzige/out/v1/ea6e3962658d4c02b9eb8340e2e52543/cenc.mpd",
-          "clearKeys": {
-            "ba0be0de79671dcd1d5b0180eb59df93": "b1b4fa1558739f422d5ff9037b320da6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LIGUE 1+ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "7dd0e534ce517ad281bfa15319c3a6ac": "1506e8621c17bfec3948abd4272daec2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "27759a440e8ad821b800b3de00cd5851": "1b8743adee559f27845f55e8b4d639fe"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN Español FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "4fce30c060b7b0464ab765e24fee5ecc": "65d612238736eec3794c7e75a6fd362c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62408/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://hlsdemo2.furcaloid.com/live/00584425.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/SSSZA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -3049,6 +2958,34 @@
     }
   ],
   "recent": [
+    {
+      "id": "22455",
+      "slug": "22455",
+      "title": "Paris Saint-Germain vs Paris FC",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Ligue 1",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T16:15:00.000Z",
+      "endTime": "2026-12-12T18:35:00.000Z",
+      "channel": "Paris Saint-Germain vs Paris FC",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Paris FC",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1644/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/6070/image",
+      "teamA": {
+        "name": "Paris Saint-Germain",
+        "logo": "https://img.sofascore.com/api/v1/team/1644/image"
+      },
+      "teamB": {
+        "name": "Paris FC",
+        "logo": "https://img.sofascore.com/api/v1/team/6070/image"
+      },
+      "sources": []
+    },
     {
       "id": "21554",
       "slug": "21554",
