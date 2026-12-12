@@ -127,8 +127,7 @@ def build_output(data: dict) -> dict:
         "name":             META_NAME,
         "telegram_channel": TELEGRAM_LINK,
         "last_update_time": now_local_pretty(),
-        "fetched_at_utc":   now_utc_iso()
-        "source":           API_URL,
+        "fetched_at_utc":   now_utc_iso(),
         "count":            len(live) + len(upcoming) + len(recent),
         "liveCount":        len(live),
         "upcomingCount":    len(upcoming),
