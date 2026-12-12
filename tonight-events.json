@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:15:25 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T23:15:25.357388Z",
-  "count": 80,
+  "last_update_time": "11:30:30 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T23:30:30.397699Z",
+  "count": 77,
   "liveCount": 3,
   "upcomingCount": 73,
-  "recentCount": 4,
+  "recentCount": 1,
   "live": [
     {
       "id": "22489",
@@ -2311,90 +2311,6 @@
       "teamB": {
         "name": "Sporting CP",
         "logo": "https://img.sofascore.com/api/v1/team/3001/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22454",
-      "slug": "22454",
-      "title": "Real Betis vs Real Racing Club",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-12T20:00:00.000Z",
-      "endTime": "2026-12-12T22:20:00.000Z",
-      "channel": "Real Betis vs Real Racing Club",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Real Betis",
-      "awayTeam": "Real Racing Club",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2816/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2835/image",
-      "teamA": {
-        "name": "Real Betis",
-        "logo": "https://img.sofascore.com/api/v1/team/2816/image"
-      },
-      "teamB": {
-        "name": "Real Racing Club",
-        "logo": "https://img.sofascore.com/api/v1/team/2835/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22479",
-      "slug": "22479",
-      "title": "PEC Zwolle vs Excelsior",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-12T20:00:00.000Z",
-      "endTime": "2026-12-12T22:20:00.000Z",
-      "channel": "PEC Zwolle vs Excelsior",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "PEC Zwolle",
-      "awayTeam": "Excelsior",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2971/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2967/image",
-      "teamA": {
-        "name": "PEC Zwolle",
-        "logo": "https://img.sofascore.com/api/v1/team/2971/image"
-      },
-      "teamB": {
-        "name": "Excelsior",
-        "logo": "https://img.sofascore.com/api/v1/team/2967/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22485",
-      "slug": "22485",
-      "title": "UD Las Palmas vs Celta Fortuna",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-12T20:00:00.000Z",
-      "endTime": "2026-12-12T22:20:00.000Z",
-      "channel": "UD Las Palmas vs Celta Fortuna",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "UD Las Palmas",
-      "awayTeam": "Celta Fortuna",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/6577/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/24336/image",
-      "teamA": {
-        "name": "UD Las Palmas",
-        "logo": "https://img.sofascore.com/api/v1/team/6577/image"
-      },
-      "teamB": {
-        "name": "Celta Fortuna",
-        "logo": "https://img.sofascore.com/api/v1/team/24336/image"
       },
       "sources": []
     }
