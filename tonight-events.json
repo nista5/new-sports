@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:27 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T15:30:27.794676Z",
+  "last_update_time": "03:45:21 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T15:45:21.482390Z",
   "count": 80,
-  "liveCount": 22,
-  "upcomingCount": 58,
+  "liveCount": 23,
+  "upcomingCount": 57,
   "recentCount": 0,
   "live": [
     {
@@ -1178,9 +1178,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/2957/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22487",
       "slug": "22487",
@@ -1189,11 +1187,12 @@
       "sportEmoji": "⚽",
       "eventType": "Trendyol Süper Lig",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T16:00:00.000Z",
       "endTime": "2026-12-12T18:20:00.000Z",
       "channel": "Eyüpspor vs Galatasaray",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
       "homeTeam": "Eyüpspor",
       "awayTeam": "Galatasaray",
@@ -1208,7 +1207,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/3061/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "21178",
       "slug": "21178",
