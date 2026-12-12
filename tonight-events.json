@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:20:41 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T14:20:41.298382Z",
-  "count": 87,
-  "liveCount": 16,
+  "last_update_time": "02:32:18 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T14:32:18.800079Z",
+  "count": 88,
+  "liveCount": 17,
   "upcomingCount": 71,
   "recentCount": 0,
   "live": [
@@ -596,6 +596,56 @@
       ]
     },
     {
+      "id": "5001",
+      "slug": "5001",
+      "title": "Goal Arena, Bundesliga",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Bundesliga Conference",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-12-12T14:25:41.000Z",
+      "endTime": "2026-12-12T16:30:50.000Z",
+      "channel": "Goal Arena, Bundesliga",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "homeTeam": "Bundesliga Conference",
+      "awayTeam": "Bundesliga Conference",
+      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "teamA": {
+        "name": "Bundesliga Conference",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark"
+      },
+      "teamB": {
+        "name": "Bundesliga Conference",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark"
+      },
+      "sources": [
+        {
+          "title": "DAZN ENG FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/peg0u7lcfx/out/v1/062b2e49d5bb499695e5f50f0b91fac0/cenc.mpd",
+          "clearKeys": {
+            "5b1f3dbc0ca1753a924f1a4393d18bec": "032e453d99cb77801ef3c46293e15978"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "DAZN DE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu3r593vpq/out/v1/89e94d13a5d0433dbfa8bc0d9336b3dd/cenc.mpd",
+          "clearKeys": {
+            "03c07ea8ffbaf0f723ee9243936319b2": "b4f3464c657e11ddf1d443a67465509e"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    },
+    {
       "id": "22439",
       "slug": "22439",
       "title": "1. FC Köln vs RB Leipzig",
@@ -623,6 +673,16 @@
         "logo": "https://img.sofascore.com/api/v1/team/36360/image"
       },
       "sources": [
+        {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd",
+          "clearKeys": {
+            "8890780abb9fe6ffb4c63845d29a3a21": "b5b8a78e661e7af4da1ca6c461d6cf67"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "HD QUALITY",
           "manifestType": "hls",
@@ -667,6 +727,16 @@
         "logo": "https://img.sofascore.com/api/v1/team/2600/image"
       },
       "sources": [
+        {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/abiovoqdr9/out/v1/87c64635c67042f282f02cec5e5774bf/cenc.mpd",
+          "clearKeys": {
+            "9f8aa51c8d4c5a8b67e62e633f63942f": "144cc2066c4a10ed048a8ba506e61fc1"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "beIN ENGLISH FHD",
           "manifestType": "mpd",
@@ -729,6 +799,16 @@
       },
       "sources": [
         {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugx0gqs3ns/out/v1/917d2afe9b614b59b1115548aecd5318/cenc.mpd",
+          "clearKeys": {
+            "f79edcc2a15508b2491458b19894eb04": "30aaf496d208fbbce64fbcf944055bc8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "HD QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -771,22 +851,7 @@
         "name": "1. FC Union Berlin",
         "logo": "https://img.sofascore.com/api/v1/team/2547/image"
       },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62397/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://hlsdemo2.furcaloid.com/live/00588119.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
+      "sources": []
     },
     {
       "id": "21554",
