@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:15:23 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T17:15:23.846316Z",
+  "last_update_time": "05:30:26 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T17:30:26.836738Z",
   "count": 62,
-  "liveCount": 12,
-  "upcomingCount": 50,
+  "liveCount": 13,
+  "upcomingCount": 49,
   "recentCount": 0,
   "live": [
     {
@@ -610,6 +610,33 @@
       },
       "sources": [
         {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ozvrbxiz7g/out/v1/803d5d8c62414d57b457bbfd5d2d8445/cenc.mpd",
+          "clearKeys": {
+            "6647b4262a9eb9767e8453f1b1fb384b": "d9bf57f5e036d5d43556966640d5e69e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY BUNDESLIGA FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+          "clearKeys": {
+            "28c270de72ed2ffab8b477c2f3d35c61": "dfe35a85f9ba6326a2f9f8514bac99b8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hlsdemo2.furcaloid.com/live/00588116.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -647,6 +674,16 @@
       },
       "sources": [
         {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftysnd0q7j/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+          "clearKeys": {
+            "bb880c9bea39aa11d99bb015acfd77a8": "c13b2ea5dae6af95380e99bfb61b9932"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "SKY SPORT PL FHD",
           "manifestType": "mpd",
           "drm": true,
@@ -668,6 +705,20 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://chatgpt.hereisman.net/playlist/62419/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hlsdemo2.furcaloid.com/live/00584134.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo LIVE",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558640_gqzm.m3u8?auth_key=1797099964-0-0-8b82ad0215c6fc6a482bfeacff3895d1&token=114ae4677e6339a0&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         },
         {
@@ -707,6 +758,16 @@
         "logo": "https://img.sofascore.com/api/v1/team/2817/image"
       },
       "sources": [
+        {
+          "title": "DAZN Multi Commentary",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4vqqwhzaqs/out/v1/e19b35302b474cc9a04c42ebfb4ead85/cenc.mpd",
+          "clearKeys": {
+            "acc4d93b0f0a2db72f97d5068cf4af3e": "6c8a1c20471e606fabb8a31eae233849"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "TSN SPORTS FHD",
           "manifestType": "mpd",
@@ -802,9 +863,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22478",
       "slug": "22478",
@@ -813,11 +872,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T17:45:00.000Z",
       "endTime": "2026-12-12T20:05:00.000Z",
       "channel": "SC Heerenveen vs Go Ahead Eagles",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "SC Heerenveen",
       "awayTeam": "Go Ahead Eagles",
@@ -831,8 +891,18 @@
         "name": "Go Ahead Eagles",
         "logo": "https://img.sofascore.com/api/v1/team/2979/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22481",
       "slug": "22481",
