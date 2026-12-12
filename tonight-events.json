@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:31 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T19:00:31.332316Z",
+  "last_update_time": "07:15:22 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T19:15:22.547441Z",
   "count": 93,
-  "liveCount": 8,
-  "upcomingCount": 85,
+  "liveCount": 9,
+  "upcomingCount": 84,
   "recentCount": 0,
   "live": [
     {
@@ -601,9 +601,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22475",
       "slug": "22475",
@@ -612,11 +610,12 @@
       "sportEmoji": "⚽",
       "eventType": "2. Bundesliga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T19:30:00.000Z",
       "endTime": "2026-12-12T21:50:00.000Z",
       "channel": "SG Dynamo Dresden vs Energie Cottbus",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
       "homeTeam": "SG Dynamo Dresden",
       "awayTeam": "Energie Cottbus",
@@ -630,8 +629,21 @@
         "name": "Energie Cottbus",
         "logo": "https://img.sofascore.com/api/v1/team/2532/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "SKY TOP EVENT FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "368bd4ebe301406897324bc777650411": "69d27c2c2b7de927d67aacc973259901"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22459",
       "slug": "22459",
