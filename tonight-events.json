@@ -2,49 +2,109 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:50:27 AM 11-12-2026",
-  "fetched_at_utc": "2026-12-11T10:50:27.114079Z",
+  "last_update_time": "04:00:34 AM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T04:00:34.681534Z",
   "source": "https://www.livexo.fun/api/public/tonight-events",
-  "count": 30,
+  "count": 69,
   "liveCount": 2,
-  "upcomingCount": 28,
-  "recentCount": 0,
+  "upcomingCount": 66,
+  "recentCount": 1,
   "live": [
     {
-      "id": "22148",
-      "slug": "22148",
-      "title": "South Africa Women vs India Women",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Test International, Women",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "id": "4652",
+      "slug": "4652",
+      "title": "Herring vs Larrimore",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "BKFC 97: Henry vs. Collard",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/7pngwh1564344078.png",
       "status": "live",
       "statusLabel": "LIVE",
-      "startTime": "2026-12-11T08:00:38.000Z",
-      "endTime": "2026-12-11T16:00:41.000Z",
-      "channel": "South Africa Women vs India Women",
+      "startTime": "2026-12-12T00:00:39.000Z",
+      "endTime": "2026-12-12T05:00:06.000Z",
+      "channel": "BKFC Hollywood",
       "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "homeTeam": "South Africa Women",
-      "awayTeam": "India Women",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/213118/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/213119/image",
+      "banner": "https://iili.io/oIbKl72.png",
+      "homeTeam": "Herring",
+      "awayTeam": "Larrimore",
+      "homeLogo": "https://images.tapology.com/headshot_images/203826/preview/Screenshot_20220521_015509.jpg?1653095252",
+      "awayLogo": "https://images.tapology.com/headshot_images/168954/preview/Larrimore_copy.jpg?1699121003",
       "teamA": {
-        "name": "South Africa Women",
-        "logo": "https://img.sofascore.com/api/v1/team/213118/image"
+        "name": "Herring",
+        "logo": "https://images.tapology.com/headshot_images/203826/preview/Screenshot_20220521_015509.jpg?1653095252"
       },
       "teamB": {
-        "name": "India Women",
-        "logo": "https://img.sofascore.com/api/v1/team/213119/image"
+        "name": "Larrimore",
+        "logo": "https://images.tapology.com/headshot_images/168954/preview/Larrimore_copy.jpg?1699121003"
+      },
+      "sources": [
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uauxjif77/out/v1/b0ee83f1f15d463cbf08dce42dfd2e92/cenc.mpd",
+          "clearKeys": {
+            "658b80b93f965e14aa31ca7e434debaa": "05b22a5edf67c8a3872ca4ec625844b5"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "22146",
+      "slug": "22146",
+      "title": "Australia vs New Zealand",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Trans-Tasman Trophy",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+      "status": "live",
+      "statusLabel": "LIVE",
+      "startTime": "2026-12-12T02:20:47.000Z",
+      "endTime": "2026-12-12T11:00:54.000Z",
+      "channel": "Australia vs New Zealand",
+      "badge": "LIVE",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+      "homeTeam": "Australia",
+      "awayTeam": "New Zealand",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/187746/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187755/image",
+      "teamA": {
+        "name": "Australia",
+        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
+      },
+      "teamB": {
+        "name": "New Zealand",
+        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
       },
       "sources": [
         {
           "title": "WILLOW FHD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd",
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7kwjpmzgz5/out/v1/07b6d349e84e4bccb7558c00f7c45d0d/cenc.mpd",
           "clearKeys": {
-            "e8f00e710fad0a7768f222d39e3b0daf": "75db73a6b63151b8096c16139371a201"
+            "aac4d96e0582804106b10302694b2203": "a0ad310ca1c3186d2d6b68643aae5b00"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "clearKeys": {
+            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
           },
           "directPlaybackPreferred": true
         },
@@ -52,35 +112,44 @@
           "title": "WILLOW ALT",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd",
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/7kwjpmzgz5/out/v1/07b6d349e84e4bccb7558c00f7c45d0d/cenc.mpd",
           "clearKeys": {
-            "e8f00e710fad0a7768f222d39e3b0daf": "75db73a6b63151b8096c16139371a201"
+            "aac4d96e0582804106b10302694b2203": "a0ad310ca1c3186d2d6b68643aae5b00"
           },
           "directPlaybackPreferred": true
         },
         {
-          "title": "SKY CRICKET FHD",
+          "title": "TAPMAD FHD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "directPlaybackPreferred": true
         },
         {
-          "title": "A SPORTS HD",
+          "title": "TEN SPORTS HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "directPlaybackPreferred": true
         },
         {
-          "title": "HOTSTAR (IND)",
-          "manifestType": "mpd",
+          "title": "PTV SPORTS HD",
+          "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
+          "streamURL": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/kyyyAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22368",
       "slug": "22368",
@@ -89,12 +158,11 @@
       "sportEmoji": "🏏",
       "eventType": "Women's U19 Asia Cup",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-11T09:00:39.000Z",
-      "endTime": "2026-12-11T13:00:07.000Z",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T05:00:29.000Z",
+      "endTime": "2026-12-12T13:00:34.000Z",
       "channel": "Women U19 Asia Cup",
-      "badge": "LIVE",
       "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
       "homeTeam": "Asia Cup",
       "awayTeam": "Asia Cup",
@@ -108,563 +176,33 @@
         "name": "Asia Cup",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10"
       },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9k8afmmgh4/out/v1/09e42dc4fc734e7bb9100103da51ef78/cenc.mpd",
-          "clearKeys": {
-            "e1617e427a19ada8352e29ae3acb14ee": "d6efd9d3ddc8c2097355b0695c01c4e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "STARZPLAY FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "clearKeys": {
-            "0ae4f162eec3e6f2b580a5bf0f4a64d4": "03483335db81cba5bbcf51b6d31196d9"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9k8afmmgh4/out/v1/09e42dc4fc734e7bb9100103da51ef78/cenc.mpd",
-          "clearKeys": {
-            "e1617e427a19ada8352e29ae3acb14ee": "d6efd9d3ddc8c2097355b0695c01c4e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (Asia)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/Criclive1112/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=37de9213e628ee272f796b56eb3913d7-1796978063830",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN CRICKET HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "T SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "22426",
-      "slug": "22426",
-      "title": "Al-Qadsiah vs Al-Fateh",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Saudi Pro League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T11:40:00.000Z",
-      "endTime": "2026-12-11T14:00:00.000Z",
-      "channel": "Al-Qadsiah vs Al-Fateh",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "homeTeam": "Al-Qadsiah",
-      "awayTeam": "Al-Fateh",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/56027/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/56023/image",
-      "teamA": {
-        "name": "Al-Qadsiah",
-        "logo": "https://img.sofascore.com/api/v1/team/56027/image"
-      },
-      "teamB": {
-        "name": "Al-Fateh",
-        "logo": "https://img.sofascore.com/api/v1/team/56023/image"
-      },
       "sources": []
     },
     {
-      "id": "1259",
-      "slug": "1259",
-      "title": "ONE Fighting Championship",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "ONE Fighting Championship",
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T13:30:45.000Z",
-      "endTime": "2026-12-11T17:55:55.000Z",
-      "channel": "ONE Fighting Championship",
-      "banner": "https://iili.io/BihxDjj.png",
-      "homeTeam": "Friday Fights",
-      "awayTeam": "Friday Fights",
-      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
-      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
-      "teamA": {
-        "name": "Friday Fights",
-        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
-      },
-      "teamB": {
-        "name": "Friday Fights",
-        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
-      },
-      "sources": []
-    },
-    {
-      "id": "21554",
-      "slug": "21554",
-      "title": "ILT International League T20",
+      "id": "22148",
+      "slug": "22148",
+      "title": "South Africa Women vs India Women",
       "sport": "Cricket",
       "sportEmoji": "🏏",
-      "eventType": "International League T20",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "eventType": "Test International, Women",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
       "status": "upcoming",
       "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T14:30:28.000Z",
-      "endTime": "2026-12-11T18:30:33.000Z",
-      "channel": "ILT International League T20",
-      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "homeTeam": "ILT T20",
-      "awayTeam": "ILT T20",
-      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "startTime": "2026-12-12T08:00:19.000Z",
+      "endTime": "2026-12-12T16:00:23.000Z",
+      "channel": "South Africa Women vs India Women",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "homeTeam": "South Africa Women",
+      "awayTeam": "India Women",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/213118/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/213119/image",
       "teamA": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+        "name": "South Africa Women",
+        "logo": "https://img.sofascore.com/api/v1/team/213118/image"
       },
       "teamB": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "sources": []
-    },
-    {
-      "id": "22428",
-      "slug": "22428",
-      "title": "Al-Kholood vs Al-Hilal",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Saudi Pro League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T14:50:00.000Z",
-      "endTime": "2026-12-11T17:10:00.000Z",
-      "channel": "Al-Kholood vs Al-Hilal",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "homeTeam": "Al-Kholood",
-      "awayTeam": "Al-Hilal",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/269199/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/21895/image",
-      "teamA": {
-        "name": "Al-Kholood",
-        "logo": "https://img.sofascore.com/api/v1/team/269199/image"
-      },
-      "teamB": {
-        "name": "Al-Hilal",
-        "logo": "https://img.sofascore.com/api/v1/team/21895/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22429",
-      "slug": "22429",
-      "title": "Çorum FK vs Amedspor",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Trendyol Süper Lig",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T17:00:00.000Z",
-      "endTime": "2026-12-11T19:20:00.000Z",
-      "channel": "Çorum FK vs Amedspor",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "homeTeam": "Çorum FK",
-      "awayTeam": "Amedspor",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/77629/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/207011/image",
-      "teamA": {
-        "name": "Çorum FK",
-        "logo": "https://img.sofascore.com/api/v1/team/77629/image"
-      },
-      "teamB": {
-        "name": "Amedspor",
-        "logo": "https://img.sofascore.com/api/v1/team/207011/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22430",
-      "slug": "22430",
-      "title": "Arminia Bielefeld vs 1. FC Kaiserslautern",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "2. Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T17:30:00.000Z",
-      "endTime": "2026-12-11T19:50:00.000Z",
-      "channel": "Arminia Bielefeld vs 1. FC Kaiserslautern",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "homeTeam": "Arminia Bielefeld",
-      "awayTeam": "1. FC Kaiserslautern",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2540/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2675/image",
-      "teamA": {
-        "name": "Arminia Bielefeld",
-        "logo": "https://img.sofascore.com/api/v1/team/2540/image"
-      },
-      "teamB": {
-        "name": "1. FC Kaiserslautern",
-        "logo": "https://img.sofascore.com/api/v1/team/2675/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22431",
-      "slug": "22431",
-      "title": "1. FC Magdeburg vs 1. FC Nürnberg",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "2. Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T17:30:00.000Z",
-      "endTime": "2026-12-11T19:50:00.000Z",
-      "channel": "1. FC Magdeburg vs 1. FC Nürnberg",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "homeTeam": "1. FC Magdeburg",
-      "awayTeam": "1. FC Nürnberg",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2591/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2523/image",
-      "teamA": {
-        "name": "1. FC Magdeburg",
-        "logo": "https://img.sofascore.com/api/v1/team/2591/image"
-      },
-      "teamB": {
-        "name": "1. FC Nürnberg",
-        "logo": "https://img.sofascore.com/api/v1/team/2523/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22427",
-      "slug": "22427",
-      "title": "Al-Ittihad vs Al-Ahli",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Saudi Pro League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T17:30:00.000Z",
-      "endTime": "2026-12-11T19:50:00.000Z",
-      "channel": "Al-Ittihad vs Al-Ahli",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "homeTeam": "Al-Ittihad",
-      "awayTeam": "Al-Ahli",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/34315/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/34469/image",
-      "teamA": {
-        "name": "Al-Ittihad",
-        "logo": "https://img.sofascore.com/api/v1/team/34315/image"
-      },
-      "teamB": {
-        "name": "Al-Ahli",
-        "logo": "https://img.sofascore.com/api/v1/team/34469/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22432",
-      "slug": "22432",
-      "title": "Hamburger SV vs FC Schalke 04",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T19:30:00.000Z",
-      "endTime": "2026-12-11T21:50:00.000Z",
-      "channel": "Hamburger SV vs FC Schalke 04",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "homeTeam": "Hamburger SV",
-      "awayTeam": "FC Schalke 04",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2676/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2530/image",
-      "teamA": {
-        "name": "Hamburger SV",
-        "logo": "https://img.sofascore.com/api/v1/team/2676/image"
-      },
-      "teamB": {
-        "name": "FC Schalke 04",
-        "logo": "https://img.sofascore.com/api/v1/team/2530/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22437",
-      "slug": "22437",
-      "title": "Almería vs Albacete Balompié",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T19:30:00.000Z",
-      "endTime": "2026-12-11T21:50:00.000Z",
-      "channel": "Almería vs Albacete Balompié",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Almería",
-      "awayTeam": "Albacete Balompié",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2858/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2848/image",
-      "teamA": {
-        "name": "Almería",
-        "logo": "https://img.sofascore.com/api/v1/team/2858/image"
-      },
-      "teamB": {
-        "name": "Albacete Balompié",
-        "logo": "https://img.sofascore.com/api/v1/team/2848/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22433",
-      "slug": "22433",
-      "title": "Udinese vs Frosinone",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T19:45:00.000Z",
-      "endTime": "2026-12-11T22:05:00.000Z",
-      "channel": "Udinese vs Frosinone",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "Udinese",
-      "awayTeam": "Frosinone",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2695/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2801/image",
-      "teamA": {
-        "name": "Udinese",
-        "logo": "https://img.sofascore.com/api/v1/team/2695/image"
-      },
-      "teamB": {
-        "name": "Frosinone",
-        "logo": "https://img.sofascore.com/api/v1/team/2801/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22435",
-      "slug": "22435",
-      "title": "AJ Auxerre vs Toulouse",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T19:45:00.000Z",
-      "endTime": "2026-12-11T22:05:00.000Z",
-      "channel": "AJ Auxerre vs Toulouse",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "AJ Auxerre",
-      "awayTeam": "Toulouse",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1646/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1681/image",
-      "teamA": {
-        "name": "AJ Auxerre",
-        "logo": "https://img.sofascore.com/api/v1/team/1646/image"
-      },
-      "teamB": {
-        "name": "Toulouse",
-        "logo": "https://img.sofascore.com/api/v1/team/1681/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22434",
-      "slug": "22434",
-      "title": "Elche vs Sevilla",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T20:00:00.000Z",
-      "endTime": "2026-12-11T22:20:00.000Z",
-      "channel": "Elche vs Sevilla",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Elche",
-      "awayTeam": "Sevilla",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2846/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2833/image",
-      "teamA": {
-        "name": "Elche",
-        "logo": "https://img.sofascore.com/api/v1/team/2846/image"
-      },
-      "teamB": {
-        "name": "Sevilla",
-        "logo": "https://img.sofascore.com/api/v1/team/2833/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22436",
-      "slug": "22436",
-      "title": "Bolton Wanderers vs Wrexham",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-11T20:00:00.000Z",
-      "endTime": "2026-12-11T22:20:00.000Z",
-      "channel": "Bolton Wanderers vs Wrexham",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "homeTeam": "Bolton Wanderers",
-      "awayTeam": "Wrexham",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/5/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/64/image",
-      "teamA": {
-        "name": "Bolton Wanderers",
-        "logo": "https://img.sofascore.com/api/v1/team/5/image"
-      },
-      "teamB": {
-        "name": "Wrexham",
-        "logo": "https://img.sofascore.com/api/v1/team/64/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "5",
-      "slug": "5",
-      "title": "SmackDown",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "Friday Night Smackdown",
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-12T00:00:12.000Z",
-      "endTime": "2026-12-12T03:00:16.000Z",
-      "channel": "SmackDown",
-      "banner": "https://iili.io/B60OM3Q.gif",
-      "homeTeam": "Friday Night Smackdown",
-      "awayTeam": "Friday Night Smackdown",
-      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
-      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
-      "teamA": {
-        "name": "Friday Night Smackdown",
-        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
-      },
-      "teamB": {
-        "name": "Friday Night Smackdown",
-        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
-      },
-      "sources": []
-    },
-    {
-      "id": "22230",
-      "slug": "22230",
-      "title": "New Zealand Women vs Bangladesh Women",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Twenty20 International Women",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-12T00:00:46.000Z",
-      "endTime": "2026-12-12T04:00:51.000Z",
-      "channel": "New Zealand Women vs Bangladesh Women",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "homeTeam": "New Zealand Women",
-      "awayTeam": "Bangladesh Women",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/213115/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187809/image",
-      "teamA": {
-        "name": "New Zealand Women",
-        "logo": "https://img.sofascore.com/api/v1/team/213115/image"
-      },
-      "teamB": {
-        "name": "Bangladesh Women",
-        "logo": "https://img.sofascore.com/api/v1/team/187809/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22438",
-      "slug": "22438",
-      "title": "Boston Celtics vs San Antonio Spurs",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-12T01:00:00.000Z",
-      "endTime": "2026-12-12T03:30:00.000Z",
-      "channel": "Boston Celtics vs San Antonio Spurs",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "San Antonio Spurs",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3422/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3429/image",
-      "teamA": {
-        "name": "Boston Celtics",
-        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
-      },
-      "teamB": {
-        "name": "San Antonio Spurs",
-        "logo": "https://img.sofascore.com/api/v1/team/3429/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22146",
-      "slug": "22146",
-      "title": "Australia vs New Zealand",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Trans-Tasman Trophy",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
-      "startTime": "2026-12-12T02:20:47.000Z",
-      "endTime": "2026-12-12T11:00:54.000Z",
-      "channel": "Australia vs New Zealand",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "homeTeam": "Australia",
-      "awayTeam": "New Zealand",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187746/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187755/image",
-      "teamA": {
-        "name": "Australia",
-        "logo": "https://img.sofascore.com/api/v1/team/187746/image"
-      },
-      "teamB": {
-        "name": "New Zealand",
-        "logo": "https://img.sofascore.com/api/v1/team/187755/image"
+        "name": "India Women",
+        "logo": "https://img.sofascore.com/api/v1/team/213119/image"
       },
       "sources": []
     },
@@ -697,6 +235,314 @@
       "sources": []
     },
     {
+      "id": "22473",
+      "slug": "22473",
+      "title": "Eintracht Braunschweig vs Karlsruher SC",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "2. Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:00:00.000Z",
+      "endTime": "2026-12-12T14:20:00.000Z",
+      "channel": "Eintracht Braunschweig vs Karlsruher SC",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "homeTeam": "Eintracht Braunschweig",
+      "awayTeam": "Karlsruher SC",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2557/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2553/image",
+      "teamA": {
+        "name": "Eintracht Braunschweig",
+        "logo": "https://img.sofascore.com/api/v1/team/2557/image"
+      },
+      "teamB": {
+        "name": "Karlsruher SC",
+        "logo": "https://img.sofascore.com/api/v1/team/2553/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22474",
+      "slug": "22474",
+      "title": "Hertha BSC vs Darmstadt 98",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "2. Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:00:00.000Z",
+      "endTime": "2026-12-12T14:20:00.000Z",
+      "channel": "Hertha BSC vs Darmstadt 98",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "homeTeam": "Hertha BSC",
+      "awayTeam": "Darmstadt 98",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2528/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2576/image",
+      "teamA": {
+        "name": "Hertha BSC",
+        "logo": "https://img.sofascore.com/api/v1/team/2528/image"
+      },
+      "teamB": {
+        "name": "Darmstadt 98",
+        "logo": "https://img.sofascore.com/api/v1/team/2576/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22476",
+      "slug": "22476",
+      "title": "Holstein Kiel vs Hannover 96",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "2. Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:00:00.000Z",
+      "endTime": "2026-12-12T14:20:00.000Z",
+      "channel": "Holstein Kiel vs Hannover 96",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "homeTeam": "Holstein Kiel",
+      "awayTeam": "Hannover 96",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2573/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2541/image",
+      "teamA": {
+        "name": "Holstein Kiel",
+        "logo": "https://img.sofascore.com/api/v1/team/2573/image"
+      },
+      "teamB": {
+        "name": "Hannover 96",
+        "logo": "https://img.sofascore.com/api/v1/team/2541/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22464",
+      "slug": "22464",
+      "title": "Queens Park Rangers vs Watford",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:30:00.000Z",
+      "endTime": "2026-12-12T14:50:00.000Z",
+      "channel": "Queens Park Rangers vs Watford",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Queens Park Rangers",
+      "awayTeam": "Watford",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/24/image",
+      "teamA": {
+        "name": "Queens Park Rangers",
+        "logo": "https://img.sofascore.com/api/v1/team/1/image"
+      },
+      "teamB": {
+        "name": "Watford",
+        "logo": "https://img.sofascore.com/api/v1/team/24/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22465",
+      "slug": "22465",
+      "title": "Stoke City vs West Bromwich Albion",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:30:00.000Z",
+      "endTime": "2026-12-12T14:50:00.000Z",
+      "channel": "Stoke City vs West Bromwich Albion",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Stoke City",
+      "awayTeam": "West Bromwich Albion",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/29/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/8/image",
+      "teamA": {
+        "name": "Stoke City",
+        "logo": "https://img.sofascore.com/api/v1/team/29/image"
+      },
+      "teamB": {
+        "name": "West Bromwich Albion",
+        "logo": "https://img.sofascore.com/api/v1/team/8/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22463",
+      "slug": "22463",
+      "title": "Preston North End vs Middlesbrough",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:30:00.000Z",
+      "endTime": "2026-12-12T14:50:00.000Z",
+      "channel": "Preston North End vs Middlesbrough",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Preston North End",
+      "awayTeam": "Middlesbrough",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/21/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/36/image",
+      "teamA": {
+        "name": "Preston North End",
+        "logo": "https://img.sofascore.com/api/v1/team/21/image"
+      },
+      "teamB": {
+        "name": "Middlesbrough",
+        "logo": "https://img.sofascore.com/api/v1/team/36/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22460",
+      "slug": "22460",
+      "title": "Neom SC vs Al-Taawoun",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Saudi Pro League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T12:40:00.000Z",
+      "endTime": "2026-12-12T15:00:00.000Z",
+      "channel": "Neom SC vs Al-Taawoun",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "homeTeam": "Neom SC",
+      "awayTeam": "Al-Taawoun",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/530631/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/56021/image",
+      "teamA": {
+        "name": "Neom SC",
+        "logo": "https://img.sofascore.com/api/v1/team/530631/image"
+      },
+      "teamB": {
+        "name": "Al-Taawoun",
+        "logo": "https://img.sofascore.com/api/v1/team/56021/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22482",
+      "slug": "22482",
+      "title": "Leganés vs AD Ceuta",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T13:00:00.000Z",
+      "endTime": "2026-12-12T15:20:00.000Z",
+      "channel": "Leganés vs AD Ceuta",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "Leganés",
+      "awayTeam": "AD Ceuta",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2845/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2869/image",
+      "teamA": {
+        "name": "Leganés",
+        "logo": "https://img.sofascore.com/api/v1/team/2845/image"
+      },
+      "teamB": {
+        "name": "AD Ceuta",
+        "logo": "https://img.sofascore.com/api/v1/team/2869/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22451",
+      "slug": "22451",
+      "title": "Levante UD vs Deportivo Alavés",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T13:00:00.000Z",
+      "endTime": "2026-12-12T15:20:00.000Z",
+      "channel": "Levante UD vs Deportivo Alavés",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Levante UD",
+      "awayTeam": "Deportivo Alavés",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2849/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2885/image",
+      "teamA": {
+        "name": "Levante UD",
+        "logo": "https://img.sofascore.com/api/v1/team/2849/image"
+      },
+      "teamB": {
+        "name": "Deportivo Alavés",
+        "logo": "https://img.sofascore.com/api/v1/team/2885/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22486",
+      "slug": "22486",
+      "title": "Alanyaspor vs Samsunspor",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Trendyol Süper Lig",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T13:00:00.000Z",
+      "endTime": "2026-12-12T15:20:00.000Z",
+      "channel": "Alanyaspor vs Samsunspor",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "homeTeam": "Alanyaspor",
+      "awayTeam": "Samsunspor",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/6362/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3053/image",
+      "teamA": {
+        "name": "Alanyaspor",
+        "logo": "https://img.sofascore.com/api/v1/team/6362/image"
+      },
+      "teamB": {
+        "name": "Samsunspor",
+        "logo": "https://img.sofascore.com/api/v1/team/3053/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22448",
+      "slug": "22448",
+      "title": "Cagliari vs Venezia",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Serie A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:00:00.000Z",
+      "endTime": "2026-12-12T16:20:00.000Z",
+      "channel": "Cagliari vs Venezia",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Venezia",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2719/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2688/image",
+      "teamA": {
+        "name": "Cagliari",
+        "logo": "https://img.sofascore.com/api/v1/team/2719/image"
+      },
+      "teamB": {
+        "name": "Venezia",
+        "logo": "https://img.sofascore.com/api/v1/team/2688/image"
+      },
+      "sources": []
+    },
+    {
       "id": "10371",
       "slug": "10371",
       "title": "Indian Super League ISL",
@@ -725,6 +571,566 @@
       "sources": []
     },
     {
+      "id": "22461",
+      "slug": "22461",
+      "title": "Al-Ettifaq vs Al-Hazem",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Saudi Pro League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:25:00.000Z",
+      "endTime": "2026-12-12T16:45:00.000Z",
+      "channel": "Al-Ettifaq vs Al-Hazem",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "homeTeam": "Al-Ettifaq",
+      "awayTeam": "Al-Hazem",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/34318/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/168086/image",
+      "teamA": {
+        "name": "Al-Ettifaq",
+        "logo": "https://img.sofascore.com/api/v1/team/34318/image"
+      },
+      "teamB": {
+        "name": "Al-Hazem",
+        "logo": "https://img.sofascore.com/api/v1/team/168086/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22439",
+      "slug": "22439",
+      "title": "1. FC Köln vs RB Leipzig",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:30:00.000Z",
+      "endTime": "2026-12-12T16:50:00.000Z",
+      "channel": "1. FC Köln vs RB Leipzig",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "RB Leipzig",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2671/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/36360/image",
+      "teamA": {
+        "name": "1. FC Köln",
+        "logo": "https://img.sofascore.com/api/v1/team/2671/image"
+      },
+      "teamB": {
+        "name": "RB Leipzig",
+        "logo": "https://img.sofascore.com/api/v1/team/36360/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22440",
+      "slug": "22440",
+      "title": "Borussia Dortmund vs FC Augsburg",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:30:00.000Z",
+      "endTime": "2026-12-12T16:50:00.000Z",
+      "channel": "Borussia Dortmund vs FC Augsburg",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "FC Augsburg",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2673/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2600/image",
+      "teamA": {
+        "name": "Borussia Dortmund",
+        "logo": "https://img.sofascore.com/api/v1/team/2673/image"
+      },
+      "teamB": {
+        "name": "FC Augsburg",
+        "logo": "https://img.sofascore.com/api/v1/team/2600/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22441",
+      "slug": "22441",
+      "title": "SC Paderborn 07 vs SV 07 Elversberg",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:30:00.000Z",
+      "endTime": "2026-12-12T16:50:00.000Z",
+      "channel": "SC Paderborn 07 vs SV 07 Elversberg",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "SV 07 Elversberg",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2561/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2598/image",
+      "teamA": {
+        "name": "SC Paderborn 07",
+        "logo": "https://img.sofascore.com/api/v1/team/2561/image"
+      },
+      "teamB": {
+        "name": "SV 07 Elversberg",
+        "logo": "https://img.sofascore.com/api/v1/team/2598/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22442",
+      "slug": "22442",
+      "title": "VfB Stuttgart vs 1. FC Union Berlin",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:30:00.000Z",
+      "endTime": "2026-12-12T16:50:00.000Z",
+      "channel": "VfB Stuttgart vs 1. FC Union Berlin",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "1. FC Union Berlin",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2677/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2547/image",
+      "teamA": {
+        "name": "VfB Stuttgart",
+        "logo": "https://img.sofascore.com/api/v1/team/2677/image"
+      },
+      "teamB": {
+        "name": "1. FC Union Berlin",
+        "logo": "https://img.sofascore.com/api/v1/team/2547/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "21554",
+      "slug": "21554",
+      "title": "ILT International League T20",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "International League T20",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T14:30:18.000Z",
+      "endTime": "2026-12-12T18:30:24.000Z",
+      "channel": "ILT International League T20",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "homeTeam": "ILT T20",
+      "awayTeam": "ILT T20",
+      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "teamA": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "teamB": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "sources": []
+    },
+    {
+      "id": "22444",
+      "slug": "22444",
+      "title": "Fulham vs Brentford",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Premier League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Fulham vs Brentford",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brentford",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/43/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/50/image",
+      "teamA": {
+        "name": "Fulham",
+        "logo": "https://img.sofascore.com/api/v1/team/43/image"
+      },
+      "teamB": {
+        "name": "Brentford",
+        "logo": "https://img.sofascore.com/api/v1/team/50/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22445",
+      "slug": "22445",
+      "title": "Ipswich Town vs Newcastle United",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Premier League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Ipswich Town vs Newcastle United",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Newcastle United",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/32/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/39/image",
+      "teamA": {
+        "name": "Ipswich Town",
+        "logo": "https://img.sofascore.com/api/v1/team/32/image"
+      },
+      "teamB": {
+        "name": "Newcastle United",
+        "logo": "https://img.sofascore.com/api/v1/team/39/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22446",
+      "slug": "22446",
+      "title": "Liverpool FC vs Leeds United",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Premier League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Liverpool FC vs Leeds United",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "homeTeam": "Liverpool FC",
+      "awayTeam": "Leeds United",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/44/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/34/image",
+      "teamA": {
+        "name": "Liverpool FC",
+        "logo": "https://img.sofascore.com/api/v1/team/44/image"
+      },
+      "teamB": {
+        "name": "Leeds United",
+        "logo": "https://img.sofascore.com/api/v1/team/34/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22468",
+      "slug": "22468",
+      "title": "Charlton Athletic vs Swansea City",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Charlton Athletic vs Swansea City",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Charlton Athletic",
+      "awayTeam": "Swansea City",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/47/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/74/image",
+      "teamA": {
+        "name": "Charlton Athletic",
+        "logo": "https://img.sofascore.com/api/v1/team/47/image"
+      },
+      "teamB": {
+        "name": "Swansea City",
+        "logo": "https://img.sofascore.com/api/v1/team/74/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22467",
+      "slug": "22467",
+      "title": "Cardiff City vs Southampton",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Cardiff City vs Southampton",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Cardiff City",
+      "awayTeam": "Southampton",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/61/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/45/image",
+      "teamA": {
+        "name": "Cardiff City",
+        "logo": "https://img.sofascore.com/api/v1/team/61/image"
+      },
+      "teamB": {
+        "name": "Southampton",
+        "logo": "https://img.sofascore.com/api/v1/team/45/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22466",
+      "slug": "22466",
+      "title": "Blackburn Rovers vs Derby County",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Blackburn Rovers vs Derby County",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Blackburn Rovers",
+      "awayTeam": "Derby County",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/46/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/27/image",
+      "teamA": {
+        "name": "Blackburn Rovers",
+        "logo": "https://img.sofascore.com/api/v1/team/46/image"
+      },
+      "teamB": {
+        "name": "Derby County",
+        "logo": "https://img.sofascore.com/api/v1/team/27/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22469",
+      "slug": "22469",
+      "title": "Portsmouth vs Birmingham City",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Portsmouth vs Birmingham City",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Portsmouth",
+      "awayTeam": "Birmingham City",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/9/image",
+      "teamA": {
+        "name": "Portsmouth",
+        "logo": "https://img.sofascore.com/api/v1/team/2/image"
+      },
+      "teamB": {
+        "name": "Birmingham City",
+        "logo": "https://img.sofascore.com/api/v1/team/9/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22470",
+      "slug": "22470",
+      "title": "Sheffield United vs Burnley",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Sheffield United vs Burnley",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Sheffield United",
+      "awayTeam": "Burnley",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/15/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/6/image",
+      "teamA": {
+        "name": "Sheffield United",
+        "logo": "https://img.sofascore.com/api/v1/team/15/image"
+      },
+      "teamB": {
+        "name": "Burnley",
+        "logo": "https://img.sofascore.com/api/v1/team/6/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22471",
+      "slug": "22471",
+      "title": "West Ham United vs Bristol City",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "West Ham United vs Bristol City",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "West Ham United",
+      "awayTeam": "Bristol City",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/37/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/58/image",
+      "teamA": {
+        "name": "West Ham United",
+        "logo": "https://img.sofascore.com/api/v1/team/37/image"
+      },
+      "teamB": {
+        "name": "Bristol City",
+        "logo": "https://img.sofascore.com/api/v1/team/58/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22472",
+      "slug": "22472",
+      "title": "Wolverhampton vs Millwall",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:00:00.000Z",
+      "endTime": "2026-12-12T17:20:00.000Z",
+      "channel": "Wolverhampton vs Millwall",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "homeTeam": "Wolverhampton",
+      "awayTeam": "Millwall",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/25/image",
+      "teamA": {
+        "name": "Wolverhampton",
+        "logo": "https://img.sofascore.com/api/v1/team/3/image"
+      },
+      "teamB": {
+        "name": "Millwall",
+        "logo": "https://img.sofascore.com/api/v1/team/25/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22483",
+      "slug": "22483",
+      "title": "Cádiz vs CE Sabadell",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:15:00.000Z",
+      "endTime": "2026-12-12T17:35:00.000Z",
+      "channel": "Cádiz vs CE Sabadell",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "Cádiz",
+      "awayTeam": "CE Sabadell",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4488/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/24335/image",
+      "teamA": {
+        "name": "Cádiz",
+        "logo": "https://img.sofascore.com/api/v1/team/4488/image"
+      },
+      "teamB": {
+        "name": "CE Sabadell",
+        "logo": "https://img.sofascore.com/api/v1/team/24335/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22452",
+      "slug": "22452",
+      "title": "Villarreal vs Rayo Vallecano",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:15:00.000Z",
+      "endTime": "2026-12-12T17:35:00.000Z",
+      "channel": "Villarreal vs Rayo Vallecano",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Rayo Vallecano",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2819/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2818/image",
+      "teamA": {
+        "name": "Villarreal",
+        "logo": "https://img.sofascore.com/api/v1/team/2819/image"
+      },
+      "teamB": {
+        "name": "Rayo Vallecano",
+        "logo": "https://img.sofascore.com/api/v1/team/2818/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22477",
+      "slug": "22477",
+      "title": "FC Utrecht vs Fortuna Sittard",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "VriendenLoterij Eredivisie",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T15:30:00.000Z",
+      "endTime": "2026-12-12T17:50:00.000Z",
+      "channel": "FC Utrecht vs Fortuna Sittard",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "homeTeam": "FC Utrecht",
+      "awayTeam": "Fortuna Sittard",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2948/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2957/image",
+      "teamA": {
+        "name": "FC Utrecht",
+        "logo": "https://img.sofascore.com/api/v1/team/2948/image"
+      },
+      "teamB": {
+        "name": "Fortuna Sittard",
+        "logo": "https://img.sofascore.com/api/v1/team/2957/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22487",
+      "slug": "22487",
+      "title": "Eyüpspor vs Galatasaray",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Trendyol Süper Lig",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T16:00:00.000Z",
+      "endTime": "2026-12-12T18:20:00.000Z",
+      "channel": "Eyüpspor vs Galatasaray",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "homeTeam": "Eyüpspor",
+      "awayTeam": "Galatasaray",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/7040/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3061/image",
+      "teamA": {
+        "name": "Eyüpspor",
+        "logo": "https://img.sofascore.com/api/v1/team/7040/image"
+      },
+      "teamB": {
+        "name": "Galatasaray",
+        "logo": "https://img.sofascore.com/api/v1/team/3061/image"
+      },
+      "sources": []
+    },
+    {
       "id": "21178",
       "slug": "21178",
       "title": "South Africa vs Bangladesh",
@@ -749,6 +1155,566 @@
       "teamB": {
         "name": "Bangladesh",
         "logo": "https://img.sofascore.com/api/v1/team/187744/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22455",
+      "slug": "22455",
+      "title": "Paris Saint-Germain vs Paris FC",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Ligue 1",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T16:15:00.000Z",
+      "endTime": "2026-12-12T18:35:00.000Z",
+      "channel": "Paris Saint-Germain vs Paris FC",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Paris FC",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1644/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/6070/image",
+      "teamA": {
+        "name": "Paris Saint-Germain",
+        "logo": "https://img.sofascore.com/api/v1/team/1644/image"
+      },
+      "teamB": {
+        "name": "Paris FC",
+        "logo": "https://img.sofascore.com/api/v1/team/6070/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22449",
+      "slug": "22449",
+      "title": "Lecce vs Sassuolo",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Serie A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:00:00.000Z",
+      "endTime": "2026-12-12T19:20:00.000Z",
+      "channel": "Lecce vs Sassuolo",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "homeTeam": "Lecce",
+      "awayTeam": "Sassuolo",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2689/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2793/image",
+      "teamA": {
+        "name": "Lecce",
+        "logo": "https://img.sofascore.com/api/v1/team/2689/image"
+      },
+      "teamB": {
+        "name": "Sassuolo",
+        "logo": "https://img.sofascore.com/api/v1/team/2793/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22488",
+      "slug": "22488",
+      "title": "Palmeiras vs Mamelodi Sundowns",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "FIFA Intercontinental Cup",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:00:00.000Z",
+      "endTime": "2026-12-12T19:20:00.000Z",
+      "channel": "Palmeiras vs Mamelodi Sundowns",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+      "homeTeam": "Palmeiras",
+      "awayTeam": "Mamelodi Sundowns",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1963/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/7665/image",
+      "teamA": {
+        "name": "Palmeiras",
+        "logo": "https://img.sofascore.com/api/v1/team/1963/image"
+      },
+      "teamB": {
+        "name": "Mamelodi Sundowns",
+        "logo": "https://img.sofascore.com/api/v1/team/7665/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22462",
+      "slug": "22462",
+      "title": "Al-Nassr vs Al-Shabab",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Saudi Pro League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:30:00.000Z",
+      "endTime": "2026-12-12T19:50:00.000Z",
+      "channel": "Al-Nassr vs Al-Shabab",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "homeTeam": "Al-Nassr",
+      "awayTeam": "Al-Shabab",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/23400/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/34313/image",
+      "teamA": {
+        "name": "Al-Nassr",
+        "logo": "https://img.sofascore.com/api/v1/team/23400/image"
+      },
+      "teamB": {
+        "name": "Al-Shabab",
+        "logo": "https://img.sofascore.com/api/v1/team/34313/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22443",
+      "slug": "22443",
+      "title": "Borussia M'gladbach vs Eintracht Frankfurt",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:30:00.000Z",
+      "endTime": "2026-12-12T19:50:00.000Z",
+      "channel": "Borussia M'gladbach vs Eintracht Frankfurt",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "homeTeam": "Borussia M'gladbach",
+      "awayTeam": "Eintracht Frankfurt",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2527/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2674/image",
+      "teamA": {
+        "name": "Borussia M'gladbach",
+        "logo": "https://img.sofascore.com/api/v1/team/2527/image"
+      },
+      "teamB": {
+        "name": "Eintracht Frankfurt",
+        "logo": "https://img.sofascore.com/api/v1/team/2674/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22447",
+      "slug": "22447",
+      "title": "Manchester City vs Chelsea",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Premier League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:30:00.000Z",
+      "endTime": "2026-12-12T19:50:00.000Z",
+      "channel": "Manchester City vs Chelsea",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Chelsea",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/17/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/38/image",
+      "teamA": {
+        "name": "Manchester City",
+        "logo": "https://img.sofascore.com/api/v1/team/17/image"
+      },
+      "teamB": {
+        "name": "Chelsea",
+        "logo": "https://img.sofascore.com/api/v1/team/38/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22453",
+      "slug": "22453",
+      "title": "Málaga CF vs FC Barcelona",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:30:00.000Z",
+      "endTime": "2026-12-12T19:50:00.000Z",
+      "channel": "Málaga CF vs FC Barcelona",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Málaga CF",
+      "awayTeam": "FC Barcelona",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2830/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2817/image",
+      "teamA": {
+        "name": "Málaga CF",
+        "logo": "https://img.sofascore.com/api/v1/team/2830/image"
+      },
+      "teamB": {
+        "name": "FC Barcelona",
+        "logo": "https://img.sofascore.com/api/v1/team/2817/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22484",
+      "slug": "22484",
+      "title": "Real Oviedo vs Real Sociedad B",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:30:00.000Z",
+      "endTime": "2026-12-12T19:50:00.000Z",
+      "channel": "Real Oviedo vs Real Sociedad B",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "Real Oviedo",
+      "awayTeam": "Real Sociedad B",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2851/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/24360/image",
+      "teamA": {
+        "name": "Real Oviedo",
+        "logo": "https://img.sofascore.com/api/v1/team/2851/image"
+      },
+      "teamB": {
+        "name": "Real Sociedad B",
+        "logo": "https://img.sofascore.com/api/v1/team/24360/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22478",
+      "slug": "22478",
+      "title": "SC Heerenveen vs Go Ahead Eagles",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "VriendenLoterij Eredivisie",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T17:45:00.000Z",
+      "endTime": "2026-12-12T20:05:00.000Z",
+      "channel": "SC Heerenveen vs Go Ahead Eagles",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "homeTeam": "SC Heerenveen",
+      "awayTeam": "Go Ahead Eagles",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2964/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2979/image",
+      "teamA": {
+        "name": "SC Heerenveen",
+        "logo": "https://img.sofascore.com/api/v1/team/2964/image"
+      },
+      "teamB": {
+        "name": "Go Ahead Eagles",
+        "logo": "https://img.sofascore.com/api/v1/team/2979/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22481",
+      "slug": "22481",
+      "title": "CS Marítimo vs Rio Ave",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Liga Portugal Betclic",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T18:00:00.000Z",
+      "endTime": "2026-12-12T20:20:00.000Z",
+      "channel": "CS Marítimo vs Rio Ave",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "homeTeam": "CS Marítimo",
+      "awayTeam": "Rio Ave",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3007/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3036/image",
+      "teamA": {
+        "name": "CS Marítimo",
+        "logo": "https://img.sofascore.com/api/v1/team/3007/image"
+      },
+      "teamB": {
+        "name": "Rio Ave",
+        "logo": "https://img.sofascore.com/api/v1/team/3036/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22475",
+      "slug": "22475",
+      "title": "SG Dynamo Dresden vs Energie Cottbus",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "2. Bundesliga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T19:30:00.000Z",
+      "endTime": "2026-12-12T21:50:00.000Z",
+      "channel": "SG Dynamo Dresden vs Energie Cottbus",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "homeTeam": "SG Dynamo Dresden",
+      "awayTeam": "Energie Cottbus",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2595/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2532/image",
+      "teamA": {
+        "name": "SG Dynamo Dresden",
+        "logo": "https://img.sofascore.com/api/v1/team/2595/image"
+      },
+      "teamB": {
+        "name": "Energie Cottbus",
+        "logo": "https://img.sofascore.com/api/v1/team/2532/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22459",
+      "slug": "22459",
+      "title": "OGC Nice vs RC Lens",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Ligue 1",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T19:45:00.000Z",
+      "endTime": "2026-12-12T22:05:00.000Z",
+      "channel": "OGC Nice vs RC Lens",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "homeTeam": "OGC Nice",
+      "awayTeam": "RC Lens",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1661/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1648/image",
+      "teamA": {
+        "name": "OGC Nice",
+        "logo": "https://img.sofascore.com/api/v1/team/1661/image"
+      },
+      "teamB": {
+        "name": "RC Lens",
+        "logo": "https://img.sofascore.com/api/v1/team/1648/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22458",
+      "slug": "22458",
+      "title": "Le Havre vs Le Mans",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Ligue 1",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T19:45:00.000Z",
+      "endTime": "2026-12-12T22:05:00.000Z",
+      "channel": "Le Havre vs Le Mans",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "homeTeam": "Le Havre",
+      "awayTeam": "Le Mans",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1662/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1672/image",
+      "teamA": {
+        "name": "Le Havre",
+        "logo": "https://img.sofascore.com/api/v1/team/1662/image"
+      },
+      "teamB": {
+        "name": "Le Mans",
+        "logo": "https://img.sofascore.com/api/v1/team/1672/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22450",
+      "slug": "22450",
+      "title": "Como vs Bologna",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Serie A",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T19:45:00.000Z",
+      "endTime": "2026-12-12T22:05:00.000Z",
+      "channel": "Como vs Bologna",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "homeTeam": "Como",
+      "awayTeam": "Bologna",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2704/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2685/image",
+      "teamA": {
+        "name": "Como",
+        "logo": "https://img.sofascore.com/api/v1/team/2704/image"
+      },
+      "teamB": {
+        "name": "Bologna",
+        "logo": "https://img.sofascore.com/api/v1/team/2685/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22456",
+      "slug": "22456",
+      "title": "Angers vs RC Strasbourg",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Ligue 1",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T19:45:00.000Z",
+      "endTime": "2026-12-12T22:05:00.000Z",
+      "channel": "Angers vs RC Strasbourg",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "homeTeam": "Angers",
+      "awayTeam": "RC Strasbourg",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1684/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1659/image",
+      "teamA": {
+        "name": "Angers",
+        "logo": "https://img.sofascore.com/api/v1/team/1684/image"
+      },
+      "teamB": {
+        "name": "RC Strasbourg",
+        "logo": "https://img.sofascore.com/api/v1/team/1659/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22457",
+      "slug": "22457",
+      "title": "Stade Brestois vs Troyes",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Ligue 1",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T19:45:00.000Z",
+      "endTime": "2026-12-12T22:05:00.000Z",
+      "channel": "Stade Brestois vs Troyes",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "homeTeam": "Stade Brestois",
+      "awayTeam": "Troyes",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1715/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1652/image",
+      "teamA": {
+        "name": "Stade Brestois",
+        "logo": "https://img.sofascore.com/api/v1/team/1715/image"
+      },
+      "teamB": {
+        "name": "Troyes",
+        "logo": "https://img.sofascore.com/api/v1/team/1652/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22454",
+      "slug": "22454",
+      "title": "Real Betis vs Real Racing Club",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T20:00:00.000Z",
+      "endTime": "2026-12-12T22:20:00.000Z",
+      "channel": "Real Betis vs Real Racing Club",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Real Racing Club",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2816/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2835/image",
+      "teamA": {
+        "name": "Real Betis",
+        "logo": "https://img.sofascore.com/api/v1/team/2816/image"
+      },
+      "teamB": {
+        "name": "Real Racing Club",
+        "logo": "https://img.sofascore.com/api/v1/team/2835/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22479",
+      "slug": "22479",
+      "title": "PEC Zwolle vs Excelsior",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "VriendenLoterij Eredivisie",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T20:00:00.000Z",
+      "endTime": "2026-12-12T22:20:00.000Z",
+      "channel": "PEC Zwolle vs Excelsior",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "homeTeam": "PEC Zwolle",
+      "awayTeam": "Excelsior",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2971/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2967/image",
+      "teamA": {
+        "name": "PEC Zwolle",
+        "logo": "https://img.sofascore.com/api/v1/team/2971/image"
+      },
+      "teamB": {
+        "name": "Excelsior",
+        "logo": "https://img.sofascore.com/api/v1/team/2967/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22485",
+      "slug": "22485",
+      "title": "UD Las Palmas vs Celta Fortuna",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T20:00:00.000Z",
+      "endTime": "2026-12-12T22:20:00.000Z",
+      "channel": "UD Las Palmas vs Celta Fortuna",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "UD Las Palmas",
+      "awayTeam": "Celta Fortuna",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/6577/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/24336/image",
+      "teamA": {
+        "name": "UD Las Palmas",
+        "logo": "https://img.sofascore.com/api/v1/team/6577/image"
+      },
+      "teamB": {
+        "name": "Celta Fortuna",
+        "logo": "https://img.sofascore.com/api/v1/team/24336/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22480",
+      "slug": "22480",
+      "title": "Gil Vicente vs Sporting CP",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Liga Portugal Betclic",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-12T20:30:00.000Z",
+      "endTime": "2026-12-12T22:50:00.000Z",
+      "channel": "Gil Vicente vs Sporting CP",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "homeTeam": "Gil Vicente",
+      "awayTeam": "Sporting CP",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3010/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3001/image",
+      "teamA": {
+        "name": "Gil Vicente",
+        "logo": "https://img.sofascore.com/api/v1/team/3010/image"
+      },
+      "teamB": {
+        "name": "Sporting CP",
+        "logo": "https://img.sofascore.com/api/v1/team/3001/image"
       },
       "sources": []
     },
@@ -865,6 +1831,34 @@
       "sources": []
     },
     {
+      "id": "22230",
+      "slug": "22230",
+      "title": "New Zealand Women vs Bangladesh Women",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Twenty20 International Women",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T03:00:46.000Z",
+      "endTime": "2026-12-15T07:00:47.000Z",
+      "channel": "New Zealand Women vs Bangladesh Women",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "homeTeam": "New Zealand Women",
+      "awayTeam": "Bangladesh Women",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/213115/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187809/image",
+      "teamA": {
+        "name": "New Zealand Women",
+        "logo": "https://img.sofascore.com/api/v1/team/213115/image"
+      },
+      "teamB": {
+        "name": "Bangladesh Women",
+        "logo": "https://img.sofascore.com/api/v1/team/187809/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22367",
       "slug": "22367",
       "title": "Sri Lanka Women vs Australia Women",
@@ -947,7 +1941,92 @@
         "logo": "https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png"
       },
       "sources": []
+    },
+    {
+      "id": "1259",
+      "slug": "1259",
+      "title": "ONE Fighting Championship",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "ONE Fighting Championship",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-18T13:30:39.000Z",
+      "endTime": "2026-12-18T17:55:46.000Z",
+      "channel": "ONE Fighting Championship",
+      "banner": "https://iili.io/BihxDjj.png",
+      "homeTeam": "Friday Fights",
+      "awayTeam": "Friday Fights",
+      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
+      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png",
+      "teamA": {
+        "name": "Friday Fights",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
+      },
+      "teamB": {
+        "name": "Friday Fights",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png"
+      },
+      "sources": []
+    },
+    {
+      "id": "5",
+      "slug": "5",
+      "title": "SmackDown",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "Friday Night Smackdown",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-19T00:00:05.000Z",
+      "endTime": "2026-12-19T03:00:10.000Z",
+      "channel": "SmackDown",
+      "banner": "https://iili.io/B60OM3Q.gif",
+      "homeTeam": "Friday Night Smackdown",
+      "awayTeam": "Friday Night Smackdown",
+      "homeLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
+      "awayLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
+      "teamA": {
+        "name": "Friday Night Smackdown",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
+      },
+      "teamB": {
+        "name": "Friday Night Smackdown",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
+      },
+      "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22438",
+      "slug": "22438",
+      "title": "Boston Celtics vs San Antonio Spurs",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T01:00:00.000Z",
+      "endTime": "2026-12-12T03:30:00.000Z",
+      "channel": "Boston Celtics vs San Antonio Spurs",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "San Antonio Spurs",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3422/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3429/image",
+      "teamA": {
+        "name": "Boston Celtics",
+        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
+      },
+      "teamB": {
+        "name": "San Antonio Spurs",
+        "logo": "https://img.sofascore.com/api/v1/team/3429/image"
+      },
+      "sources": []
+    }
+  ]
 }
