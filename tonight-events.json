@@ -2,325 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:45:23 PM 12-12-2026",
-  "fetched_at_utc": "2026-12-12T21:45:23.205794Z",
-  "count": 85,
-  "liveCount": 10,
-  "upcomingCount": 75,
+  "last_update_time": "10:00:32 PM 12-12-2026",
+  "fetched_at_utc": "2026-12-12T22:00:32.412996Z",
+  "count": 80,
+  "liveCount": 6,
+  "upcomingCount": 74,
   "recentCount": 0,
   "live": [
-    {
-      "id": "22459",
-      "slug": "22459",
-      "title": "OGC Nice vs RC Lens",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T19:45:00.000Z",
-      "endTime": "2026-12-12T22:05:00.000Z",
-      "channel": "OGC Nice vs RC Lens",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "OGC Nice",
-      "awayTeam": "RC Lens",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1661/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1648/image",
-      "teamA": {
-        "name": "OGC Nice",
-        "logo": "https://img.sofascore.com/api/v1/team/1661/image"
-      },
-      "teamB": {
-        "name": "RC Lens",
-        "logo": "https://img.sofascore.com/api/v1/team/1648/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66jjgduqfn/out/v1/835289e88bf545409aea6a773367d11f/cenc.mpd",
-          "clearKeys": {
-            "42c3e00db1dd20e09a556dae5b5e7327": "db7ae0e97b4d5aed8afdab79f5a66897"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "74cbe15488783fab07ff8c702fabafcd": "bb607803a49c2d6104f845e7886c971c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/YFFFAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22458",
-      "slug": "22458",
-      "title": "Le Havre vs Le Mans",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T19:45:00.000Z",
-      "endTime": "2026-12-12T22:05:00.000Z",
-      "channel": "Le Havre vs Le Mans",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Le Havre",
-      "awayTeam": "Le Mans",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1662/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1672/image",
-      "teamA": {
-        "name": "Le Havre",
-        "logo": "https://img.sofascore.com/api/v1/team/1662/image"
-      },
-      "teamB": {
-        "name": "Le Mans",
-        "logo": "https://img.sofascore.com/api/v1/team/1672/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v4ri0nilxx/out/v1/25ba7828f8a344c1a4d0406c7362d546/cenc.mpd",
-          "clearKeys": {
-            "26232b58325bc48d18931b6c97113971": "15b55cbaaad78028ceaed1b6bda4b6c0"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/YFFFAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22450",
-      "slug": "22450",
-      "title": "Como vs Bologna",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T19:45:00.000Z",
-      "endTime": "2026-12-12T22:05:00.000Z",
-      "channel": "Como vs Bologna",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "Como",
-      "awayTeam": "Bologna",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2704/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2685/image",
-      "teamA": {
-        "name": "Como",
-        "logo": "https://img.sofascore.com/api/v1/team/2704/image"
-      },
-      "teamB": {
-        "name": "Bologna",
-        "logo": "https://img.sofascore.com/api/v1/team/2685/image"
-      },
-      "sources": [
-        {
-          "title": "PARAMOUNT+ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zm2h3us5uc/out/v1/44dc90d30b4a45898795101c5d4754c4/cenc.mpd",
-          "clearKeys": {
-            "e9b3c9d98d1d6cbea1f234df85f39718": "f8ef71eef2db825325e60123ee23bde2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FUBO SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-          "clearKeys": {
-            "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "DAZN ITALIA FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clz3k7ano8/out/v1/2447e20cead64f5aad34b408df662e81/cenc.mpd",
-          "clearKeys": {
-            "aad2a9ae57afb9f0a3b8a251a2924323": "52517472d2a6b2dac6087567be468908"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SPORT 1 CZ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "clearKeys": {
-            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "CBS SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
-          "clearKeys": {
-            "d9623774ac5c8c351aafe97c5fe70267": "5164e6d05164a2d65fa8fcc962aa4861"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62438/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/YFFFAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22456",
-      "slug": "22456",
-      "title": "Angers vs RC Strasbourg",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T19:45:00.000Z",
-      "endTime": "2026-12-12T22:05:00.000Z",
-      "channel": "Angers vs RC Strasbourg",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Angers",
-      "awayTeam": "RC Strasbourg",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1684/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1659/image",
-      "teamA": {
-        "name": "Angers",
-        "logo": "https://img.sofascore.com/api/v1/team/1684/image"
-      },
-      "teamB": {
-        "name": "RC Strasbourg",
-        "logo": "https://img.sofascore.com/api/v1/team/1659/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q7nn8nqxnt/out/v1/1d41622b96024520b063743df4174e8f/cenc.mpd",
-          "clearKeys": {
-            "cc97675b6fe65123c8c52002a18c35bd": "a87f185f4ea383d5277fac22ba8b4a48"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/YFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22457",
-      "slug": "22457",
-      "title": "Stade Brestois vs Troyes",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T19:45:00.000Z",
-      "endTime": "2026-12-12T22:05:00.000Z",
-      "channel": "Stade Brestois vs Troyes",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Stade Brestois",
-      "awayTeam": "Troyes",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1715/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1652/image",
-      "teamA": {
-        "name": "Stade Brestois",
-        "logo": "https://img.sofascore.com/api/v1/team/1715/image"
-      },
-      "teamB": {
-        "name": "Troyes",
-        "logo": "https://img.sofascore.com/api/v1/team/1652/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tumwpmarqh/out/v1/bce02320aeeb4cc5ab0b030e5ef86c48/cenc.mpd",
-          "clearKeys": {
-            "8717bb4ae34533a334033371992f9130": "0323088a38807b456e8e93c75dc531ef"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "4fce30c060b7b0464ab765e24fee5ecc": "65d612238736eec3794c7e75a6fd362c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/YFFFAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22454",
       "slug": "22454",
@@ -582,9 +270,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "6",
       "slug": "6",
@@ -593,11 +279,12 @@
       "sportEmoji": "🥊",
       "eventType": "UFC 335",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-12T22:00:38.000Z",
       "endTime": "2026-12-13T05:55:42.000Z",
       "channel": "UFC",
+      "badge": "LIVE",
       "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
       "homeTeam": "C. Oliveira",
       "awayTeam": "D. Lopes",
@@ -611,8 +298,106 @@
         "name": "D. Lopes",
         "logo": "https://img.sofascore.com/api/v1/team/475844/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd",
+          "clearKeys": {
+            "89254126d4d791c60652a59e70dcffe4": "223bde6ccce31b260323c36bd4cb751f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PARAMOUNT+ ES",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd",
+          "clearKeys": {
+            "c5c9f6210768fee5b7488b0922bc3cb9": "09b37aa6525f7d5c7509dda304f11c19"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PARAMOUNT+ POR",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd",
+          "clearKeys": {
+            "aa5816b8fef37a0cbc58cab8180efe20": "ad63fea8e70ac6b4c269bc3589dea84a"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PARAMOUNT+ HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62466/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://admin2.formaturamaxi.com.br/para.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "UFC LIVE FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo LIVE",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/61859/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.55/hls/lllll.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SportsNet FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "60de674d9db66df9ba090e06871d3554": "18071eac168232fc3d45549049c1de6b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "UFC TV FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
+          "clearKeys": {
+            "a49085f8da5e65af1efff0edac830b1f": "4659bc58a85c062e3fe0c039a446fe47"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22147",
       "slug": "22147",
