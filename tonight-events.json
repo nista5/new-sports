@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:32 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T15:00:32.377796Z",
-  "count": 70,
-  "liveCount": 16,
+  "last_update_time": "03:15:21 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T15:15:21.851083Z",
+  "count": 67,
+  "liveCount": 14,
   "upcomingCount": 53,
-  "recentCount": 1,
+  "recentCount": 0,
   "live": [
     {
       "id": "22366",
@@ -123,140 +123,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22524",
-      "slug": "22524",
-      "title": "Atlético Madrid vs Valencia",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T13:00:00.000Z",
-      "endTime": "2026-12-13T15:20:00.000Z",
-      "channel": "Atlético Madrid vs Valencia",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Atlético Madrid",
-      "awayTeam": "Valencia",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2836/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2828/image",
-      "teamA": {
-        "name": "Atlético Madrid",
-        "logo": "https://img.sofascore.com/api/v1/team/2836/image"
-      },
-      "teamB": {
-        "name": "Valencia",
-        "logo": "https://img.sofascore.com/api/v1/team/2828/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN Multi Commentary",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjdxoluamd/out/v1/84bb7c03ead1444fa9e757a1a6d9e809/cenc.mpd",
-          "clearKeys": {
-            "fc88a8329ddfbbd35d9cb8bac5149fa3": "0d17753f4899b30b5bd0291bc8b2791e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "clearKeys": {
-            "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "59410808ba6e9198106152d447b84b3b": "06cdafdbc983147a5e19f6f3fac21e47"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "D SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "clearKeys": {
-            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62511/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/LUUUAAAAQQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22540",
-      "slug": "22540",
-      "title": "Eibar vs Sporting Gijón",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T13:00:00.000Z",
-      "endTime": "2026-12-13T15:20:00.000Z",
-      "channel": "Eibar vs Sporting Gijón",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Eibar",
-      "awayTeam": "Sporting Gijón",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2839/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2852/image",
-      "teamA": {
-        "name": "Eibar",
-        "logo": "https://img.sofascore.com/api/v1/team/2839/image"
-      },
-      "teamB": {
-        "name": "Sporting Gijón",
-        "logo": "https://img.sofascore.com/api/v1/team/2852/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
           "directPlaybackPreferred": true
         }
       ]
@@ -994,10 +860,27 @@
       },
       "sources": [
         {
-          "title": "LiveXo HD",
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lwwlr1pbtl/out/v1/4b69b5a09ad54339b58e627b65a4959d/cenc.mpd",
+          "clearKeys": {
+            "26ce584e3ceecef8f2e1fe77fe424064": "85ef14750df5f8aeeb4af47e160425bb"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "ESPN DEPORTES HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62524/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/E777QQQQQAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -1029,7 +912,18 @@
         "name": "Girona FC",
         "logo": "https://img.sofascore.com/api/v1/team/24264/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "clearKeys": {
+            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     }
   ],
   "upcoming": [
@@ -2518,34 +2412,5 @@
       "sources": []
     }
   ],
-  "recent": [
-    {
-      "id": "22546",
-      "slug": "22546",
-      "title": "Senegal U17 vs France U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T12:30:00.000Z",
-      "endTime": "2026-12-13T14:50:00.000Z",
-      "channel": "Senegal U17 vs France U17",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "homeTeam": "Senegal U17",
-      "awayTeam": "France U17",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/323076/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/22474/image",
-      "teamA": {
-        "name": "Senegal U17",
-        "logo": "https://img.sofascore.com/api/v1/team/323076/image"
-      },
-      "teamB": {
-        "name": "France U17",
-        "logo": "https://img.sofascore.com/api/v1/team/22474/image"
-      },
-      "sources": []
-    }
-  ]
+  "recent": []
 }
