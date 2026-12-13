@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:45:23 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T10:45:23.101816Z",
+  "last_update_time": "11:00:31 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T11:00:31.829259Z",
   "count": 75,
-  "liveCount": 3,
-  "upcomingCount": 72,
+  "liveCount": 4,
+  "upcomingCount": 71,
   "recentCount": 0,
   "live": [
     {
@@ -288,9 +288,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22535",
       "slug": "22535",
@@ -299,11 +297,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T11:15:00.000Z",
       "endTime": "2026-12-13T13:35:00.000Z",
       "channel": "PSV Eindhoven vs SC Telstar",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "PSV Eindhoven",
       "awayTeam": "SC Telstar",
@@ -317,8 +316,21 @@
         "name": "SC Telstar",
         "logo": "https://img.sofascore.com/api/v1/team/2972/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "SportDigital Fussball",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "clearKeys": {
+            "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22520",
       "slug": "22520",
