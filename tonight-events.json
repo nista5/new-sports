@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:15:23 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T05:15:23.273750Z",
-  "count": 71,
-  "liveCount": 4,
+  "last_update_time": "05:30:29 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T05:30:29.316620Z",
+  "count": 70,
+  "liveCount": 3,
   "upcomingCount": 65,
   "recentCount": 2,
   "live": [
@@ -228,57 +228,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.44/hls/kyyyAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22496",
-      "slug": "22496",
-      "title": "Portland Trail Blazers vs Atlanta Hawks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T03:00:00.000Z",
-      "endTime": "2026-12-13T05:30:00.000Z",
-      "channel": "Portland Trail Blazers vs Atlanta Hawks",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "Atlanta Hawks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3414/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
-      "teamA": {
-        "name": "Portland Trail Blazers",
-        "logo": "https://img.sofascore.com/api/v1/team/3414/image"
-      },
-      "teamB": {
-        "name": "Atlanta Hawks",
-        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62503/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3d1b1030-d929-4876-98ce-977ed2381b50master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444AAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -2189,6 +2138,34 @@
   ],
   "recent": [
     {
+      "id": "22496",
+      "slug": "22496",
+      "title": "Portland Trail Blazers vs Atlanta Hawks",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T03:00:00.000Z",
+      "endTime": "2026-12-13T05:30:00.000Z",
+      "channel": "Portland Trail Blazers vs Atlanta Hawks",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Atlanta Hawks",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3414/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
+      "teamA": {
+        "name": "Portland Trail Blazers",
+        "logo": "https://img.sofascore.com/api/v1/team/3414/image"
+      },
+      "teamB": {
+        "name": "Atlanta Hawks",
+        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22495",
       "slug": "22495",
       "title": "Utah Jazz vs Denver Nuggets",
@@ -2213,34 +2190,6 @@
       "teamB": {
         "name": "Denver Nuggets",
         "logo": "https://img.sofascore.com/api/v1/team/3417/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22494",
-      "slug": "22494",
-      "title": "Phoenix Suns vs Minnesota Timberwolves",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T02:00:00.000Z",
-      "endTime": "2026-12-13T04:30:00.000Z",
-      "channel": "Phoenix Suns vs Minnesota Timberwolves",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Minnesota Timberwolves",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3416/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
-      "teamA": {
-        "name": "Phoenix Suns",
-        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
-      },
-      "teamB": {
-        "name": "Minnesota Timberwolves",
-        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
       },
       "sources": []
     }
