@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:27 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T18:30:27.413798Z",
-  "count": 53,
+  "last_update_time": "06:45:20 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T18:45:20.684366Z",
+  "count": 51,
   "liveCount": 18,
-  "upcomingCount": 34,
+  "upcomingCount": 32,
   "recentCount": 1,
   "live": [
     {
@@ -86,138 +86,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.44/hls/JVVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22517",
-      "slug": "22517",
-      "title": "Coventry City vs Aston Villa",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Premier League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T16:30:00.000Z",
-      "endTime": "2026-12-13T18:50:00.000Z",
-      "channel": "Coventry City vs Aston Villa",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Aston Villa",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/11/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/40/image",
-      "teamA": {
-        "name": "Coventry City",
-        "logo": "https://img.sofascore.com/api/v1/team/11/image"
-      },
-      "teamB": {
-        "name": "Aston Villa",
-        "logo": "https://img.sofascore.com/api/v1/team/40/image"
-      },
-      "sources": [
-        {
-          "title": "FUBO SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/05jdglmcqf/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
-          "clearKeys": {
-            "6c8a1e5cbc1751ed3b1993224b091873": "539079ab24dce3c343f8ca995682ba15"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62528/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.56/hls/KIKIKI.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22513",
-      "slug": "22513",
-      "title": "TSG Hoffenheim vs FC Bayern München",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T16:30:00.000Z",
-      "endTime": "2026-12-13T18:50:00.000Z",
-      "channel": "TSG Hoffenheim vs FC Bayern München",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "homeTeam": "TSG Hoffenheim",
-      "awayTeam": "FC Bayern München",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2569/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2672/image",
-      "teamA": {
-        "name": "TSG Hoffenheim",
-        "logo": "https://img.sofascore.com/api/v1/team/2569/image"
-      },
-      "teamB": {
-        "name": "FC Bayern München",
-        "logo": "https://img.sofascore.com/api/v1/team/2672/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l6rss6gmom/out/v1/229d0bbebb5e4f2fa5d68d0b3b4f52f0/cenc.mpd",
-          "clearKeys": {
-            "fcb04d60ee5384765819ebb2e070ffee": "810f9117cf189a89343532b568c38350"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "DAZN DE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1dreuhbh4t/out/v1/89405b9592d2467b821c993049f7851e/cenc.mpd",
-          "clearKeys": {
-            "7946f402e6828c7731ef09b089035dda": "c11af5729ed62fb4f393009a75e3d16c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://hdl4.hzzdkj.cn/live/95148614.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/LQQQAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -658,6 +526,16 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4hmlffo5rw/out/v1/75ccee63f7e24ce18db3eb90d17d8554/cenc.mpd",
+          "clearKeys": {
+            "421b7a258a557c073110d2bd0aa335ba": "4d7481264fdffb9b7cc05bf490e62ad2"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -973,7 +851,32 @@
         "name": "New Orleans Saints",
         "logo": "https://img.sofascore.com/api/v1/team/4425/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mffq23gaiq/out/v1/a0372529fac14a418d305ef2dea4bf1c/cenc.mpd",
+          "clearKeys": {
+            "9766670a09ef7ea03da0a29d39179d1b": "7ca0ca197f319ef0e8db5e8cdfec6ef9"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62541/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo NFL",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62542/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22505",
@@ -1002,7 +905,32 @@
         "name": "Atlanta Falcons",
         "logo": "https://img.sofascore.com/api/v1/team/4393/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/irwuzfonkl/out/v1/34f60e5e27a74a06a59f9b57d4709b65/cenc.mpd",
+          "clearKeys": {
+            "12973630be977ee06e14daecbe16fb60": "07284f7db0e8c9dd5372ee15639cda84"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62525/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo NFL",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62526/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22519",
@@ -1032,9 +960,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/2681/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22538",
       "slug": "22538",
@@ -1043,11 +969,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T19:00:00.000Z",
       "endTime": "2026-12-13T21:20:00.000Z",
       "channel": "AFC Ajax vs SC Cambuur",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "AFC Ajax",
       "awayTeam": "SC Cambuur",
@@ -1071,11 +998,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T19:00:00.000Z",
       "endTime": "2026-12-13T21:20:00.000Z",
       "channel": "Crystal Palace vs Manchester United",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Crystal Palace",
       "awayTeam": "Manchester United",
@@ -1090,7 +1018,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/35/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22530",
       "slug": "22530",
