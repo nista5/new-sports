@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:27 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T19:30:27.210571Z",
-  "count": 56,
+  "last_update_time": "07:45:22 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T19:45:22.731063Z",
+  "count": 53,
   "liveCount": 19,
-  "upcomingCount": 37,
+  "upcomingCount": 34,
   "recentCount": 0,
   "live": [
     {
@@ -86,170 +86,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.44/hls/JVVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22542",
-      "slug": "22542",
-      "title": "Córdoba vs CD Castellón",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T17:30:00.000Z",
-      "endTime": "2026-12-13T19:50:00.000Z",
-      "channel": "Córdoba vs CD Castellón",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Córdoba",
-      "awayTeam": "CD Castellón",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2850/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/5067/image",
-      "teamA": {
-        "name": "Córdoba",
-        "logo": "https://img.sofascore.com/api/v1/team/2850/image"
-      },
-      "teamB": {
-        "name": "CD Castellón",
-        "logo": "https://img.sofascore.com/api/v1/team/5067/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22526",
-      "slug": "22526",
-      "title": "Real Sociedad vs Getafe",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T17:30:00.000Z",
-      "endTime": "2026-12-13T19:50:00.000Z",
-      "channel": "Real Sociedad vs Getafe",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "Getafe",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2824/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2859/image",
-      "teamA": {
-        "name": "Real Sociedad",
-        "logo": "https://img.sofascore.com/api/v1/team/2824/image"
-      },
-      "teamB": {
-        "name": "Getafe",
-        "logo": "https://img.sofascore.com/api/v1/team/2859/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hngfvu9st4/out/v1/c56c2e5aba5e4c0daa29880da8c57063/cenc.mpd",
-          "clearKeys": {
-            "df0280f95b2a9b3437c4348b26003a86": "fb6dbb16c3f8c3944bea69183c53cbbb"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PREMIER SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "clearKeys": {
-            "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "D SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "clearKeys": {
-            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62543/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/SYYYAAAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22543",
-      "slug": "22543",
-      "title": "Mallorca vs Burgos Club de Fútbol",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T17:30:00.000Z",
-      "endTime": "2026-12-13T19:50:00.000Z",
-      "channel": "Mallorca vs Burgos Club de Fútbol",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Mallorca",
-      "awayTeam": "Burgos Club de Fútbol",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2826/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2854/image",
-      "teamA": {
-        "name": "Mallorca",
-        "logo": "https://img.sofascore.com/api/v1/team/2826/image"
-      },
-      "teamB": {
-        "name": "Burgos Club de Fútbol",
-        "logo": "https://img.sofascore.com/api/v1/team/2854/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
-          "clearKeys": {
-            "5fc8da8b94c447468ffe392157f8c75e": "333b934fdde4c1ee87e7f1c5dac4cb8f"
-          },
           "directPlaybackPreferred": true
         }
       ]
@@ -939,7 +775,18 @@
         "name": "SC Cambuur",
         "logo": "https://img.sofascore.com/api/v1/team/2970/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "SportDigital FussBall",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "clearKeys": {
+            "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22518",
@@ -968,7 +815,66 @@
         "name": "Manchester United",
         "logo": "https://img.sofascore.com/api/v1/team/35/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qmufqjuoep/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
+          "clearKeys": {
+            "875bd52d473f4ea7fe6060327e253507": "1e04eea678aaf25d49afb244d2a3258a"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FUBO SPORTS ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qmufqjuoep/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
+          "clearKeys": {
+            "875bd52d473f4ea7fe6060327e253507": "1e04eea678aaf25d49afb244d2a3258a"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62565/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo LIVE",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558631_gqzm.m3u8?auth_key=1797191221-0-0-58b3c21c9c5c0a822cb16ffeba7673c6&token=33eea838257434d4&device=4&platform=rrty",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.56/hls/OOOOR.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22530",
@@ -997,7 +903,65 @@
         "name": "Olympique de Marseille",
         "logo": "https://img.sofascore.com/api/v1/team/1641/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uljscpsiiz/out/v1/cfd258a5d5dc46079d05200f957f5eae/cenc.mpd",
+          "clearKeys": {
+            "5397f87984f0f57ee2fb40f3dc4f1e25": "a617b70a266418dde97a21428f0d3641"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LIGUE1+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+          "clearKeys": {
+            "7dd0e534ce517ad281bfa15319c3a6ac": "1506e8621c17bfec3948abd4272daec2"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "27759a440e8ad821b800b3de00cd5851": "1b8743adee559f27845f55e8b4d639fe"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN ENGLISH FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN Español FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "4fce30c060b7b0464ab765e24fee5ecc": "65d612238736eec3794c7e75a6fd362c"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/F222AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22523",
@@ -1027,9 +991,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/2692/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22527",
       "slug": "22527",
@@ -1038,11 +1000,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T20:00:00.000Z",
       "endTime": "2026-12-13T22:20:00.000Z",
       "channel": "Real Madrid vs Osasuna",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
       "homeTeam": "Real Madrid",
       "awayTeam": "Osasuna",
@@ -1066,11 +1029,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga 2",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T20:00:00.000Z",
       "endTime": "2026-12-13T22:20:00.000Z",
       "channel": "Real Valladolid vs CD Tenerife",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
       "homeTeam": "Real Valladolid",
       "awayTeam": "CD Tenerife",
@@ -1094,11 +1058,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T20:00:00.000Z",
       "endTime": "2026-12-13T22:30:00.000Z",
       "channel": "Brooklyn Nets vs Boston Celtics",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Brooklyn Nets",
       "awayTeam": "Boston Celtics",
@@ -1113,7 +1078,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/3422/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22549",
       "slug": "22549",
