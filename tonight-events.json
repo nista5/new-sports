@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:31 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T18:00:31.247566Z",
-  "count": 55,
+  "last_update_time": "06:15:25 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T18:15:25.035079Z",
+  "count": 54,
   "liveCount": 21,
-  "upcomingCount": 34,
+  "upcomingCount": 33,
   "recentCount": 0,
   "live": [
     {
@@ -166,63 +166,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.44/hls/JVVVA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22545",
-      "slug": "22545",
-      "title": "Fenerbahçe vs Trabzonspor",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Trendyol Süper Lig",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T16:00:00.000Z",
-      "endTime": "2026-12-13T18:20:00.000Z",
-      "channel": "Fenerbahçe vs Trabzonspor",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "homeTeam": "Fenerbahçe",
-      "awayTeam": "Trabzonspor",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3052/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3051/image",
-      "teamA": {
-        "name": "Fenerbahçe",
-        "logo": "https://img.sofascore.com/api/v1/team/3052/image"
-      },
-      "teamB": {
-        "name": "Trabzonspor",
-        "logo": "https://img.sofascore.com/api/v1/team/3051/image"
-      },
-      "sources": [
-        {
-          "title": "beIN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "4fce30c060b7b0464ab765e24fee5ecc": "65d612238736eec3794c7e75a6fd362c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "27759a440e8ad821b800b3de00cd5851": "1b8743adee559f27845f55e8b4d639fe"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/JVVVAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -797,9 +740,9 @@
           "title": "RedZone - Week 14",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zmdl7z4cz4/out/v1/e8f00c1766b34ae8ba4aa4154807ad1b/cenc.mpd",
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd",
           "clearKeys": {
-            "928614397b0356a8f379b3f4cafb9dc2": "1cf2e24f0f8dfbd4ce7e97be19c088f3"
+            "05e0b82c50a7f189adc88878bd0df59f": "4b4d454f8eb8b93092a91d600a65961e"
           },
           "directPlaybackPreferred": true
         },
@@ -879,6 +822,16 @@
       },
       "sources": [
         {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnco1m7h3u/out/v1/3216e1031303482e80d943875d83e46d/cenc.mpd",
+          "clearKeys": {
+            "99b508809eb455349780d418515e0c2c": "48b4a10abd7137815f108597d6b39514"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -922,6 +875,16 @@
         "logo": "https://img.sofascore.com/api/v1/team/4418/image"
       },
       "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xg7yxljp9g/out/v1/862a94703f554493a62f62b1fef7fe47/cenc.mpd",
+          "clearKeys": {
+            "7ad8a35ea08517a8a89f9b604fa03c2f": "cc37649bfc0be232aca299ab63f39858"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "LiveXo HD",
           "manifestType": "hls",
@@ -967,6 +930,16 @@
       },
       "sources": [
         {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeu1maqhqq/out/v1/ece8595f289442db8853278e5dca37b3/cenc.mpd",
+          "clearKeys": {
+            "1a429b2f69872102ccd2ac67b9fa8330": "38d31476ec7bea97ac6819a704a77ac1"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -1009,7 +982,32 @@
         "name": "Tampa Bay Buccaneers",
         "logo": "https://img.sofascore.com/api/v1/team/4388/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o7vnlbribv/out/v1/cb3a85fc3e0244f9b87f2f392d141322/cenc.mpd",
+          "clearKeys": {
+            "e73a91a3d28b474b8cc399c1b8abb051": "31878b564db1ff42be902cdbc37f7b82"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62537/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo NFL",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62538/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22497",
@@ -1155,9 +1153,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/4393/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22519",
       "slug": "22519",
@@ -1166,11 +1162,12 @@
       "sportEmoji": "⚽",
       "eventType": "Bundesliga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T18:30:00.000Z",
       "endTime": "2026-12-13T20:50:00.000Z",
       "channel": "SV Werder Bremen vs Bayer 04 Leverkusen",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "Bayer 04 Leverkusen",
@@ -1185,7 +1182,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/2681/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22538",
       "slug": "22538",
