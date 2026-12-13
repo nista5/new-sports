@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:45:21 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T14:45:21.690908Z",
+  "last_update_time": "03:00:32 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T15:00:32.377796Z",
   "count": 70,
-  "liveCount": 15,
-  "upcomingCount": 55,
-  "recentCount": 0,
+  "liveCount": 16,
+  "upcomingCount": 53,
+  "recentCount": 1,
   "live": [
     {
       "id": "22366",
@@ -123,63 +123,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22546",
-      "slug": "22546",
-      "title": "Senegal U17 vs France U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T12:30:00.000Z",
-      "endTime": "2026-12-13T14:50:00.000Z",
-      "channel": "Senegal U17 vs France U17",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "homeTeam": "Senegal U17",
-      "awayTeam": "France U17",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/323076/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/22474/image",
-      "teamA": {
-        "name": "Senegal U17",
-        "logo": "https://img.sofascore.com/api/v1/team/323076/image"
-      },
-      "teamB": {
-        "name": "France U17",
-        "logo": "https://img.sofascore.com/api/v1/team/22474/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FOX SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "clearKeys": {
-            "09453ce820d65fbc675de3185f9e454c": "98cff9600995fa381c76fdacf3c7edae"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/M777AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -1021,9 +964,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22525",
       "slug": "22525",
@@ -1032,11 +973,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T15:15:00.000Z",
       "endTime": "2026-12-13T17:35:00.000Z",
       "channel": "Deportivo de A Coruña vs Athletic Club",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
       "homeTeam": "Deportivo de A Coruña",
       "awayTeam": "Athletic Club",
@@ -1050,7 +992,15 @@
         "name": "Athletic Club",
         "logo": "https://img.sofascore.com/api/v1/team/2825/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22541",
@@ -1060,11 +1010,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga 2",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T15:15:00.000Z",
       "endTime": "2026-12-13T17:35:00.000Z",
       "channel": "Granada vs Girona FC",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
       "homeTeam": "Granada",
       "awayTeam": "Girona FC",
@@ -1079,7 +1030,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/24264/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22537",
       "slug": "22537",
@@ -2565,5 +2518,34 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22546",
+      "slug": "22546",
+      "title": "Senegal U17 vs France U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T12:30:00.000Z",
+      "endTime": "2026-12-13T14:50:00.000Z",
+      "channel": "Senegal U17 vs France U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Senegal U17",
+      "awayTeam": "France U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/323076/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/22474/image",
+      "teamA": {
+        "name": "Senegal U17",
+        "logo": "https://img.sofascore.com/api/v1/team/323076/image"
+      },
+      "teamB": {
+        "name": "France U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22474/image"
+      },
+      "sources": []
+    }
+  ]
 }
