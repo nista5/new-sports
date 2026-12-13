@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:15:28 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T04:15:28.823692Z",
-  "count": 73,
-  "liveCount": 5,
+  "last_update_time": "04:30:29 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T04:30:29.793235Z",
+  "count": 72,
+  "liveCount": 4,
   "upcomingCount": 66,
   "recentCount": 2,
   "live": [
@@ -130,57 +130,6 @@
           "clearKeys": {
             "a49085f8da5e65af1efff0edac830b1f": "4659bc58a85c062e3fe0c039a446fe47"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22494",
-      "slug": "22494",
-      "title": "Phoenix Suns vs Minnesota Timberwolves",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T02:00:00.000Z",
-      "endTime": "2026-12-13T04:30:00.000Z",
-      "channel": "Phoenix Suns vs Minnesota Timberwolves",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Minnesota Timberwolves",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3416/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
-      "teamA": {
-        "name": "Phoenix Suns",
-        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
-      },
-      "teamB": {
-        "name": "Minnesota Timberwolves",
-        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/561827eb-6d43-40a5-86ca-f3c95a17afc9master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -2238,6 +2187,34 @@
   ],
   "recent": [
     {
+      "id": "22494",
+      "slug": "22494",
+      "title": "Phoenix Suns vs Minnesota Timberwolves",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T02:00:00.000Z",
+      "endTime": "2026-12-13T04:30:00.000Z",
+      "channel": "Phoenix Suns vs Minnesota Timberwolves",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Minnesota Timberwolves",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3416/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
+      "teamA": {
+        "name": "Phoenix Suns",
+        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
+      },
+      "teamB": {
+        "name": "Minnesota Timberwolves",
+        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22493",
       "slug": "22493",
       "title": "Miami Heat vs New York Knicks",
@@ -2262,34 +2239,6 @@
       "teamB": {
         "name": "New York Knicks",
         "logo": "https://img.sofascore.com/api/v1/team/3421/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22492",
-      "slug": "22492",
-      "title": "Cleveland Cavaliers vs Golden State Warriors",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T01:00:00.000Z",
-      "endTime": "2026-12-13T03:30:00.000Z",
-      "channel": "Cleveland Cavaliers vs Golden State Warriors",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "Golden State Warriors",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3432/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3428/image",
-      "teamA": {
-        "name": "Cleveland Cavaliers",
-        "logo": "https://img.sofascore.com/api/v1/team/3432/image"
-      },
-      "teamB": {
-        "name": "Golden State Warriors",
-        "logo": "https://img.sofascore.com/api/v1/team/3428/image"
       },
       "sources": []
     }
