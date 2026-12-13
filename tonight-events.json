@@ -2,178 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:30:27 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T16:30:27.027850Z",
-  "count": 59,
-  "liveCount": 12,
+  "last_update_time": "04:45:22 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T16:45:22.598034Z",
+  "count": 58,
+  "liveCount": 11,
   "upcomingCount": 47,
   "recentCount": 0,
   "live": [
-    {
-      "id": "22366",
-      "slug": "22366",
-      "title": "India vs Sri Lanka",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "One Day International",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T08:30:00.000Z",
-      "endTime": "2026-12-13T17:00:56.000Z",
-      "channel": "India vs Sri Lanka",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "homeTeam": "India",
-      "awayTeam": "Sri Lanka",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/187765/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187756/image",
-      "teamA": {
-        "name": "India",
-        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
-      },
-      "teamB": {
-        "name": "Sri Lanka",
-        "logo": "https://img.sofascore.com/api/v1/team/187756/image"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
-          "clearKeys": {
-            "ba1aa5b1269c8917f23e4bd6686f93ec": "292335548370995d4a0644cbf0b8511b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
-          "clearKeys": {
-            "ba1aa5b1269c8917f23e4bd6686f93ec": "292335548370995d4a0644cbf0b8511b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TNT SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "DD SPORTS HD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd",
-          "clearKeys": {
-            "e13ae85417414468842cf8de441822af": "978d6d696c8b097bc86e7b92b9e43c96"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HOTSTAR HIN (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
-          "clearKeys": {
-            "effcadcbcc634296a6cf65e231f10000": "569c794c69ea496e9ad1887f557ea4dc"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HOTSTAR ENG (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|Cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
-          "clearKeys": {
-            "14d0c8ee09944c32bafea44a987d0000": "74d35f4034b14854bd3ca83dd3aa2fb1"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "JIO HOTSTAR (IND)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8|Cookie=hdntl=exp=1797187456~acl=%2f*~id=7160a7e9d807ba8dfa72390d3ef66705~data=hdntl~hmac=2236c00dc923280d29d4385d64b544f3be66a3fa0d241395bfbe38442c326640&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "STAR SPORTS (IND)",
-          "manifestType": "mpd",
-          "drm": false,
-          "streamURL": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?|Cookie=%5F%5Fhdnea%5F%5F=st=1797146736~exp=1797168336~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=9c2a805ff21e33eee916fdc81a9e1b7009033fec77bb6737578d5927698cbf96&drmScheme=clearkey&drmLicense=8e48435ba038548299ee73fef998535d:b89d18e54ad2b5576c27c3259db19a3e,5b50f11a09a15275b5742ef2d6e001e0:9b9ce35c8d91340939031aba5e433991",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE (IND)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22512",
-      "slug": "22512",
-      "title": "1. FSV Mainz 05 vs SC Freiburg",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Bundesliga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T14:30:00.000Z",
-      "endTime": "2026-12-13T16:50:00.000Z",
-      "channel": "1. FSV Mainz 05 vs SC Freiburg",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "homeTeam": "1. FSV Mainz 05",
-      "awayTeam": "SC Freiburg",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2556/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2538/image",
-      "teamA": {
-        "name": "1. FSV Mainz 05",
-        "logo": "https://img.sofascore.com/api/v1/team/2556/image"
-      },
-      "teamB": {
-        "name": "SC Freiburg",
-        "logo": "https://img.sofascore.com/api/v1/team/2538/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qhbrwxn9qi/out/v1/4b8326cfa1a548099972363efddeb65a/cenc.mpd",
-          "clearKeys": {
-            "48654a95c803306a89311c6dc564f32b": "db07d08f25524f945e4d93bea192568a"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/POOOA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "21554",
       "slug": "21554",
@@ -802,9 +637,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22522",
       "slug": "22522",
@@ -813,11 +646,12 @@
       "sportEmoji": "⚽",
       "eventType": "Serie A",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T17:00:00.000Z",
       "endTime": "2026-12-13T19:20:00.000Z",
       "channel": "Parma vs Fiorentina",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
       "homeTeam": "Parma",
       "awayTeam": "Fiorentina",
@@ -831,8 +665,18 @@
         "name": "Fiorentina",
         "logo": "https://img.sofascore.com/api/v1/team/2693/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22542",
       "slug": "22542",
@@ -1978,6 +1822,34 @@
       "teamB": {
         "name": "Adelaide Strikers",
         "logo": "https://img.sofascore.com/api/v1/team/187763/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22366",
+      "slug": "22366",
+      "title": "India vs Sri Lanka",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "One Day International",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-16T08:30:06.000Z",
+      "endTime": "2026-12-16T17:00:11.000Z",
+      "channel": "India vs Sri Lanka",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "homeTeam": "India",
+      "awayTeam": "Sri Lanka",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187756/image",
+      "teamA": {
+        "name": "India",
+        "logo": "https://img.sofascore.com/api/v1/team/187765/image"
+      },
+      "teamB": {
+        "name": "Sri Lanka",
+        "logo": "https://img.sofascore.com/api/v1/team/187756/image"
       },
       "sources": []
     },
