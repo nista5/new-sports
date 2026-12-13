@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:33 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T02:00:33.790602Z",
+  "last_update_time": "02:15:23 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T02:15:23.794271Z",
   "count": 75,
-  "liveCount": 7,
-  "upcomingCount": 68,
+  "liveCount": 9,
+  "upcomingCount": 66,
   "recentCount": 0,
   "live": [
     {
@@ -458,9 +458,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22146",
       "slug": "22146",
@@ -469,11 +467,12 @@
       "sportEmoji": "🏏",
       "eventType": "Trans-Tasman Trophy",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T02:20:13.000Z",
       "endTime": "2026-12-13T11:00:19.000Z",
       "channel": "Australia vs New Zealand",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
       "homeTeam": "Australia",
       "awayTeam": "New Zealand",
@@ -487,7 +486,76 @@
         "name": "New Zealand",
         "logo": "https://img.sofascore.com/api/v1/team/187755/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7kwjpmzgz5/out/v1/07b6d349e84e4bccb7558c00f7c45d0d/cenc.mpd",
+          "clearKeys": {
+            "aac4d96e0582804106b10302694b2203": "a0ad310ca1c3186d2d6b68643aae5b00"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "69a5aa835a061ce64a630d1046727e40": "d02feac8a999bd06bf4059bf33411749"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "clearKeys": {
+            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/7kwjpmzgz5/out/v1/07b6d349e84e4bccb7558c00f7c45d0d/cenc.mpd",
+          "clearKeys": {
+            "aac4d96e0582804106b10302694b2203": "a0ad310ca1c3186d2d6b68643aae5b00"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PTV SPORTS HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/kyyyAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22495",
@@ -497,11 +565,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T02:30:00.000Z",
       "endTime": "2026-12-13T05:00:00.000Z",
       "channel": "Utah Jazz vs Denver Nuggets",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Utah Jazz",
       "awayTeam": "Denver Nuggets",
@@ -515,8 +584,18 @@
         "name": "Denver Nuggets",
         "logo": "https://img.sofascore.com/api/v1/team/3417/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22496",
       "slug": "22496",
