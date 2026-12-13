@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:45:23 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T06:45:23.074725Z",
-  "count": 68,
+  "last_update_time": "07:00:35 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T07:00:35.561327Z",
+  "count": 67,
   "liveCount": 2,
   "upcomingCount": 65,
-  "recentCount": 1,
+  "recentCount": 0,
   "live": [
     {
       "id": "22146",
@@ -2011,34 +2011,5 @@
       "sources": []
     }
   ],
-  "recent": [
-    {
-      "id": "6",
-      "slug": "6",
-      "title": "C. Oliveira vs D. Lopes",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "UFC 335",
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-12T22:00:38.000Z",
-      "endTime": "2026-12-13T05:55:42.000Z",
-      "channel": "UFC",
-      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
-      "homeTeam": "C. Oliveira",
-      "awayTeam": "D. Lopes",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/461781/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/475844/image",
-      "teamA": {
-        "name": "C. Oliveira",
-        "logo": "https://img.sofascore.com/api/v1/team/461781/image"
-      },
-      "teamB": {
-        "name": "D. Lopes",
-        "logo": "https://img.sofascore.com/api/v1/team/475844/image"
-      },
-      "sources": []
-    }
-  ]
+  "recent": []
 }
