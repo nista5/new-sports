@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:15:22 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T13:15:22.334843Z",
-  "count": 75,
-  "liveCount": 13,
+  "last_update_time": "01:30:25 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T13:30:25.692079Z",
+  "count": 74,
+  "liveCount": 12,
   "upcomingCount": 62,
   "recentCount": 0,
   "live": [
@@ -206,46 +206,6 @@
           "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
           "clearKeys": {
             "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22535",
-      "slug": "22535",
-      "title": "PSV Eindhoven vs SC Telstar",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T11:15:00.000Z",
-      "endTime": "2026-12-13T13:35:00.000Z",
-      "channel": "PSV Eindhoven vs SC Telstar",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "PSV Eindhoven",
-      "awayTeam": "SC Telstar",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2952/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2972/image",
-      "teamA": {
-        "name": "PSV Eindhoven",
-        "logo": "https://img.sofascore.com/api/v1/team/2952/image"
-      },
-      "teamB": {
-        "name": "SC Telstar",
-        "logo": "https://img.sofascore.com/api/v1/team/2972/image"
-      },
-      "sources": [
-        {
-          "title": "SportDigital Fussball",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "clearKeys": {
-            "0ad4080cdff8c60b1233b22087f0b340": "285f129c5eca01dd08a5d5a14ad801c8"
           },
           "directPlaybackPreferred": true
         }
@@ -801,10 +761,10 @@
       },
       "sources": [
         {
-          "title": "LiveXo HD",
+          "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "http://193.47.62.44/hls/Y444AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -838,10 +798,10 @@
       },
       "sources": [
         {
-          "title": "LiveXo HD",
+          "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "http://193.47.62.44/hls/Y444AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
