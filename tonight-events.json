@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:33 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T23:00:33.106598Z",
-  "count": 38,
+  "last_update_time": "11:15:22 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T23:15:22.715044Z",
+  "count": 36,
   "liveCount": 5,
   "upcomingCount": 27,
-  "recentCount": 6,
+  "recentCount": 4,
   "live": [
     {
       "id": "4195",
@@ -1165,62 +1165,6 @@
       "teamB": {
         "name": "CD Tenerife",
         "logo": "https://img.sofascore.com/api/v1/team/2822/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22530",
-      "slug": "22530",
-      "title": "Olympique Lyonnais vs Olympique de Marseille",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T19:45:00.000Z",
-      "endTime": "2026-12-13T22:05:00.000Z",
-      "channel": "Olympique Lyonnais vs Olympique de Marseille",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Olympique Lyonnais",
-      "awayTeam": "Olympique de Marseille",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1649/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1641/image",
-      "teamA": {
-        "name": "Olympique Lyonnais",
-        "logo": "https://img.sofascore.com/api/v1/team/1649/image"
-      },
-      "teamB": {
-        "name": "Olympique de Marseille",
-        "logo": "https://img.sofascore.com/api/v1/team/1641/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22523",
-      "slug": "22523",
-      "title": "SSC Napoli vs AC Milan",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T19:45:00.000Z",
-      "endTime": "2026-12-13T22:05:00.000Z",
-      "channel": "SSC Napoli vs AC Milan",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "SSC Napoli",
-      "awayTeam": "AC Milan",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2714/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2692/image",
-      "teamA": {
-        "name": "SSC Napoli",
-        "logo": "https://img.sofascore.com/api/v1/team/2714/image"
-      },
-      "teamB": {
-        "name": "AC Milan",
-        "logo": "https://img.sofascore.com/api/v1/team/2692/image"
       },
       "sources": []
     }
