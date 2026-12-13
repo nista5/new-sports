@@ -2,174 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:15:25 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T18:15:25.035079Z",
-  "count": 54,
-  "liveCount": 21,
-  "upcomingCount": 33,
-  "recentCount": 0,
+  "last_update_time": "06:30:27 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T18:30:27.413798Z",
+  "count": 53,
+  "liveCount": 18,
+  "upcomingCount": 34,
+  "recentCount": 1,
   "live": [
-    {
-      "id": "21554",
-      "slug": "21554",
-      "title": "ILT International League T20",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "International League T20",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T14:30:50.000Z",
-      "endTime": "2026-12-13T18:30:34.000Z",
-      "channel": "ILT International League T20",
-      "badge": "LIVE",
-      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "homeTeam": "ILT T20",
-      "awayTeam": "ILT T20",
-      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "teamA": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "teamB": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ogktsqmcdn/out/v1/d82e92d4267a403d8deb05ff9b2af5a6/cenc.mpd",
-          "clearKeys": {
-            "ebb4f5488d9c2a17728d369d07b6f6d8": "1dc414a95b0f89079e02e97a7febcfac"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TNT SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "fa34fa8c90336dd528c7a23871cad1fe": "552a78d1aeb74f1650d68255c5749408"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ogktsqmcdn/out/v1/d82e92d4267a403d8deb05ff9b2af5a6/cenc.mpd",
-          "clearKeys": {
-            "ebb4f5488d9c2a17728d369d07b6f6d8": "1dc414a95b0f89079e02e97a7febcfac"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 HIN HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ZEE ZEST (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "clearKeys": {
-            "ffa2f9e64ca542f9a13f6ebc11292468": "ac0b546c754884618e5b2c2c986e4735"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 SPORTS (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "clearKeys": {
-            "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22547",
-      "slug": "22547",
-      "title": "Spain U17 vs Italy U17",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "U17 World Championship",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T16:00:00.000Z",
-      "endTime": "2026-12-13T18:20:00.000Z",
-      "channel": "Spain U17 vs Italy U17",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "homeTeam": "Spain U17",
-      "awayTeam": "Italy U17",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/22479/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/22616/image",
-      "teamA": {
-        "name": "Spain U17",
-        "logo": "https://img.sofascore.com/api/v1/team/22479/image"
-      },
-      "teamB": {
-        "name": "Italy U17",
-        "logo": "https://img.sofascore.com/api/v1/team/22616/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FOX SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "clearKeys": {
-            "5466ebd70704bdeb657f0abf3c5ca4ef": "bdd79b72d8e48ed483aa623cc38a8a16"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "D SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/JVVVA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "21178",
       "slug": "21178",
@@ -247,73 +86,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.44/hls/JVVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22529",
-      "slug": "22529",
-      "title": "Stade Rennais vs AS Monaco",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Ligue 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T16:15:00.000Z",
-      "endTime": "2026-12-13T18:35:00.000Z",
-      "channel": "Stade Rennais vs AS Monaco",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "homeTeam": "Stade Rennais",
-      "awayTeam": "AS Monaco",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1658/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1653/image",
-      "teamA": {
-        "name": "Stade Rennais",
-        "logo": "https://img.sofascore.com/api/v1/team/1658/image"
-      },
-      "teamB": {
-        "name": "AS Monaco",
-        "logo": "https://img.sofascore.com/api/v1/team/1653/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mxtws4jbki/out/v1/cf08db31113c4586aa9801117d0e2cc4/cenc.mpd",
-          "clearKeys": {
-            "38db10cb93308d22eefc7b5939236469": "7bf1361462245ec6d3d4bd670d660b9a"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LIGUE1+ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-          "clearKeys": {
-            "7dd0e534ce517ad281bfa15319c3a6ac": "1506e8621c17bfec3948abd4272daec2"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "74cbe15488783fab07ff8c702fabafcd": "bb607803a49c2d6104f845e7886c971c"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/LQQQAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -1036,7 +808,32 @@
         "name": "Kansas City Chiefs",
         "logo": "https://img.sofascore.com/api/v1/team/4422/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xlquwnae3l/out/v1/db1ee9d7937042fdb8567a885eb6f19b/cenc.mpd",
+          "clearKeys": {
+            "a7f67e9922b892e924d8aa7789c1f767": "251092171f2f520f482507ace48c86f8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62522/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo NFL",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62523/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22502",
@@ -1065,7 +862,35 @@
         "name": "Tennessee Titans",
         "logo": "https://img.sofascore.com/api/v1/team/4431/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdnn4mxg08/out/v1/0f077a04d28e4fdbb59d63f52f605cfe/cenc.mpd",
+          "clearKeys": {
+            "06aee5c80d7dfdadcdf94a559e1f056b": "bbffc77f3c6392a750a71826aaa4f848"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORT DE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd",
+          "clearKeys": {
+            "6143636ed31683e00c86c4e1db64fcbf": "bf6b251177b6b056366150d2ee8e40ad"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62549/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22503",
@@ -1094,7 +919,32 @@
         "name": "Houston Texans",
         "logo": "https://img.sofascore.com/api/v1/team/4324/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "NFL GAMEPASS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evjbfmabv0/out/v1/fe468908009e421a954445939ecaf241/cenc.mpd",
+          "clearKeys": {
+            "9cd6f6e2e8e5dc5b973e2951baab1856": "096e8bb0a85b3f26d84e7cf1d13ddd54"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62520/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo NFL",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62521/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22504",
@@ -1718,6 +1568,34 @@
       "sources": []
     },
     {
+      "id": "21554",
+      "slug": "21554",
+      "title": "ILT International League T20",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "International League T20",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-14T14:30:31.000Z",
+      "endTime": "2026-12-14T18:30:35.000Z",
+      "channel": "ILT International League T20",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "homeTeam": "ILT T20",
+      "awayTeam": "ILT T20",
+      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "teamA": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "teamB": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "sources": []
+    },
+    {
       "id": "22147",
       "slug": "22147",
       "title": "West Indies Women vs Pakistan Women",
@@ -2110,5 +1988,34 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22547",
+      "slug": "22547",
+      "title": "Spain U17 vs Italy U17",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "U17 World Championship",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T16:00:00.000Z",
+      "endTime": "2026-12-13T18:20:00.000Z",
+      "channel": "Spain U17 vs Italy U17",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "homeTeam": "Spain U17",
+      "awayTeam": "Italy U17",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/22479/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/22616/image",
+      "teamA": {
+        "name": "Spain U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22479/image"
+      },
+      "teamB": {
+        "name": "Italy U17",
+        "logo": "https://img.sofascore.com/api/v1/team/22616/image"
+      },
+      "sources": []
+    }
+  ]
 }
