@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:31 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T17:00:31.886026Z",
+  "last_update_time": "05:15:22 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T17:15:22.366629Z",
   "count": 58,
-  "liveCount": 11,
-  "upcomingCount": 47,
+  "liveCount": 14,
+  "upcomingCount": 44,
   "recentCount": 0,
   "live": [
     {
@@ -731,9 +731,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22542",
       "slug": "22542",
@@ -742,11 +740,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga 2",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T17:30:00.000Z",
       "endTime": "2026-12-13T19:50:00.000Z",
       "channel": "Córdoba vs CD Castellón",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
       "homeTeam": "Córdoba",
       "awayTeam": "CD Castellón",
@@ -760,7 +759,18 @@
         "name": "CD Castellón",
         "logo": "https://img.sofascore.com/api/v1/team/5067/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "clearKeys": {
+            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22526",
@@ -770,11 +780,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T17:30:00.000Z",
       "endTime": "2026-12-13T19:50:00.000Z",
       "channel": "Real Sociedad vs Getafe",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
       "homeTeam": "Real Sociedad",
       "awayTeam": "Getafe",
@@ -788,7 +799,38 @@
         "name": "Getafe",
         "logo": "https://img.sofascore.com/api/v1/team/2859/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "PREMIER SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "clearKeys": {
+            "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "D SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "ESPN DEPORTES FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "clearKeys": {
+            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22543",
@@ -798,11 +840,12 @@
       "sportEmoji": "⚽",
       "eventType": "LaLiga 2",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T17:30:00.000Z",
       "endTime": "2026-12-13T19:50:00.000Z",
       "channel": "Mallorca vs Burgos Club de Fútbol",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
       "homeTeam": "Mallorca",
       "awayTeam": "Burgos Club de Fútbol",
@@ -816,8 +859,21 @@
         "name": "Burgos Club de Fútbol",
         "logo": "https://img.sofascore.com/api/v1/team/2854/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+          "clearKeys": {
+            "5fc8da8b94c447468ffe392157f8c75e": "333b934fdde4c1ee87e7f1c5dac4cb8f"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "4195",
       "slug": "4195",
