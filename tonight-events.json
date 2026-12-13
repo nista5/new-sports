@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:45:22 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T13:45:22.889272Z",
+  "last_update_time": "02:00:32 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T14:00:32.709928Z",
   "count": 73,
-  "liveCount": 15,
-  "upcomingCount": 58,
+  "liveCount": 16,
+  "upcomingCount": 57,
   "recentCount": 0,
   "live": [
     {
@@ -572,6 +572,16 @@
       },
       "sources": [
         {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/was60g8xja/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "clearKeys": {
+            "9948014a9945a9c57d97e0b421fb1b16": "ee4f6c89be91ea53a1bb00a7593d5fe3"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -623,6 +633,16 @@
       },
       "sources": [
         {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pceyt6e4wl/out/v1/4410aae3e27240b09eec9b04649e36e7/cenc.mpd",
+          "clearKeys": {
+            "ce216f75b7798dab8c4b9d52fd3c63d0": "c48f1f62c0c8da39abfb0de649b2f119"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -659,6 +679,56 @@
         "logo": "https://img.sofascore.com/api/v1/team/2696/image"
       },
       "sources": [
+        {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffehwfojym/out/v1/3ea2f6ee0cc14c0ca04bfa6c92e58383/cenc.mpd",
+          "clearKeys": {
+            "fab39519a30687864a28cbfbc7e20c13": "1143b221e46ace27848da333f0f4d815"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zra9ixdkft/out/v1/121cba5861694dfda85bede318fe2d5c/cenc.mpd",
+          "clearKeys": {
+            "07ca2c70eb61552f52d81c66be338bb6": "e110adcdee00d26021cf8c2d1768cead"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "clearKeys": {
+            "2296ea457bb33a8a3695079864b1a01d": "fd44fea7fe8801d09cf516ea650feedf"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN ENGLISH FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SPORT 1 CZ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "clearKeys": {
+            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "LiveXo HD",
           "manifestType": "hls",
@@ -711,6 +781,16 @@
       },
       "sources": [
         {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "clearKeys": {
+            "65f9ed4580a4af3c117a339c44cdfe3b": "3e7d40c4b2ca331fe48bd65acae439d7"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -761,6 +841,16 @@
         "logo": "https://img.sofascore.com/api/v1/team/48/image"
       },
       "sources": [
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+          "clearKeys": {
+            "fe2c5f277f82fd7e1d709d967cff0e31": "f51c6f367fb2233863051c57417b0e28"
+          },
+          "directPlaybackPreferred": true
+        },
         {
           "title": "LiveXo HD",
           "manifestType": "hls",
@@ -813,6 +903,16 @@
       },
       "sources": [
         {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd",
+          "clearKeys": {
+            "04fd714c7749d37d7c5c7f46e8118426": "7a566ffd1a5839506f0796c627edbde8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -820,9 +920,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "10371",
       "slug": "10371",
@@ -831,11 +929,12 @@
       "sportEmoji": "⚽",
       "eventType": "Indian Super League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:51.000Z",
       "endTime": "2026-12-13T16:30:06.000Z",
       "channel": "Indian Super League ISL",
+      "badge": "LIVE",
       "banner": "https://iili.io/qqnkOG9.png",
       "homeTeam": "ISL",
       "awayTeam": "ISL",
@@ -850,7 +949,9 @@
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22512",
       "slug": "22512",
