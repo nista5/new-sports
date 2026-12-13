@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:45:21 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T17:45:21.989410Z",
-  "count": 56,
-  "liveCount": 22,
+  "last_update_time": "06:00:31 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T18:00:31.247566Z",
+  "count": 55,
+  "liveCount": 21,
   "upcomingCount": 34,
   "recentCount": 0,
   "live": [
@@ -99,43 +99,6 @@
           "clearKeys": {
             "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22537",
-      "slug": "22537",
-      "title": "AZ Alkmaar vs NEC Nijmegen",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T15:45:00.000Z",
-      "endTime": "2026-12-13T18:05:00.000Z",
-      "channel": "AZ Alkmaar vs NEC Nijmegen",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "AZ Alkmaar",
-      "awayTeam": "NEC Nijmegen",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2950/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2962/image",
-      "teamA": {
-        "name": "AZ Alkmaar",
-        "logo": "https://img.sofascore.com/api/v1/team/2950/image"
-      },
-      "teamB": {
-        "name": "NEC Nijmegen",
-        "logo": "https://img.sofascore.com/api/v1/team/2962/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/4BBBAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -1002,7 +965,22 @@
         "name": "Chicago Bears",
         "logo": "https://img.sofascore.com/api/v1/team/4391/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62539/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LiveXo NFL",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62540/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22499",
