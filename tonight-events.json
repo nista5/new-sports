@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:15:22 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T08:15:22.944628Z",
-  "count": 67,
+  "last_update_time": "08:30:27 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T08:30:27.755134Z",
+  "count": 68,
   "liveCount": 3,
-  "upcomingCount": 64,
+  "upcomingCount": 65,
   "recentCount": 0,
   "live": [
     {
@@ -217,10 +217,47 @@
       },
       "sources": [
         {
-          "title": "LiveXo HD",
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
+          "clearKeys": {
+            "ba1aa5b1269c8917f23e4bd6686f93ec": "292335548370995d4a0644cbf0b8511b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
+          "clearKeys": {
+            "ba1aa5b1269c8917f23e4bd6686f93ec": "292335548370995d4a0644cbf0b8511b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TAPMAD FHD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FANCODE (IND)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
           "directPlaybackPreferred": true
         }
       ]
@@ -2016,6 +2053,34 @@
       "teamB": {
         "name": "Friday Night Smackdown",
         "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png"
+      },
+      "sources": []
+    },
+    {
+      "id": "6",
+      "slug": "6",
+      "title": "Yair Rodriguez vs Steve Garcia",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "UFC",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2027-01-16T22:00:53.000Z",
+      "endTime": "2027-01-17T05:55:05.000Z",
+      "channel": "UFC",
+      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdajzlBlOsuc53TbzZcRVCvLSVU4mbPD9FYrbk2Ks6gYvW4iFvgmMGKru2yhc1xluSoTL7JsQzKm3dIu-0Ht_0nGoZT-1S_25daCAmNjmoo2qDr0oDvBKgyDyeMZ5UQ-x1Z75-bGGKTzIqgpJnM4yBZlFw8NvVSJfdTybX6leTbUVsNecx1Nik_jrtgsc/s1600/1000026291.png",
+      "homeTeam": "Yair Rodriguez",
+      "awayTeam": "Steve Garcia",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/461458/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/470057/image",
+      "teamA": {
+        "name": "Yair Rodriguez",
+        "logo": "https://img.sofascore.com/api/v1/team/461458/image"
+      },
+      "teamB": {
+        "name": "Steve Garcia",
+        "logo": "https://img.sofascore.com/api/v1/team/470057/image"
       },
       "sources": []
     }
