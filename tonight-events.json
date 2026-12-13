@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:15:23 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T06:15:23.600061Z",
-  "count": 69,
+  "last_update_time": "06:30:27 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T06:30:27.980412Z",
+  "count": 68,
   "liveCount": 2,
   "upcomingCount": 65,
-  "recentCount": 2,
+  "recentCount": 1,
   "live": [
     {
       "id": "22146",
@@ -2037,34 +2037,6 @@
       "teamB": {
         "name": "D. Lopes",
         "logo": "https://img.sofascore.com/api/v1/team/475844/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22496",
-      "slug": "22496",
-      "title": "Portland Trail Blazers vs Atlanta Hawks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T03:00:00.000Z",
-      "endTime": "2026-12-13T05:30:00.000Z",
-      "channel": "Portland Trail Blazers vs Atlanta Hawks",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "Atlanta Hawks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3414/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
-      "teamA": {
-        "name": "Portland Trail Blazers",
-        "logo": "https://img.sofascore.com/api/v1/team/3414/image"
-      },
-      "teamB": {
-        "name": "Atlanta Hawks",
-        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
       },
       "sources": []
     }
