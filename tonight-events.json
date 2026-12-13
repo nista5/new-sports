@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:15:23 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T02:15:23.794271Z",
+  "last_update_time": "02:30:30 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T02:30:30.011499Z",
   "count": 75,
-  "liveCount": 9,
+  "liveCount": 7,
   "upcomingCount": 66,
-  "recentCount": 0,
+  "recentCount": 2,
   "live": [
     {
       "id": "6",
@@ -130,107 +130,6 @@
           "clearKeys": {
             "a49085f8da5e65af1efff0edac830b1f": "4659bc58a85c062e3fe0c039a446fe47"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22147",
-      "slug": "22147",
-      "title": "West Indies Women vs Pakistan Women",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Twenty20 International Women",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-12T22:30:45.000Z",
-      "endTime": "2026-12-13T02:30:17.000Z",
-      "channel": "West Indies Women vs Pakistan Women",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "homeTeam": "West Indies Women",
-      "awayTeam": "Pakistan Women",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/213120/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/187808/image",
-      "teamA": {
-        "name": "West Indies Women",
-        "logo": "https://img.sofascore.com/api/v1/team/213120/image"
-      },
-      "teamB": {
-        "name": "Pakistan Women",
-        "logo": "https://img.sofascore.com/api/v1/team/187808/image"
-      },
-      "sources": [
-        {
-          "title": "FANCODE FHD 1",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "59410808ba6e9198106152d447b84b3b": "06cdafdbc983147a5e19f6f3fac21e47"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD 2",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "clearKeys": {
-            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22490",
-      "slug": "22490",
-      "title": "Washington Wizards vs Charlotte Hornets",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T00:00:00.000Z",
-      "endTime": "2026-12-13T02:30:00.000Z",
-      "channel": "Washington Wizards vs Charlotte Hornets",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "Charlotte Hornets",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3431/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3430/image",
-      "teamA": {
-        "name": "Washington Wizards",
-        "logo": "https://img.sofascore.com/api/v1/team/3431/image"
-      },
-      "teamB": {
-        "name": "Charlotte Hornets",
-        "logo": "https://img.sofascore.com/api/v1/team/3430/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62488/load-playlist?&.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://gooz.aapmains.net/new-stream-embed/62488?ad=111&Origin=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a9affc8e-056f-4f67-8323-75615a9be044/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/Y444AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -491,9 +390,9 @@
           "title": "WILLOW FHD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7kwjpmzgz5/out/v1/07b6d349e84e4bccb7558c00f7c45d0d/cenc.mpd",
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd",
           "clearKeys": {
-            "aac4d96e0582804106b10302694b2203": "a0ad310ca1c3186d2d6b68643aae5b00"
+            "2ac9be49f23b9852faec01d7cfb2ca8f": "8aff3a6c7dea7c0ad9c7f5ced99d9064"
           },
           "directPlaybackPreferred": true
         },
@@ -521,9 +420,9 @@
           "title": "WILLOW ALT",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/7kwjpmzgz5/out/v1/07b6d349e84e4bccb7558c00f7c45d0d/cenc.mpd",
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd",
           "clearKeys": {
-            "aac4d96e0582804106b10302694b2203": "a0ad310ca1c3186d2d6b68643aae5b00"
+            "2ac9be49f23b9852faec01d7cfb2ca8f": "8aff3a6c7dea7c0ad9c7f5ced99d9064"
           },
           "directPlaybackPreferred": true
         },
@@ -2445,5 +2344,62 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22147",
+      "slug": "22147",
+      "title": "West Indies Women vs Pakistan Women",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "Twenty20 International Women",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-12T22:30:45.000Z",
+      "endTime": "2026-12-13T02:30:17.000Z",
+      "channel": "West Indies Women vs Pakistan Women",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "homeTeam": "West Indies Women",
+      "awayTeam": "Pakistan Women",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/213120/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/187808/image",
+      "teamA": {
+        "name": "West Indies Women",
+        "logo": "https://img.sofascore.com/api/v1/team/213120/image"
+      },
+      "teamB": {
+        "name": "Pakistan Women",
+        "logo": "https://img.sofascore.com/api/v1/team/187808/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22490",
+      "slug": "22490",
+      "title": "Washington Wizards vs Charlotte Hornets",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T00:00:00.000Z",
+      "endTime": "2026-12-13T02:30:00.000Z",
+      "channel": "Washington Wizards vs Charlotte Hornets",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Charlotte Hornets",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3431/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3430/image",
+      "teamA": {
+        "name": "Washington Wizards",
+        "logo": "https://img.sofascore.com/api/v1/team/3431/image"
+      },
+      "teamB": {
+        "name": "Charlotte Hornets",
+        "logo": "https://img.sofascore.com/api/v1/team/3430/image"
+      },
+      "sources": []
+    }
+  ]
 }
