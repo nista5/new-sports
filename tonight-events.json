@@ -2,8 +2,8 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:15:22 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T16:15:22.457275Z",
+  "last_update_time": "04:30:27 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T16:30:27.027850Z",
   "count": 59,
   "liveCount": 12,
   "upcomingCount": 47,
@@ -700,10 +700,34 @@
       },
       "sources": [
         {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/05jdglmcqf/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "clearKeys": {
+            "6c8a1e5cbc1751ed3b1993224b091873": "539079ab24dce3c343f8ca995682ba15"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62528/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.56/hls/KIKIKI.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -737,10 +761,44 @@
       },
       "sources": [
         {
+          "title": "DAZN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l6rss6gmom/out/v1/229d0bbebb5e4f2fa5d68d0b3b4f52f0/cenc.mpd",
+          "clearKeys": {
+            "fcb04d60ee5384765819ebb2e070ffee": "810f9117cf189a89343532b568c38350"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "DAZN DE FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1dreuhbh4t/out/v1/89405b9592d2467b821c993049f7851e/cenc.mpd",
+          "clearKeys": {
+            "7946f402e6828c7731ef09b089035dda": "c11af5729ed62fb4f393009a75e3d16c"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/95148614.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.50/hls/LQQQAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
