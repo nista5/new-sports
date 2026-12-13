@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:15:22 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T23:15:22.715044Z",
-  "count": 36,
+  "last_update_time": "11:30:28 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T23:30:28.477923Z",
+  "count": 33,
   "liveCount": 5,
   "upcomingCount": 27,
-  "recentCount": 4,
+  "recentCount": 1,
   "live": [
     {
       "id": "4195",
@@ -1081,90 +1081,6 @@
       "teamB": {
         "name": "Toronto Raptors",
         "logo": "https://img.sofascore.com/api/v1/team/3433/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22548",
-      "slug": "22548",
-      "title": "Brooklyn Nets vs Boston Celtics",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T20:00:00.000Z",
-      "endTime": "2026-12-13T22:30:00.000Z",
-      "channel": "Brooklyn Nets vs Boston Celtics",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Brooklyn Nets",
-      "awayTeam": "Boston Celtics",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3436/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3422/image",
-      "teamA": {
-        "name": "Brooklyn Nets",
-        "logo": "https://img.sofascore.com/api/v1/team/3436/image"
-      },
-      "teamB": {
-        "name": "Boston Celtics",
-        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22527",
-      "slug": "22527",
-      "title": "Real Madrid vs Osasuna",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T20:00:00.000Z",
-      "endTime": "2026-12-13T22:20:00.000Z",
-      "channel": "Real Madrid vs Osasuna",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Real Madrid",
-      "awayTeam": "Osasuna",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2829/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2820/image",
-      "teamA": {
-        "name": "Real Madrid",
-        "logo": "https://img.sofascore.com/api/v1/team/2829/image"
-      },
-      "teamB": {
-        "name": "Osasuna",
-        "logo": "https://img.sofascore.com/api/v1/team/2820/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22544",
-      "slug": "22544",
-      "title": "Real Valladolid vs CD Tenerife",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T20:00:00.000Z",
-      "endTime": "2026-12-13T22:20:00.000Z",
-      "channel": "Real Valladolid vs CD Tenerife",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Real Valladolid",
-      "awayTeam": "CD Tenerife",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2831/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2822/image",
-      "teamA": {
-        "name": "Real Valladolid",
-        "logo": "https://img.sofascore.com/api/v1/team/2831/image"
-      },
-      "teamB": {
-        "name": "CD Tenerife",
-        "logo": "https://img.sofascore.com/api/v1/team/2822/image"
       },
       "sources": []
     }
