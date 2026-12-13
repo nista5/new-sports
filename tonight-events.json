@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:15:20 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T22:15:20.976156Z",
-  "count": 40,
-  "liveCount": 8,
+  "last_update_time": "10:30:25 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T22:30:25.903893Z",
+  "count": 38,
+  "liveCount": 5,
   "upcomingCount": 28,
-  "recentCount": 4,
+  "recentCount": 5,
   "live": [
     {
       "id": "4195",
@@ -90,208 +90,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "http://193.47.62.50/hls/NNNNAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22527",
-      "slug": "22527",
-      "title": "Real Madrid vs Osasuna",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T20:00:00.000Z",
-      "endTime": "2026-12-13T22:20:00.000Z",
-      "channel": "Real Madrid vs Osasuna",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "homeTeam": "Real Madrid",
-      "awayTeam": "Osasuna",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2829/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2820/image",
-      "teamA": {
-        "name": "Real Madrid",
-        "logo": "https://img.sofascore.com/api/v1/team/2829/image"
-      },
-      "teamB": {
-        "name": "Osasuna",
-        "logo": "https://img.sofascore.com/api/v1/team/2820/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN Multi Commentary",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bugtmfquov/out/v1/9fd7da04ebc74982a8a33bf80775b68a/cenc.mpd",
-          "clearKeys": {
-            "95c88f171283084c27bcada5cccb462e": "eb8dec84db3785ba9c8637603dcd8759"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PREMIER SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "clearKeys": {
-            "1444f4235529f183f0a5a486befe9cdb": "e5e3fec67a1bb3472a2089c8a0a2557f"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "beIN ENGLISH FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "clearKeys": {
-            "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FANCODE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "clearKeys": {
-            "0e47c9f3fc42508890477a3c08bdbefa": "f2886951de89b084ef21e4281ec20ab6"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "D SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "f836853d8eac19446ed9535f5fc568b1": "b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "clearKeys": {
-            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62575/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TAPMAD FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://hdl4.hzzdkj.cn/live/54462271.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.48/hls/GGGG.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22544",
-      "slug": "22544",
-      "title": "Real Valladolid vs CD Tenerife",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "LaLiga 2",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T20:00:00.000Z",
-      "endTime": "2026-12-13T22:20:00.000Z",
-      "channel": "Real Valladolid vs CD Tenerife",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "homeTeam": "Real Valladolid",
-      "awayTeam": "CD Tenerife",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2831/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2822/image",
-      "teamA": {
-        "name": "Real Valladolid",
-        "logo": "https://img.sofascore.com/api/v1/team/2831/image"
-      },
-      "teamB": {
-        "name": "CD Tenerife",
-        "logo": "https://img.sofascore.com/api/v1/team/2822/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "clearKeys": {
-            "a88617e904504ee291f49f0e60a51d49": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22548",
-      "slug": "22548",
-      "title": "Brooklyn Nets vs Boston Celtics",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T20:00:00.000Z",
-      "endTime": "2026-12-13T22:30:00.000Z",
-      "channel": "Brooklyn Nets vs Boston Celtics",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Brooklyn Nets",
-      "awayTeam": "Boston Celtics",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3436/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3422/image",
-      "teamA": {
-        "name": "Brooklyn Nets",
-        "logo": "https://img.sofascore.com/api/v1/team/3436/image"
-      },
-      "teamB": {
-        "name": "Boston Celtics",
-        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62573/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.47/hls/F222AAa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -1294,6 +1092,90 @@
   ],
   "recent": [
     {
+      "id": "22548",
+      "slug": "22548",
+      "title": "Brooklyn Nets vs Boston Celtics",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T20:00:00.000Z",
+      "endTime": "2026-12-13T22:30:00.000Z",
+      "channel": "Brooklyn Nets vs Boston Celtics",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "Boston Celtics",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3436/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3422/image",
+      "teamA": {
+        "name": "Brooklyn Nets",
+        "logo": "https://img.sofascore.com/api/v1/team/3436/image"
+      },
+      "teamB": {
+        "name": "Boston Celtics",
+        "logo": "https://img.sofascore.com/api/v1/team/3422/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22527",
+      "slug": "22527",
+      "title": "Real Madrid vs Osasuna",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T20:00:00.000Z",
+      "endTime": "2026-12-13T22:20:00.000Z",
+      "channel": "Real Madrid vs Osasuna",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Osasuna",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2829/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2820/image",
+      "teamA": {
+        "name": "Real Madrid",
+        "logo": "https://img.sofascore.com/api/v1/team/2829/image"
+      },
+      "teamB": {
+        "name": "Osasuna",
+        "logo": "https://img.sofascore.com/api/v1/team/2820/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22544",
+      "slug": "22544",
+      "title": "Real Valladolid vs CD Tenerife",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "LaLiga 2",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T20:00:00.000Z",
+      "endTime": "2026-12-13T22:20:00.000Z",
+      "channel": "Real Valladolid vs CD Tenerife",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "homeTeam": "Real Valladolid",
+      "awayTeam": "CD Tenerife",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2831/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2822/image",
+      "teamA": {
+        "name": "Real Valladolid",
+        "logo": "https://img.sofascore.com/api/v1/team/2831/image"
+      },
+      "teamB": {
+        "name": "CD Tenerife",
+        "logo": "https://img.sofascore.com/api/v1/team/2822/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22530",
       "slug": "22530",
       "title": "Olympique Lyonnais vs Olympique de Marseille",
@@ -1346,62 +1228,6 @@
       "teamB": {
         "name": "AC Milan",
         "logo": "https://img.sofascore.com/api/v1/team/2692/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22538",
-      "slug": "22538",
-      "title": "AFC Ajax vs SC Cambuur",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T19:00:00.000Z",
-      "endTime": "2026-12-13T21:20:00.000Z",
-      "channel": "AFC Ajax vs SC Cambuur",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "AFC Ajax",
-      "awayTeam": "SC Cambuur",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2953/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2970/image",
-      "teamA": {
-        "name": "AFC Ajax",
-        "logo": "https://img.sofascore.com/api/v1/team/2953/image"
-      },
-      "teamB": {
-        "name": "SC Cambuur",
-        "logo": "https://img.sofascore.com/api/v1/team/2970/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22518",
-      "slug": "22518",
-      "title": "Crystal Palace vs Manchester United",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Premier League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T19:00:00.000Z",
-      "endTime": "2026-12-13T21:20:00.000Z",
-      "channel": "Crystal Palace vs Manchester United",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "homeTeam": "Crystal Palace",
-      "awayTeam": "Manchester United",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/7/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/35/image",
-      "teamA": {
-        "name": "Crystal Palace",
-        "logo": "https://img.sofascore.com/api/v1/team/7/image"
-      },
-      "teamB": {
-        "name": "Manchester United",
-        "logo": "https://img.sofascore.com/api/v1/team/35/image"
       },
       "sources": []
     }
