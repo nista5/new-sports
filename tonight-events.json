@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:28 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T15:30:28.289029Z",
-  "count": 67,
+  "last_update_time": "03:45:21 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T15:45:21.323203Z",
+  "count": 65,
   "liveCount": 15,
-  "upcomingCount": 52,
+  "upcomingCount": 50,
   "recentCount": 0,
   "live": [
     {
@@ -123,80 +123,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22539",
-      "slug": "22539",
-      "title": "Willem II Tilburg vs ADO Den Haag",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T13:30:00.000Z",
-      "endTime": "2026-12-13T15:50:00.000Z",
-      "channel": "Willem II Tilburg vs ADO Den Haag",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "Willem II Tilburg",
-      "awayTeam": "ADO Den Haag",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2961/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2966/image",
-      "teamA": {
-        "name": "Willem II Tilburg",
-        "logo": "https://img.sofascore.com/api/v1/team/2961/image"
-      },
-      "teamB": {
-        "name": "ADO Den Haag",
-        "logo": "https://img.sofascore.com/api/v1/team/2966/image"
-      },
-      "sources": [
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/Y444AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22536",
-      "slug": "22536",
-      "title": "FC Groningen vs Feyenoord",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "VriendenLoterij Eredivisie",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T13:30:00.000Z",
-      "endTime": "2026-12-13T15:50:00.000Z",
-      "channel": "FC Groningen vs Feyenoord",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "homeTeam": "FC Groningen",
-      "awayTeam": "Feyenoord",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2951/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2959/image",
-      "teamA": {
-        "name": "FC Groningen",
-        "logo": "https://img.sofascore.com/api/v1/team/2951/image"
-      },
-      "teamB": {
-        "name": "Feyenoord",
-        "logo": "https://img.sofascore.com/api/v1/team/2959/image"
-      },
-      "sources": [
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/Y444AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -957,13 +883,11 @@
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "http://193.47.62.44/hls/4BBBAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22547",
       "slug": "22547",
@@ -972,11 +896,12 @@
       "sportEmoji": "⚽",
       "eventType": "U17 World Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T16:00:00.000Z",
       "endTime": "2026-12-13T18:20:00.000Z",
       "channel": "Spain U17 vs Italy U17",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
       "homeTeam": "Spain U17",
       "awayTeam": "Italy U17",
@@ -990,7 +915,38 @@
         "name": "Italy U17",
         "logo": "https://img.sofascore.com/api/v1/team/22616/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "TSN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FOX SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "clearKeys": {
+            "5466ebd70704bdeb657f0abf3c5ca4ef": "bdd79b72d8e48ed483aa623cc38a8a16"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "D SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "clearKeys": {
+            "03f12d6a3dbfd3a6fa7dd7f6417e0c11": "ea07b87acdf2e45be824cde4a1cf3504"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22545",
@@ -1000,11 +956,12 @@
       "sportEmoji": "⚽",
       "eventType": "Trendyol Süper Lig",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T16:00:00.000Z",
       "endTime": "2026-12-13T18:20:00.000Z",
       "channel": "Fenerbahçe vs Trabzonspor",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
       "homeTeam": "Fenerbahçe",
       "awayTeam": "Trabzonspor",
@@ -1018,8 +975,18 @@
         "name": "Trabzonspor",
         "logo": "https://img.sofascore.com/api/v1/team/3051/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "21178",
       "slug": "21178",
