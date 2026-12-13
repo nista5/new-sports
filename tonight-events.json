@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:32 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T14:00:32.709928Z",
+  "last_update_time": "02:15:24 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T14:15:24.060241Z",
   "count": 73,
-  "liveCount": 16,
-  "upcomingCount": 57,
+  "liveCount": 17,
+  "upcomingCount": 56,
   "recentCount": 0,
   "live": [
     {
@@ -582,6 +582,16 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "SKY SPORT PL FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd",
+          "clearKeys": {
+            "73dbf4db53f3b3ab2ee5d31e8a52d188": "b600d9fde1f441554a0f981dced9b1d1"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -791,6 +801,16 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "SKY SPORT PL FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "1106fb025da5b31657618344099c6c14": "788284538616a73b56214e90196a6e0f"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
@@ -848,6 +868,16 @@
           "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
           "clearKeys": {
             "fe2c5f277f82fd7e1d709d967cff0e31": "f51c6f367fb2233863051c57417b0e28"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SKY SPORT PL FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+          "clearKeys": {
+            "fa23a7c0d9c82f0c7b113506e202af8c": "a883237ef30932b731f71aa59a0805c0"
           },
           "directPlaybackPreferred": true
         },
@@ -913,6 +943,36 @@
           "directPlaybackPreferred": true
         },
         {
+          "title": "LIGUE1+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+          "clearKeys": {
+            "7dd0e534ce517ad281bfa15319c3a6ac": "1506e8621c17bfec3948abd4272daec2"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "27759a440e8ad821b800b3de00cd5851": "1b8743adee559f27845f55e8b4d639fe"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN Español FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "74cbe15488783fab07ff8c702fabafcd": "bb607803a49c2d6104f845e7886c971c"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
@@ -949,9 +1009,7 @@
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22512",
       "slug": "22512",
@@ -960,11 +1018,12 @@
       "sportEmoji": "⚽",
       "eventType": "Bundesliga",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:30:00.000Z",
       "endTime": "2026-12-13T16:50:00.000Z",
       "channel": "1. FSV Mainz 05 vs SC Freiburg",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
@@ -979,7 +1038,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/2538/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "21554",
       "slug": "21554",
