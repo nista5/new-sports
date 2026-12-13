@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:31 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T11:00:31.829259Z",
+  "last_update_time": "11:15:23 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T11:15:23.728334Z",
   "count": 75,
-  "liveCount": 4,
-  "upcomingCount": 71,
+  "liveCount": 6,
+  "upcomingCount": 69,
   "recentCount": 0,
   "live": [
     {
@@ -328,9 +328,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22520",
       "slug": "22520",
@@ -339,11 +337,12 @@
       "sportEmoji": "⚽",
       "eventType": "Serie A",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T11:30:00.000Z",
       "endTime": "2026-12-13T13:50:00.000Z",
       "channel": "Lazio vs AS Roma",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
       "homeTeam": "Lazio",
       "awayTeam": "AS Roma",
@@ -357,7 +356,28 @@
         "name": "AS Roma",
         "logo": "https://img.sofascore.com/api/v1/team/2702/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "TNT SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "cc91508324ce9dcaf425a43d58f1d9d4": "643e5474d9edd87c7d9091c8c97994ca"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SPORT 1 CZ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "clearKeys": {
+            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "10371",
@@ -367,11 +387,12 @@
       "sportEmoji": "⚽",
       "eventType": "Indian Super League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T11:30:01.000Z",
       "endTime": "2026-12-13T16:30:06.000Z",
       "channel": "Indian Super League ISL",
+      "badge": "LIVE",
       "banner": "https://iili.io/qqnkOG9.png",
       "homeTeam": "ISL",
       "awayTeam": "ISL",
@@ -385,8 +406,32 @@
         "name": "ISL",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "SonyLiv (ENG)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Footlive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=53bf277238df08cb83b70116babaa21e-1797081263682",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (HIN)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1212/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=53bf277238df08cb83b70116babaa21e-1797081263682",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/FIIIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22532",
       "slug": "22532",
