@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:32 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T13:00:32.095439Z",
+  "last_update_time": "01:15:22 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T13:15:22.334843Z",
   "count": 75,
-  "liveCount": 11,
-  "upcomingCount": 64,
+  "liveCount": 13,
+  "upcomingCount": 62,
   "recentCount": 0,
   "live": [
     {
@@ -87,15 +87,28 @@
         {
           "title": "HOTSTAR HIN (IND)",
           "manifestType": "mpd",
-          "drm": false,
-          "streamURL": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc",
+          "drm": true,
+          "streamURL": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+          "clearKeys": {
+            "effcadcbcc634296a6cf65e231f10000": "569c794c69ea496e9ad1887f557ea4dc"
+          },
           "directPlaybackPreferred": true
         },
         {
           "title": "HOTSTAR ENG (IND)",
           "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|Cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+          "clearKeys": {
+            "14d0c8ee09944c32bafea44a987d0000": "74d35f4034b14854bd3ca83dd3aa2fb1"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "JIO HOTSTAR (IND)",
+          "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|Cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1",
+          "streamURL": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8|Cookie=hdntl=exp=1797187456~acl=%2f*~id=7160a7e9d807ba8dfa72390d3ef66705~data=hdntl~hmac=2236c00dc923280d29d4385d64b544f3be66a3fa0d241395bfbe38442c326640&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
           "directPlaybackPreferred": true
         },
         {
@@ -758,9 +771,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22539",
       "slug": "22539",
@@ -769,11 +780,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T13:30:00.000Z",
       "endTime": "2026-12-13T15:50:00.000Z",
       "channel": "Willem II Tilburg vs ADO Den Haag",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "Willem II Tilburg",
       "awayTeam": "ADO Den Haag",
@@ -787,7 +799,15 @@
         "name": "ADO Den Haag",
         "logo": "https://img.sofascore.com/api/v1/team/2966/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22536",
@@ -797,11 +817,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T13:30:00.000Z",
       "endTime": "2026-12-13T15:50:00.000Z",
       "channel": "FC Groningen vs Feyenoord",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "FC Groningen",
       "awayTeam": "Feyenoord",
@@ -815,8 +836,18 @@
         "name": "Feyenoord",
         "logo": "https://img.sofascore.com/api/v1/team/2959/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22516",
       "slug": "22516",
