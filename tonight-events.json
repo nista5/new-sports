@@ -2,8 +2,8 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:45:22 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T16:45:22.598034Z",
+  "last_update_time": "05:00:31 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T17:00:31.886026Z",
   "count": 58,
   "liveCount": 11,
   "upcomingCount": 47,
@@ -667,10 +667,67 @@
       },
       "sources": [
         {
+          "title": "PARAMOUNT+ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i4zesbscc5/out/v1/9ae7e05539e74feda496e2f05c2da8a6/cenc.mpd",
+          "clearKeys": {
+            "ba3640e9bea193fad02e98a41f1abb96": "647e74d7ff27dd32cbdd7137fab909cd"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "FUBO SPORTS FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omzvjrbzbg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "clearKeys": {
+            "a47e15f81d070b9c732a9c6135da3905": "4c517d832f086e5308a752d6fd775fa2"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "beIN ENGLISH FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "DAZN ITALIA FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3m7lkgyliu/out/v1/53a20d6275324d869e8668433e57dbe8/cenc.mpd",
+          "clearKeys": {
+            "eac82d108a3a79ff615ea0347b86ee49": "9358088f1dba5ee46ec7d17ee3730bf5"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SPORT1 CZ FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "clearKeys": {
+            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62532/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/ICCCAAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
