@@ -2,8 +2,8 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:34 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T09:00:34.390809Z",
+  "last_update_time": "09:15:23 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T09:15:23.633596Z",
   "count": 68,
   "liveCount": 2,
   "upcomingCount": 66,
@@ -64,6 +64,16 @@
           "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "clearKeys": {
             "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "DD SPORTS HD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd",
+          "clearKeys": {
+            "e13ae85417414468842cf8de441822af": "978d6d696c8b097bc86e7b92b9e43c96"
           },
           "directPlaybackPreferred": true
         },
@@ -136,9 +146,9 @@
           "title": "WILLOW FHD",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myujtaz5ci/out/v1/2554a6a8c4d24a5b930a002a7a4b5141/cenc.mpd",
           "clearKeys": {
-            "b1ce622f57aa08981a0f5af227038bb2": "424a5f0cfa1876d9304f7fce6751b469"
+            "2698d34e922969ee472922cb0fea8a28": "fc7bf57c1a2a2a2af5a283dc28206a16"
           },
           "directPlaybackPreferred": true
         },
@@ -156,9 +166,9 @@
           "title": "WILLOW ALT",
           "manifestType": "mpd",
           "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/myujtaz5ci/out/v1/2554a6a8c4d24a5b930a002a7a4b5141/cenc.mpd",
           "clearKeys": {
-            "b1ce622f57aa08981a0f5af227038bb2": "424a5f0cfa1876d9304f7fce6751b469"
+            "2698d34e922969ee472922cb0fea8a28": "fc7bf57c1a2a2a2af5a283dc28206a16"
           },
           "directPlaybackPreferred": true
         },
