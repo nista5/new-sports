@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:28 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T00:30:28.559833Z",
+  "last_update_time": "12:45:24 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T00:45:24.049669Z",
   "count": 76,
-  "liveCount": 4,
-  "upcomingCount": 71,
+  "liveCount": 5,
+  "upcomingCount": 70,
   "recentCount": 1,
   "live": [
     {
@@ -278,9 +278,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22492",
       "slug": "22492",
@@ -289,11 +287,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T01:00:00.000Z",
       "endTime": "2026-12-13T03:30:00.000Z",
       "channel": "Cleveland Cavaliers vs Golden State Warriors",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Cleveland Cavaliers",
       "awayTeam": "Golden State Warriors",
@@ -307,8 +306,18 @@
         "name": "Golden State Warriors",
         "logo": "https://img.sofascore.com/api/v1/team/3428/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22493",
       "slug": "22493",
