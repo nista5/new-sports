@@ -2,8 +2,8 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:33 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T08:00:33.408374Z",
+  "last_update_time": "08:15:22 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T08:15:22.944628Z",
   "count": 67,
   "liveCount": 3,
   "upcomingCount": 64,
@@ -189,79 +189,6 @@
       ]
     },
     {
-      "id": "22148",
-      "slug": "22148",
-      "title": "South Africa Women vs India Women",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "Test International, Women",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T08:00:39.000Z",
-      "endTime": "2026-12-13T16:00:43.000Z",
-      "channel": "South Africa Women vs India Women",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "homeTeam": "South Africa Women",
-      "awayTeam": "India Women",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/213118/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/213119/image",
-      "teamA": {
-        "name": "South Africa Women",
-        "logo": "https://img.sofascore.com/api/v1/team/213118/image"
-      },
-      "teamB": {
-        "name": "India Women",
-        "logo": "https://img.sofascore.com/api/v1/team/213119/image"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
-          "clearKeys": {
-            "3afca093706d4f60b266a597f558db01": "39f371b255686f8bb20500ea8c2e2cd8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
-          "clearKeys": {
-            "3afca093706d4f60b266a597f558db01": "39f371b255686f8bb20500ea8c2e2cd8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SKY CRICKET FHD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "A SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HOTSTAR (IND)",
-          "manifestType": "mpd",
-          "drm": false,
-          "streamURL": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
       "id": "22366",
       "slug": "22366",
       "title": "India vs Sri Lanka",
@@ -269,11 +196,12 @@
       "sportEmoji": "🏏",
       "eventType": "One Day International",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T08:30:00.000Z",
       "endTime": "2026-12-13T17:00:56.000Z",
       "channel": "India vs Sri Lanka",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
       "homeTeam": "India",
       "awayTeam": "Sri Lanka",
@@ -287,8 +215,18 @@
         "name": "Sri Lanka",
         "logo": "https://img.sofascore.com/api/v1/team/187756/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "21554",
       "slug": "21554",
@@ -1938,6 +1876,34 @@
       "teamB": {
         "name": "NXT",
         "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png"
+      },
+      "sources": []
+    },
+    {
+      "id": "22148",
+      "slug": "22148",
+      "title": "South Africa Women vs India Women",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "One Day International, Women",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-16T08:00:05.000Z",
+      "endTime": "2026-12-16T16:00:09.000Z",
+      "channel": "South Africa Women vs India Women",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "homeTeam": "South Africa Women",
+      "awayTeam": "India Women",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/213118/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/213119/image",
+      "teamA": {
+        "name": "South Africa Women",
+        "logo": "https://img.sofascore.com/api/v1/team/213118/image"
+      },
+      "teamB": {
+        "name": "India Women",
+        "logo": "https://img.sofascore.com/api/v1/team/213119/image"
       },
       "sources": []
     },
