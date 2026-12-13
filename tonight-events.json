@@ -2,8 +2,8 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:15:23 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T11:15:23.728334Z",
+  "last_update_time": "11:30:28 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T11:30:28.200675Z",
   "count": 75,
   "liveCount": 6,
   "upcomingCount": 69,
@@ -411,14 +411,21 @@
           "title": "SonyLiv (ENG)",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Footlive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=53bf277238df08cb83b70116babaa21e-1797081263682",
+          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094587/Footlive1312/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=4f2fa20a727b6a9a440da73e854b183f-1797158064568",
           "directPlaybackPreferred": true
         },
         {
           "title": "SonyLiv (HIN)",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1212/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=53bf277238df08cb83b70116babaa21e-1797081263682",
+          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018457/Footlive1312/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=4f2fa20a727b6a9a440da73e854b183f-1797158064568",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (BEN)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1312/BEN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=4f2fa20a727b6a9a440da73e854b183f-1797158064568",
           "directPlaybackPreferred": true
         },
         {
