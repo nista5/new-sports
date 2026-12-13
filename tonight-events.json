@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:15:21 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T15:15:21.851083Z",
+  "last_update_time": "03:30:28 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T15:30:28.289029Z",
   "count": 67,
-  "liveCount": 14,
-  "upcomingCount": 53,
+  "liveCount": 15,
+  "upcomingCount": 52,
   "recentCount": 0,
   "live": [
     {
@@ -924,9 +924,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22537",
       "slug": "22537",
@@ -935,11 +933,12 @@
       "sportEmoji": "⚽",
       "eventType": "VriendenLoterij Eredivisie",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T15:45:00.000Z",
       "endTime": "2026-12-13T18:05:00.000Z",
       "channel": "AZ Alkmaar vs NEC Nijmegen",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
       "homeTeam": "AZ Alkmaar",
       "awayTeam": "NEC Nijmegen",
@@ -953,8 +952,18 @@
         "name": "NEC Nijmegen",
         "logo": "https://img.sofascore.com/api/v1/team/2962/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22547",
       "slug": "22547",
