@@ -2,10 +2,10 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:45:22 AM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T03:45:22.899854Z",
-  "count": 74,
-  "liveCount": 6,
+  "last_update_time": "04:00:33 AM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T04:00:33.938238Z",
+  "count": 73,
+  "liveCount": 5,
   "upcomingCount": 66,
   "recentCount": 2,
   "live": [
@@ -130,77 +130,6 @@
           "clearKeys": {
             "a49085f8da5e65af1efff0edac830b1f": "4659bc58a85c062e3fe0c039a446fe47"
           },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22493",
-      "slug": "22493",
-      "title": "Miami Heat vs New York Knicks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T01:30:00.000Z",
-      "endTime": "2026-12-13T04:00:00.000Z",
-      "channel": "Miami Heat vs New York Knicks",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "New York Knicks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3435/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3421/image",
-      "teamA": {
-        "name": "Miami Heat",
-        "logo": "https://img.sofascore.com/api/v1/team/3435/image"
-      },
-      "teamB": {
-        "name": "New York Knicks",
-        "logo": "https://img.sofascore.com/api/v1/team/3421/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS 4 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 5 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62494/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1683a722-ab53-4a79-a490-a2adad2989b0master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/J666A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -2309,6 +2238,34 @@
   ],
   "recent": [
     {
+      "id": "22493",
+      "slug": "22493",
+      "title": "Miami Heat vs New York Knicks",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T01:30:00.000Z",
+      "endTime": "2026-12-13T04:00:00.000Z",
+      "channel": "Miami Heat vs New York Knicks",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Miami Heat",
+      "awayTeam": "New York Knicks",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3435/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3421/image",
+      "teamA": {
+        "name": "Miami Heat",
+        "logo": "https://img.sofascore.com/api/v1/team/3435/image"
+      },
+      "teamB": {
+        "name": "New York Knicks",
+        "logo": "https://img.sofascore.com/api/v1/team/3421/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22492",
       "slug": "22492",
       "title": "Cleveland Cavaliers vs Golden State Warriors",
@@ -2333,34 +2290,6 @@
       "teamB": {
         "name": "Golden State Warriors",
         "logo": "https://img.sofascore.com/api/v1/team/3428/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22491",
-      "slug": "22491",
-      "title": "Philadelphia 76ers vs Orlando Magic",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T00:30:00.000Z",
-      "endTime": "2026-12-13T03:00:00.000Z",
-      "channel": "Philadelphia 76ers vs Orlando Magic",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Philadelphia 76ers",
-      "awayTeam": "Orlando Magic",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3420/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3437/image",
-      "teamA": {
-        "name": "Philadelphia 76ers",
-        "logo": "https://img.sofascore.com/api/v1/team/3420/image"
-      },
-      "teamB": {
-        "name": "Orlando Magic",
-        "logo": "https://img.sofascore.com/api/v1/team/3437/image"
       },
       "sources": []
     }
