@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:30:25 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T13:30:25.692079Z",
-  "count": 74,
-  "liveCount": 12,
-  "upcomingCount": 62,
+  "last_update_time": "01:45:22 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T13:45:22.889272Z",
+  "count": 73,
+  "liveCount": 15,
+  "upcomingCount": 58,
   "recentCount": 0,
   "live": [
     {
@@ -123,269 +123,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "21554",
-      "slug": "21554",
-      "title": "ILT International League T20",
-      "sport": "Cricket",
-      "sportEmoji": "🏏",
-      "eventType": "International League T20",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T10:00:30.000Z",
-      "endTime": "2026-12-13T18:30:34.000Z",
-      "channel": "ILT International League T20",
-      "badge": "LIVE",
-      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "homeTeam": "ILT T20",
-      "awayTeam": "ILT T20",
-      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "teamA": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "teamB": {
-        "name": "ILT T20",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-      },
-      "sources": [
-        {
-          "title": "WILLOW FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd",
-          "clearKeys": {
-            "870bf7b72cd31d6999a048e47e24c3a9": "2024e0ba79b49c22a435221e735f3020"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "WILLOW ALT",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd",
-          "clearKeys": {
-            "870bf7b72cd31d6999a048e47e24c3a9": "2024e0ba79b49c22a435221e735f3020"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 HIN HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ZEE ZEST (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "clearKeys": {
-            "ffa2f9e64ca542f9a13f6ebc11292468": "ac0b546c754884618e5b2c2c986e4735"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "UNITE8 SPORTS (IND)",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "clearKeys": {
-            "bc07a988d49941908240015df4bcf1ce": "0e1aec6204677fe10f2aafaf92f43060"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22520",
-      "slug": "22520",
-      "title": "Lazio vs AS Roma",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Serie A",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T11:30:00.000Z",
-      "endTime": "2026-12-13T13:50:00.000Z",
-      "channel": "Lazio vs AS Roma",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "homeTeam": "Lazio",
-      "awayTeam": "AS Roma",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/2699/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/2702/image",
-      "teamA": {
-        "name": "Lazio",
-        "logo": "https://img.sofascore.com/api/v1/team/2699/image"
-      },
-      "teamB": {
-        "name": "AS Roma",
-        "logo": "https://img.sofascore.com/api/v1/team/2702/image"
-      },
-      "sources": [
-        {
-          "title": "DAZN SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ievaxrbsxp/out/v1/84bf5abded7244538c12ca5800fe8bbc/cenc.mpd",
-          "clearKeys": {
-            "401cb2709c38c4985c972ace96e40798": "750cc3bc476cd5b9fccfa2a57e8d2733"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "PARAMOUNT+ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jd6rxbovky/out/v1/87f602e1fa8840f48f82e45419fde1a8/cenc.mpd",
-          "clearKeys": {
-            "02959d7b794aa6a7d21c8348308c7556": "9bfe9cb6dc41b7c1d18807465d2a8baf"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "FUBO SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "clearKeys": {
-            "e09a0900100e5ac77d4adb45a602a86b": "7da511a38053d3e150d38f47ac7d8298"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TNT SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "cc91508324ce9dcaf425a43d58f1d9d4": "643e5474d9edd87c7d9091c8c97994ca"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "DAZN ITALIA FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwajtzs12i/out/v1/1ce9e16d368d4bc7b78b4e5870a4479c/cenc.mpd",
-          "clearKeys": {
-            "8daf80ff3b4da449f742603726b74985": "34c3341f9380af008c71e367babc8005"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SPORT 1 CZ FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "clearKeys": {
-            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62510/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549230_gqzm.m3u8?auth_key=1797164628-0-0-55bcfa015c97b9884cdcf5b7a5ab9723&token=1b2656ac7a2e73b2&device=4&platform=rrty",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/K888AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "10371",
-      "slug": "10371",
-      "title": "Indian Super League ISL",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Indian Super League",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T11:30:01.000Z",
-      "endTime": "2026-12-13T16:30:06.000Z",
-      "channel": "Indian Super League ISL",
-      "badge": "LIVE",
-      "banner": "https://iili.io/qqnkOG9.png",
-      "homeTeam": "ISL",
-      "awayTeam": "ISL",
-      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "teamA": {
-        "name": "ISL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
-      },
-      "teamB": {
-        "name": "ISL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
-      },
-      "sources": [
-        {
-          "title": "PRIME VIDEO FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zouniogr2u/out/v1/4dab743119f44a94aea9ad0e5e9a635e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36",
-          "clearKeys": {
-            "ab44d5e28b0ec66e946b2993b5f945d7": "e623211e9880906ad3d1925cc2863aee"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (ENG)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094587/Footlive1312/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=4f2fa20a727b6a9a440da73e854b183f-1797158064568",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (HIN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018457/Footlive1312/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=4f2fa20a727b6a9a440da73e854b183f-1797158064568",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SonyLiv (BEN)",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1312/BEN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=4f2fa20a727b6a9a440da73e854b183f-1797158064568",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/K888AAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
@@ -805,9 +542,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22516",
       "slug": "22516",
@@ -816,11 +551,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:00.000Z",
       "endTime": "2026-12-13T16:20:00.000Z",
       "channel": "Sunderland vs Nottingham Forest",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Sunderland",
       "awayTeam": "Nottingham Forest",
@@ -834,7 +570,29 @@
         "name": "Nottingham Forest",
         "logo": "https://img.sofascore.com/api/v1/team/14/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62512/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/09459915.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.50/hls/KIIIA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22531",
@@ -844,11 +602,12 @@
       "sportEmoji": "⚽",
       "eventType": "Championship",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:00.000Z",
       "endTime": "2026-12-13T16:20:00.000Z",
       "channel": "Lincoln City vs Norwich City",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
       "homeTeam": "Lincoln City",
       "awayTeam": "Norwich City",
@@ -862,7 +621,15 @@
         "name": "Norwich City",
         "logo": "https://img.sofascore.com/api/v1/team/263/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/K111AAQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22521",
@@ -872,11 +639,12 @@
       "sportEmoji": "⚽",
       "eventType": "Serie A",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:00.000Z",
       "endTime": "2026-12-13T16:20:00.000Z",
       "channel": "Inter vs Torino",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
       "homeTeam": "Inter",
       "awayTeam": "Torino",
@@ -890,7 +658,29 @@
         "name": "Torino",
         "logo": "https://img.sofascore.com/api/v1/team/2696/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62514/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/50717287.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/NOOOOAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22514",
@@ -900,11 +690,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:00.000Z",
       "endTime": "2026-12-13T16:20:00.000Z",
       "channel": "Arsenal vs Bournemouth",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Arsenal",
       "awayTeam": "Bournemouth",
@@ -918,7 +709,29 @@
         "name": "Bournemouth",
         "logo": "https://img.sofascore.com/api/v1/team/60/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62515/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.55/hls/KIIIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22515",
@@ -928,11 +741,12 @@
       "sportEmoji": "⚽",
       "eventType": "Premier League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:00.000Z",
       "endTime": "2026-12-13T16:20:00.000Z",
       "channel": "Brighton & Hove Albion vs Everton",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "homeTeam": "Brighton & Hove Albion",
       "awayTeam": "Everton",
@@ -946,7 +760,29 @@
         "name": "Everton",
         "logo": "https://img.sofascore.com/api/v1/team/48/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62513/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://hdl4.hzzdkj.cn/live/95148614.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.59/hls/KIII.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22528",
@@ -956,11 +792,12 @@
       "sportEmoji": "⚽",
       "eventType": "Ligue 1",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T14:00:00.000Z",
       "endTime": "2026-12-13T16:20:00.000Z",
       "channel": "Lorient vs LOSC Lille",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
       "homeTeam": "Lorient",
       "awayTeam": "LOSC Lille",
@@ -973,6 +810,44 @@
       "teamB": {
         "name": "LOSC Lille",
         "logo": "https://img.sofascore.com/api/v1/team/1643/image"
+      },
+      "sources": [
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/K111.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "10371",
+      "slug": "10371",
+      "title": "Indian Super League ISL",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Indian Super League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-13T14:00:51.000Z",
+      "endTime": "2026-12-13T16:30:06.000Z",
+      "channel": "Indian Super League ISL",
+      "banner": "https://iili.io/qqnkOG9.png",
+      "homeTeam": "ISL",
+      "awayTeam": "ISL",
+      "homeLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "teamA": {
+        "name": "ISL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
+      },
+      "teamB": {
+        "name": "ISL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
       },
       "sources": []
     },
@@ -1001,6 +876,34 @@
       "teamB": {
         "name": "SC Freiburg",
         "logo": "https://img.sofascore.com/api/v1/team/2538/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "21554",
+      "slug": "21554",
+      "title": "ILT International League T20",
+      "sport": "Cricket",
+      "sportEmoji": "🏏",
+      "eventType": "International League T20",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-13T14:30:50.000Z",
+      "endTime": "2026-12-13T18:30:34.000Z",
+      "channel": "ILT International League T20",
+      "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "homeTeam": "ILT T20",
+      "awayTeam": "ILT T20",
+      "homeLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "awayLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+      "teamA": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+      },
+      "teamB": {
+        "name": "ILT T20",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
       },
       "sources": []
     },
