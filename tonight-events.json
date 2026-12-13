@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:15:21 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T19:15:21.061200Z",
+  "last_update_time": "07:30:27 PM 13-12-2026",
+  "fetched_at_utc": "2026-12-13T19:30:27.210571Z",
   "count": 56,
-  "liveCount": 17,
-  "upcomingCount": 39,
+  "liveCount": 19,
+  "upcomingCount": 37,
   "recentCount": 0,
   "live": [
     {
@@ -969,9 +969,7 @@
         "logo": "https://img.sofascore.com/api/v1/team/35/image"
       },
       "sources": []
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22530",
       "slug": "22530",
@@ -980,11 +978,12 @@
       "sportEmoji": "⚽",
       "eventType": "Ligue 1",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T19:45:00.000Z",
       "endTime": "2026-12-13T22:05:00.000Z",
       "channel": "Olympique Lyonnais vs Olympique de Marseille",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
       "homeTeam": "Olympique Lyonnais",
       "awayTeam": "Olympique de Marseille",
@@ -1008,11 +1007,12 @@
       "sportEmoji": "⚽",
       "eventType": "Serie A",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-13T19:45:00.000Z",
       "endTime": "2026-12-13T22:05:00.000Z",
       "channel": "SSC Napoli vs AC Milan",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
       "homeTeam": "SSC Napoli",
       "awayTeam": "AC Milan",
@@ -1027,7 +1027,9 @@
         "logo": "https://img.sofascore.com/api/v1/team/2692/image"
       },
       "sources": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "22527",
       "slug": "22527",
