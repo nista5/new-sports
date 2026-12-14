@@ -2,142 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:30 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T00:00:30.493046Z",
+  "last_update_time": "12:15:27 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T00:15:27.808428Z",
   "count": 32,
-  "liveCount": 5,
+  "liveCount": 3,
   "upcomingCount": 27,
-  "recentCount": 0,
+  "recentCount": 2,
   "live": [
-    {
-      "id": "4195",
-      "slug": "4195",
-      "title": "NFL Redzone",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL Redzone",
-      "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T17:55:31.000Z",
-      "endTime": "2026-12-14T00:00:36.000Z",
-      "channel": "NFL Redzone",
-      "badge": "LIVE",
-      "banner": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "homeTeam": "NFL Redzone",
-      "awayTeam": "NFL Redzone",
-      "homeLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "awayLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "teamA": {
-        "name": "NFL Redzone",
-        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
-      },
-      "teamB": {
-        "name": "NFL Redzone",
-        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
-      },
-      "sources": [
-        {
-          "title": "RedZone - Week 14",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd",
-          "clearKeys": {
-            "05e0b82c50a7f189adc88878bd0df59f": "4b4d454f8eb8b93092a91d600a65961e"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "REDZONE FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "85f340146e46533b39d1415d90746352": "448aafcc613ddfd448f14d9275eda19b"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "NFL RedZone HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62517/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo RedZone",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62518/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62519/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62551/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.50/hls/NNNNAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22506",
-      "slug": "22506",
-      "title": "Las Vegas Raiders vs Los Angeles Chargers",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T21:05:00.000Z",
-      "endTime": "2026-12-14T00:05:00.000Z",
-      "channel": "Las Vegas Raiders vs Los Angeles Chargers",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Las Vegas Raiders",
-      "awayTeam": "Los Angeles Chargers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4390/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4429/image",
-      "teamA": {
-        "name": "Las Vegas Raiders",
-        "logo": "https://img.sofascore.com/api/v1/team/4390/image"
-      },
-      "teamB": {
-        "name": "Los Angeles Chargers",
-        "logo": "https://img.sofascore.com/api/v1/team/4429/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62570/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo NFL",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62571/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22507",
       "slug": "22507",
@@ -1055,5 +926,62 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22506",
+      "slug": "22506",
+      "title": "Las Vegas Raiders vs Los Angeles Chargers",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T21:05:00.000Z",
+      "endTime": "2026-12-14T00:05:00.000Z",
+      "channel": "Las Vegas Raiders vs Los Angeles Chargers",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "Las Vegas Raiders",
+      "awayTeam": "Los Angeles Chargers",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4390/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4429/image",
+      "teamA": {
+        "name": "Las Vegas Raiders",
+        "logo": "https://img.sofascore.com/api/v1/team/4390/image"
+      },
+      "teamB": {
+        "name": "Los Angeles Chargers",
+        "logo": "https://img.sofascore.com/api/v1/team/4429/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "4195",
+      "slug": "4195",
+      "title": "NFL Redzone",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL Redzone",
+      "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T17:55:31.000Z",
+      "endTime": "2026-12-14T00:00:36.000Z",
+      "channel": "NFL Redzone",
+      "banner": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+      "homeTeam": "NFL Redzone",
+      "awayTeam": "NFL Redzone",
+      "homeLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+      "awayLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+      "teamA": {
+        "name": "NFL Redzone",
+        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
+      },
+      "teamB": {
+        "name": "NFL Redzone",
+        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
+      },
+      "sources": []
+    }
+  ]
 }
