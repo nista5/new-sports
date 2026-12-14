@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:30:26 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T01:30:26.186223Z",
+  "last_update_time": "01:45:22 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T01:45:22.055395Z",
   "count": 28,
-  "liveCount": 1,
-  "upcomingCount": 26,
+  "liveCount": 3,
+  "upcomingCount": 24,
   "recentCount": 1,
   "live": [
     {
@@ -88,9 +88,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22553",
       "slug": "22553",
@@ -99,11 +97,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-14T02:00:00.000Z",
       "endTime": "2026-12-14T04:30:00.000Z",
       "channel": "Sacramento Kings vs New Orleans Pelicans",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Sacramento Kings",
       "awayTeam": "New Orleans Pelicans",
@@ -117,7 +116,15 @@
         "name": "New Orleans Pelicans",
         "logo": "https://img.sofascore.com/api/v1/team/5539/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22425",
@@ -127,11 +134,12 @@
       "sportEmoji": "⚽",
       "eventType": "Liga MX, Apertura",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-14T02:00:07.000Z",
       "endTime": "2026-12-14T04:30:15.000Z",
       "channel": "Cruz Azul vs CD Guadalajara",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
       "homeTeam": "Cruz Azul",
       "awayTeam": "CD Guadalajara",
@@ -145,8 +153,31 @@
         "name": "CD Guadalajara",
         "logo": "https://img.sofascore.com/api/v1/team/1938/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "TUDN MEXICO FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "763ce1ebcaf23502c8cf357c6ef423e1": "0c5e6c0820a1ea28753721db00272411"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "CANAL5 MX FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "d695093ea3e66d75a4d213a3e2cbf360": "01be3f645e89a067d2786c295f68dde4"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22368",
       "slug": "22368",
