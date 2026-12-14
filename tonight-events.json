@@ -2,178 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:15:21 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T04:15:21.785452Z",
+  "last_update_time": "04:30:28 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T04:30:28.084364Z",
   "count": 37,
-  "liveCount": 3,
+  "liveCount": 0,
   "upcomingCount": 34,
-  "recentCount": 0,
-  "live": [
-    {
-      "id": "22509",
-      "slug": "22509",
-      "title": "Green Bay Packers vs Buffalo Bills",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-14T01:20:00.000Z",
-      "endTime": "2026-12-14T04:20:00.000Z",
-      "channel": "Green Bay Packers vs Buffalo Bills",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Green Bay Packers",
-      "awayTeam": "Buffalo Bills",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4420/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4414/image",
-      "teamA": {
-        "name": "Green Bay Packers",
-        "logo": "https://img.sofascore.com/api/v1/team/4420/image"
-      },
-      "teamB": {
-        "name": "Buffalo Bills",
-        "logo": "https://img.sofascore.com/api/v1/team/4414/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS 1 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 3 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 5 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "SporTV BR FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "clearKeys": {
-            "9009b7189e3e68cc09d17811f2beb55a": "dd3f96a94c909da48ff40c92aabf8cf3"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22553",
-      "slug": "22553",
-      "title": "Sacramento Kings vs New Orleans Pelicans",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-14T02:00:00.000Z",
-      "endTime": "2026-12-14T04:30:00.000Z",
-      "channel": "Sacramento Kings vs New Orleans Pelicans",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Sacramento Kings",
-      "awayTeam": "New Orleans Pelicans",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3413/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/5539/image",
-      "teamA": {
-        "name": "Sacramento Kings",
-        "logo": "https://img.sofascore.com/api/v1/team/3413/image"
-      },
-      "teamB": {
-        "name": "New Orleans Pelicans",
-        "logo": "https://img.sofascore.com/api/v1/team/5539/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62617/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62617/load-playlist?&.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://gooz.aapmains.net/new-stream-embed/62617?ad=111&Origin=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22425",
-      "slug": "22425",
-      "title": "Cruz Azul vs CD Guadalajara",
-      "sport": "Football",
-      "sportEmoji": "⚽",
-      "eventType": "Liga MX, Apertura",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-14T02:00:07.000Z",
-      "endTime": "2026-12-14T04:30:15.000Z",
-      "channel": "Cruz Azul vs CD Guadalajara",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-      "homeTeam": "Cruz Azul",
-      "awayTeam": "CD Guadalajara",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/1947/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/1938/image",
-      "teamA": {
-        "name": "Cruz Azul",
-        "logo": "https://img.sofascore.com/api/v1/team/1947/image"
-      },
-      "teamB": {
-        "name": "CD Guadalajara",
-        "logo": "https://img.sofascore.com/api/v1/team/1938/image"
-      },
-      "sources": [
-        {
-          "title": "TUDN MEXICO FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "763ce1ebcaf23502c8cf357c6ef423e1": "0c5e6c0820a1ea28753721db00272411"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "CANAL5 MX FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "d695093ea3e66d75a4d213a3e2cbf360": "01be3f645e89a067d2786c295f68dde4"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    }
-  ],
+  "recentCount": 3,
+  "live": [],
   "upcoming": [
     {
       "id": "22368",
@@ -1128,5 +963,90 @@
       "sources": []
     }
   ],
-  "recent": []
+  "recent": [
+    {
+      "id": "22425",
+      "slug": "22425",
+      "title": "Cruz Azul vs CD Guadalajara",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Liga MX, Apertura",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-14T02:00:07.000Z",
+      "endTime": "2026-12-14T04:30:15.000Z",
+      "channel": "Cruz Azul vs CD Guadalajara",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+      "homeTeam": "Cruz Azul",
+      "awayTeam": "CD Guadalajara",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1947/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/1938/image",
+      "teamA": {
+        "name": "Cruz Azul",
+        "logo": "https://img.sofascore.com/api/v1/team/1947/image"
+      },
+      "teamB": {
+        "name": "CD Guadalajara",
+        "logo": "https://img.sofascore.com/api/v1/team/1938/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22553",
+      "slug": "22553",
+      "title": "Sacramento Kings vs New Orleans Pelicans",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-14T02:00:00.000Z",
+      "endTime": "2026-12-14T04:30:00.000Z",
+      "channel": "Sacramento Kings vs New Orleans Pelicans",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "New Orleans Pelicans",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3413/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/5539/image",
+      "teamA": {
+        "name": "Sacramento Kings",
+        "logo": "https://img.sofascore.com/api/v1/team/3413/image"
+      },
+      "teamB": {
+        "name": "New Orleans Pelicans",
+        "logo": "https://img.sofascore.com/api/v1/team/5539/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22509",
+      "slug": "22509",
+      "title": "Green Bay Packers vs Buffalo Bills",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-14T01:20:00.000Z",
+      "endTime": "2026-12-14T04:20:00.000Z",
+      "channel": "Green Bay Packers vs Buffalo Bills",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "Green Bay Packers",
+      "awayTeam": "Buffalo Bills",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4420/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4414/image",
+      "teamA": {
+        "name": "Green Bay Packers",
+        "logo": "https://img.sofascore.com/api/v1/team/4420/image"
+      },
+      "teamB": {
+        "name": "Buffalo Bills",
+        "logo": "https://img.sofascore.com/api/v1/team/4414/image"
+      },
+      "sources": []
+    }
+  ]
 }
