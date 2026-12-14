@@ -2,131 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:15:27 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T00:15:27.808428Z",
+  "last_update_time": "12:30:26 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T00:30:26.742663Z",
   "count": 32,
-  "liveCount": 3,
+  "liveCount": 1,
   "upcomingCount": 27,
-  "recentCount": 2,
+  "recentCount": 4,
   "live": [
-    {
-      "id": "22507",
-      "slug": "22507",
-      "title": "San Francisco 49ers vs Los Angeles Rams",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T21:25:00.000Z",
-      "endTime": "2026-12-14T00:25:00.000Z",
-      "channel": "San Francisco 49ers vs Los Angeles Rams",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "San Francisco 49ers",
-      "awayTeam": "Los Angeles Rams",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4389/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4387/image",
-      "teamA": {
-        "name": "San Francisco 49ers",
-        "logo": "https://img.sofascore.com/api/v1/team/4389/image"
-      },
-      "teamB": {
-        "name": "Los Angeles Rams",
-        "logo": "https://img.sofascore.com/api/v1/team/4387/image"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62569/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo NFL",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62568/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22508",
-      "slug": "22508",
-      "title": "Seattle Seahawks vs New York Giants",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T21:25:00.000Z",
-      "endTime": "2026-12-14T00:25:00.000Z",
-      "channel": "Seattle Seahawks vs New York Giants",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Seattle Seahawks",
-      "awayTeam": "New York Giants",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4430/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4426/image",
-      "teamA": {
-        "name": "Seattle Seahawks",
-        "logo": "https://img.sofascore.com/api/v1/team/4430/image"
-      },
-      "teamB": {
-        "name": "New York Giants",
-        "logo": "https://img.sofascore.com/api/v1/team/4426/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS 1 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 3 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 5 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62567/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo NFL",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62566/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22551",
       "slug": "22551",
@@ -927,6 +809,62 @@
     }
   ],
   "recent": [
+    {
+      "id": "22507",
+      "slug": "22507",
+      "title": "San Francisco 49ers vs Los Angeles Rams",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T21:25:00.000Z",
+      "endTime": "2026-12-14T00:25:00.000Z",
+      "channel": "San Francisco 49ers vs Los Angeles Rams",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "San Francisco 49ers",
+      "awayTeam": "Los Angeles Rams",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4389/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4387/image",
+      "teamA": {
+        "name": "San Francisco 49ers",
+        "logo": "https://img.sofascore.com/api/v1/team/4389/image"
+      },
+      "teamB": {
+        "name": "Los Angeles Rams",
+        "logo": "https://img.sofascore.com/api/v1/team/4387/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22508",
+      "slug": "22508",
+      "title": "Seattle Seahawks vs New York Giants",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-13T21:25:00.000Z",
+      "endTime": "2026-12-14T00:25:00.000Z",
+      "channel": "Seattle Seahawks vs New York Giants",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "Seattle Seahawks",
+      "awayTeam": "New York Giants",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4430/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4426/image",
+      "teamA": {
+        "name": "Seattle Seahawks",
+        "logo": "https://img.sofascore.com/api/v1/team/4430/image"
+      },
+      "teamB": {
+        "name": "New York Giants",
+        "logo": "https://img.sofascore.com/api/v1/team/4426/image"
+      },
+      "sources": []
+    },
     {
       "id": "22506",
       "slug": "22506",
