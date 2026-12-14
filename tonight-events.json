@@ -2,53 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:15:21 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T01:15:21.461767Z",
-  "count": 30,
-  "liveCount": 2,
+  "last_update_time": "01:30:26 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T01:30:26.186223Z",
+  "count": 28,
+  "liveCount": 1,
   "upcomingCount": 26,
-  "recentCount": 2,
+  "recentCount": 1,
   "live": [
-    {
-      "id": "22551",
-      "slug": "22551",
-      "title": "Chicago Bulls vs Houston Rockets",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-13T23:00:00.000Z",
-      "endTime": "2026-12-14T01:30:00.000Z",
-      "channel": "Chicago Bulls vs Houston Rockets",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Houston Rockets",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3409/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3412/image",
-      "teamA": {
-        "name": "Chicago Bulls",
-        "logo": "https://img.sofascore.com/api/v1/team/3409/image"
-      },
-      "teamB": {
-        "name": "Houston Rockets",
-        "logo": "https://img.sofascore.com/api/v1/team/3412/image"
-      },
-      "sources": [
-        {
-          "title": "NOVA SPORTS FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "clearKeys": {
-            "11223344556677889900112233445566": "4b80724d0ef86bcb2c21f7999d67739d"
-          },
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22509",
       "slug": "22509",
@@ -862,58 +822,30 @@
   ],
   "recent": [
     {
-      "id": "22507",
-      "slug": "22507",
-      "title": "San Francisco 49ers vs Los Angeles Rams",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "id": "22551",
+      "slug": "22551",
+      "title": "Chicago Bulls vs Houston Rockets",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "status": "finished",
       "statusLabel": "Finished",
-      "startTime": "2026-12-13T21:25:00.000Z",
-      "endTime": "2026-12-14T00:25:00.000Z",
-      "channel": "San Francisco 49ers vs Los Angeles Rams",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "San Francisco 49ers",
-      "awayTeam": "Los Angeles Rams",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4389/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4387/image",
+      "startTime": "2026-12-13T23:00:00.000Z",
+      "endTime": "2026-12-14T01:30:00.000Z",
+      "channel": "Chicago Bulls vs Houston Rockets",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Houston Rockets",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3409/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3412/image",
       "teamA": {
-        "name": "San Francisco 49ers",
-        "logo": "https://img.sofascore.com/api/v1/team/4389/image"
+        "name": "Chicago Bulls",
+        "logo": "https://img.sofascore.com/api/v1/team/3409/image"
       },
       "teamB": {
-        "name": "Los Angeles Rams",
-        "logo": "https://img.sofascore.com/api/v1/team/4387/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22508",
-      "slug": "22508",
-      "title": "Seattle Seahawks vs New York Giants",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T21:25:00.000Z",
-      "endTime": "2026-12-14T00:25:00.000Z",
-      "channel": "Seattle Seahawks vs New York Giants",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Seattle Seahawks",
-      "awayTeam": "New York Giants",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4430/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4426/image",
-      "teamA": {
-        "name": "Seattle Seahawks",
-        "logo": "https://img.sofascore.com/api/v1/team/4430/image"
-      },
-      "teamB": {
-        "name": "New York Giants",
-        "logo": "https://img.sofascore.com/api/v1/team/4426/image"
+        "name": "Houston Rockets",
+        "logo": "https://img.sofascore.com/api/v1/team/3412/image"
       },
       "sources": []
     }
