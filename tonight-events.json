@@ -2,14 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:45:21 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T04:45:21.190526Z",
+  "last_update_time": "05:00:30 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T05:00:30.285524Z",
   "count": 34,
-  "liveCount": 0,
-  "upcomingCount": 34,
+  "liveCount": 1,
+  "upcomingCount": 33,
   "recentCount": 0,
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "id": "22368",
       "slug": "22368",
@@ -18,11 +17,12 @@
       "sportEmoji": "🏏",
       "eventType": "Women's U19 Asia Cup",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-14T05:00:29.000Z",
       "endTime": "2026-12-14T13:00:34.000Z",
       "channel": "Women U19 Asia Cup",
+      "badge": "LIVE",
       "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
       "homeTeam": "Asia Cup",
       "awayTeam": "Asia Cup",
@@ -36,8 +36,62 @@
         "name": "Asia Cup",
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "WILLOW FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
+          "clearKeys": {
+            "f1f656241daf94e6535469aebe1ab72d": "1061ff7a77af855579694c198817da45"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "STARZPLAY FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "clearKeys": {
+            "0ae4f162eec3e6f2b580a5bf0f4a64d4": "03483335db81cba5bbcf51b6d31196d9"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "WILLOW ALT",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
+          "clearKeys": {
+            "f1f656241daf94e6535469aebe1ab72d": "1061ff7a77af855579694c198817da45"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SonyLiv (Asia)",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/criclive1412/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=f15151bb744c6cede59dcd6d500d667f-1797222862383",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "T SPORTS HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TEN CRICKET HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "10371",
       "slug": "10371",
