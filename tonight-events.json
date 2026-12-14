@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:33 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T01:00:33.889125Z",
-  "count": 32,
-  "liveCount": 1,
-  "upcomingCount": 27,
-  "recentCount": 4,
+  "last_update_time": "01:15:21 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T01:15:21.461767Z",
+  "count": 30,
+  "liveCount": 2,
+  "upcomingCount": 26,
+  "recentCount": 2,
   "live": [
     {
       "id": "22551",
@@ -48,9 +48,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22509",
       "slug": "22509",
@@ -59,11 +57,12 @@
       "sportEmoji": "🏈",
       "eventType": "NFL",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-14T01:20:00.000Z",
       "endTime": "2026-12-14T04:20:00.000Z",
       "channel": "Green Bay Packers vs Buffalo Bills",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
       "homeTeam": "Green Bay Packers",
       "awayTeam": "Buffalo Bills",
@@ -77,8 +76,61 @@
         "name": "Buffalo Bills",
         "logo": "https://img.sofascore.com/api/v1/team/4414/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "TSN SPORTS 1 FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TSN SPORTS 2 FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "85b277daf5aae05833fe43a68f587968": "d52d7e9bc0bcd98787efd547ac91eca0"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TSN SPORTS 3 FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "TSN SPORTS 5 FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "clearKeys": {
+            "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "SporTV BR FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "clearKeys": {
+            "9009b7189e3e68cc09d17811f2beb55a": "dd3f96a94c909da48ff40c92aabf8cf3"
+          },
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22553",
       "slug": "22553",
@@ -862,62 +914,6 @@
       "teamB": {
         "name": "New York Giants",
         "logo": "https://img.sofascore.com/api/v1/team/4426/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22506",
-      "slug": "22506",
-      "title": "Las Vegas Raiders vs Los Angeles Chargers",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T21:05:00.000Z",
-      "endTime": "2026-12-14T00:05:00.000Z",
-      "channel": "Las Vegas Raiders vs Los Angeles Chargers",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Las Vegas Raiders",
-      "awayTeam": "Los Angeles Chargers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4390/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4429/image",
-      "teamA": {
-        "name": "Las Vegas Raiders",
-        "logo": "https://img.sofascore.com/api/v1/team/4390/image"
-      },
-      "teamB": {
-        "name": "Los Angeles Chargers",
-        "logo": "https://img.sofascore.com/api/v1/team/4429/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "4195",
-      "slug": "4195",
-      "title": "NFL Redzone",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL Redzone",
-      "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T17:55:31.000Z",
-      "endTime": "2026-12-14T00:00:36.000Z",
-      "channel": "NFL Redzone",
-      "banner": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "homeTeam": "NFL Redzone",
-      "awayTeam": "NFL Redzone",
-      "homeLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "awayLogo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-      "teamA": {
-        "name": "NFL Redzone",
-        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
-      },
-      "teamB": {
-        "name": "NFL Redzone",
-        "logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png"
       },
       "sources": []
     }
