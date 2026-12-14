@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:45:22 PM 13-12-2026",
-  "fetched_at_utc": "2026-12-13T23:45:22.594987Z",
-  "count": 33,
+  "last_update_time": "12:00:30 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T00:00:30.493046Z",
+  "count": 32,
   "liveCount": 5,
   "upcomingCount": 27,
-  "recentCount": 1,
+  "recentCount": 0,
   "live": [
     {
       "id": "4195",
@@ -1055,34 +1055,5 @@
       "sources": []
     }
   ],
-  "recent": [
-    {
-      "id": "22549",
-      "slug": "22549",
-      "title": "Oklahoma City Thunder vs Toronto Raptors",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-13T20:30:00.000Z",
-      "endTime": "2026-12-13T23:00:00.000Z",
-      "channel": "Oklahoma City Thunder vs Toronto Raptors",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Toronto Raptors",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3418/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3433/image",
-      "teamA": {
-        "name": "Oklahoma City Thunder",
-        "logo": "https://img.sofascore.com/api/v1/team/3418/image"
-      },
-      "teamB": {
-        "name": "Toronto Raptors",
-        "logo": "https://img.sofascore.com/api/v1/team/3433/image"
-      },
-      "sources": []
-    }
-  ]
+  "recent": []
 }
