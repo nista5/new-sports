@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:15:23 AM 14-12-2026",
-  "fetched_at_utc": "2026-12-14T03:15:23.785388Z",
-  "count": 27,
+  "last_update_time": "03:30:27 AM 14-12-2026",
+  "fetched_at_utc": "2026-12-14T03:30:27.143162Z",
+  "count": 37,
   "liveCount": 3,
-  "upcomingCount": 24,
+  "upcomingCount": 34,
   "recentCount": 0,
   "live": [
     {
@@ -44,16 +44,6 @@
           "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "clearKeys": {
             "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 2 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "85b277daf5aae05833fe43a68f587968": "d52d7e9bc0bcd98787efd547ac91eca0"
           },
           "directPlaybackPreferred": true
         },
@@ -122,6 +112,13 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://chatgpt.hereisman.net/playlist/62617/load-playlist?|Referer=https://gooz.aapmains.net",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62617/load-playlist?&.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://gooz.aapmains.net/new-stream-embed/62617?ad=111&Origin=https://gooz.aapmains.net",
           "directPlaybackPreferred": true
         }
       ]
@@ -599,6 +596,258 @@
       "sources": []
     },
     {
+      "id": "22561",
+      "slug": "22561",
+      "title": "Al-Hazem vs Al-Qadsiah",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Saudi Pro League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T14:50:00.000Z",
+      "endTime": "2026-12-15T17:10:00.000Z",
+      "channel": "Al-Hazem vs Al-Qadsiah",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "homeTeam": "Al-Hazem",
+      "awayTeam": "Al-Qadsiah",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/168086/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/56027/image",
+      "teamA": {
+        "name": "Al-Hazem",
+        "logo": "https://img.sofascore.com/api/v1/team/168086/image"
+      },
+      "teamB": {
+        "name": "Al-Qadsiah",
+        "logo": "https://img.sofascore.com/api/v1/team/56027/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22562",
+      "slug": "22562",
+      "title": "Al-Ahli vs Al-Ettifaq",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Saudi Pro League",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T17:30:00.000Z",
+      "endTime": "2026-12-15T19:50:00.000Z",
+      "channel": "Al-Ahli vs Al-Ettifaq",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "homeTeam": "Al-Ahli",
+      "awayTeam": "Al-Ettifaq",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/34469/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/34318/image",
+      "teamA": {
+        "name": "Al-Ahli",
+        "logo": "https://img.sofascore.com/api/v1/team/34469/image"
+      },
+      "teamB": {
+        "name": "Al-Ettifaq",
+        "logo": "https://img.sofascore.com/api/v1/team/34318/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22565",
+      "slug": "22565",
+      "title": "CE Europa vs Málaga CF",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Copa del Rey",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T18:00:00.000Z",
+      "endTime": "2026-12-15T20:20:00.000Z",
+      "channel": "CE Europa vs Málaga CF",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "homeTeam": "CE Europa",
+      "awayTeam": "Málaga CF",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/135672/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2830/image",
+      "teamA": {
+        "name": "CE Europa",
+        "logo": "https://img.sofascore.com/api/v1/team/135672/image"
+      },
+      "teamB": {
+        "name": "Málaga CF",
+        "logo": "https://img.sofascore.com/api/v1/team/2830/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22566",
+      "slug": "22566",
+      "title": "Zamora CF vs Real Betis",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Copa del Rey",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T18:00:00.000Z",
+      "endTime": "2026-12-15T20:20:00.000Z",
+      "channel": "Zamora CF vs Real Betis",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "homeTeam": "Zamora CF",
+      "awayTeam": "Real Betis",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/24379/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2816/image",
+      "teamA": {
+        "name": "Zamora CF",
+        "logo": "https://img.sofascore.com/api/v1/team/24379/image"
+      },
+      "teamB": {
+        "name": "Real Betis",
+        "logo": "https://img.sofascore.com/api/v1/team/2816/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22563",
+      "slug": "22563",
+      "title": "Manchester City vs Bradford City",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "EFL Cup",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T20:00:00.000Z",
+      "endTime": "2026-12-15T22:20:00.000Z",
+      "channel": "Manchester City vs Bradford City",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Bradford City",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/17/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/22/image",
+      "teamA": {
+        "name": "Manchester City",
+        "logo": "https://img.sofascore.com/api/v1/team/17/image"
+      },
+      "teamB": {
+        "name": "Bradford City",
+        "logo": "https://img.sofascore.com/api/v1/team/22/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22564",
+      "slug": "22564",
+      "title": "Bologna vs Palermo",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Coppa Italia",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T20:00:00.000Z",
+      "endTime": "2026-12-15T22:20:00.000Z",
+      "channel": "Bologna vs Palermo",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+      "homeTeam": "Bologna",
+      "awayTeam": "Palermo",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2685/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2715/image",
+      "teamA": {
+        "name": "Bologna",
+        "logo": "https://img.sofascore.com/api/v1/team/2685/image"
+      },
+      "teamB": {
+        "name": "Palermo",
+        "logo": "https://img.sofascore.com/api/v1/team/2715/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22569",
+      "slug": "22569",
+      "title": "Real Zaragoza vs FC Barcelona",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Copa del Rey",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T20:00:00.000Z",
+      "endTime": "2026-12-15T22:20:00.000Z",
+      "channel": "Real Zaragoza vs FC Barcelona",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "homeTeam": "Real Zaragoza",
+      "awayTeam": "FC Barcelona",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/2815/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2817/image",
+      "teamA": {
+        "name": "Real Zaragoza",
+        "logo": "https://img.sofascore.com/api/v1/team/2815/image"
+      },
+      "teamB": {
+        "name": "FC Barcelona",
+        "logo": "https://img.sofascore.com/api/v1/team/2817/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22567",
+      "slug": "22567",
+      "title": "Antequera vs Villarreal",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Copa del Rey",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T20:00:00.000Z",
+      "endTime": "2026-12-15T22:20:00.000Z",
+      "channel": "Antequera vs Villarreal",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "homeTeam": "Antequera",
+      "awayTeam": "Villarreal",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/24323/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2819/image",
+      "teamA": {
+        "name": "Antequera",
+        "logo": "https://img.sofascore.com/api/v1/team/24323/image"
+      },
+      "teamB": {
+        "name": "Villarreal",
+        "logo": "https://img.sofascore.com/api/v1/team/2819/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22568",
+      "slug": "22568",
+      "title": "FC Cartagena vs Sevilla",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "Copa del Rey",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-15T20:00:00.000Z",
+      "endTime": "2026-12-15T22:20:00.000Z",
+      "channel": "FC Cartagena vs Sevilla",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "homeTeam": "FC Cartagena",
+      "awayTeam": "Sevilla",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/24329/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/2833/image",
+      "teamA": {
+        "name": "FC Cartagena",
+        "logo": "https://img.sofascore.com/api/v1/team/24329/image"
+      },
+      "teamB": {
+        "name": "Sevilla",
+        "logo": "https://img.sofascore.com/api/v1/team/2833/image"
+      },
+      "sources": []
+    },
+    {
       "id": "15",
       "slug": "15",
       "title": "WWE NXT",
@@ -707,6 +956,34 @@
       "teamB": {
         "name": "Sri Lanka",
         "logo": "https://img.sofascore.com/api/v1/team/187756/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22570",
+      "slug": "22570",
+      "title": "Paris Saint-Germain vs Mamelodi Sundowns",
+      "sport": "Football",
+      "sportEmoji": "⚽",
+      "eventType": "FIFA Intercontinental Cup",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "startTime": "2026-12-16T16:00:00.000Z",
+      "endTime": "2026-12-16T18:20:00.000Z",
+      "channel": "Paris Saint-Germain vs Mamelodi Sundowns",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Mamelodi Sundowns",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/1644/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/7665/image",
+      "teamA": {
+        "name": "Paris Saint-Germain",
+        "logo": "https://img.sofascore.com/api/v1/team/1644/image"
+      },
+      "teamB": {
+        "name": "Mamelodi Sundowns",
+        "logo": "https://img.sofascore.com/api/v1/team/7665/image"
       },
       "sources": []
     },
