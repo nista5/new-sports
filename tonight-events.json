@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:29 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T02:30:29.447968Z",
+  "last_update_time": "02:45:24 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T02:45:24.083954Z",
   "count": 39,
-  "liveCount": 9,
-  "upcomingCount": 27,
+  "liveCount": 10,
+  "upcomingCount": 26,
   "recentCount": 3,
   "live": [
     {
@@ -455,9 +455,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22582",
       "slug": "22582",
@@ -466,11 +464,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-15T03:00:00.000Z",
       "endTime": "2026-12-15T05:30:00.000Z",
       "channel": "Los Angeles Lakers vs New Orleans Pelicans",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Los Angeles Lakers",
       "awayTeam": "New Orleans Pelicans",
@@ -484,8 +483,25 @@
         "name": "New Orleans Pelicans",
         "logo": "https://img.sofascore.com/api/v1/team/5539/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "HD QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e63144a-3204-4f37-8671-02dc756129e6/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.44/hls/LLLLAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22230",
       "slug": "22230",
