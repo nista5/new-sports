@@ -8,7 +8,7 @@ import datetime
 import urllib.request
 import urllib.error
 
-API_URL      = "https://www.livexo.fun/api/public/tonight-events"
+API_URL      = "https://xo.livexoapp1.workers.dev/api/public/tonight-events"
 OUTPUT_FILE  = "tonight-events.json"
 RETRIES      = 3
 TIMEOUT      = 30  # seconds
