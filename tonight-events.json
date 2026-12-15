@@ -2,80 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:32 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T04:00:32.752872Z",
+  "last_update_time": "04:15:22 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T04:15:22.245850Z",
   "count": 35,
   "liveCount": 5,
-  "upcomingCount": 26,
-  "recentCount": 4,
+  "upcomingCount": 25,
+  "recentCount": 5,
   "live": [
-    {
-      "id": "22571",
-      "slug": "22571",
-      "title": "Jacksonville Jaguars vs Pittsburgh Steelers",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-15T01:15:00.000Z",
-      "endTime": "2026-12-15T04:15:00.000Z",
-      "channel": "Jacksonville Jaguars vs Pittsburgh Steelers",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Jacksonville Jaguars",
-      "awayTeam": "Pittsburgh Steelers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4386/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4345/image",
-      "teamA": {
-        "name": "Jacksonville Jaguars",
-        "logo": "https://img.sofascore.com/api/v1/team/4386/image"
-      },
-      "teamB": {
-        "name": "Pittsburgh Steelers",
-        "logo": "https://img.sofascore.com/api/v1/team/4345/image"
-      },
-      "sources": [
-        {
-          "title": "TSN SPORTS 1 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "TSN SPORTS 3 FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "clearKeys": {
-            "d3250252765347a0c2603c6cb4869f8c": "0c19319460da7e9ed816db46ce839b37"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ESPN DEPORTES FHD",
-          "manifestType": "mpd",
-          "drm": true,
-          "streamURL": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "clearKeys": {
-            "65cb9621899ef1b3815e01f9d441aa9f": "a4fa4d7cb0525057990cd5a34802b0e7"
-          },
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62633/load-playlist?&.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=https://gooz.aapmains.net/new-stream-embed/62633?ad=111&Origin=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22580",
       "slug": "22580",
@@ -264,9 +197,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22367",
       "slug": "22367",
@@ -275,11 +206,12 @@
       "sportEmoji": "🏏",
       "eventType": "One Day International Women",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-15T04:30:00.000Z",
       "endTime": "2026-12-15T13:00:02.000Z",
       "channel": "Sri Lanka Women vs Australia Women",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
       "homeTeam": "Sri Lanka Women",
       "awayTeam": "Australia Women",
@@ -293,8 +225,18 @@
         "name": "Australia Women",
         "logo": "https://img.sofascore.com/api/v1/team/213117/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22368",
       "slug": "22368",
@@ -997,6 +939,34 @@
     }
   ],
   "recent": [
+    {
+      "id": "22571",
+      "slug": "22571",
+      "title": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "sport": "Football",
+      "sportEmoji": "🏈",
+      "eventType": "NFL",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-15T01:15:00.000Z",
+      "endTime": "2026-12-15T04:15:00.000Z",
+      "channel": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+      "homeTeam": "Jacksonville Jaguars",
+      "awayTeam": "Pittsburgh Steelers",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/4386/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/4345/image",
+      "teamA": {
+        "name": "Jacksonville Jaguars",
+        "logo": "https://img.sofascore.com/api/v1/team/4386/image"
+      },
+      "teamB": {
+        "name": "Pittsburgh Steelers",
+        "logo": "https://img.sofascore.com/api/v1/team/4345/image"
+      },
+      "sources": []
+    },
     {
       "id": "22579",
       "slug": "22579",
