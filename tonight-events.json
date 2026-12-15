@@ -2,11 +2,11 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:28 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T00:30:28.524715Z",
+  "last_update_time": "12:45:23 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T00:45:23.238452Z",
   "count": 39,
-  "liveCount": 5,
-  "upcomingCount": 34,
+  "liveCount": 8,
+  "upcomingCount": 31,
   "recentCount": 0,
   "live": [
     {
@@ -234,9 +234,7 @@
           "directPlaybackPreferred": true
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "22576",
       "slug": "22576",
@@ -245,11 +243,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-15T01:00:00.000Z",
       "endTime": "2026-12-15T03:30:00.000Z",
       "channel": "Memphis Grizzlies vs Golden State Warriors",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Memphis Grizzlies",
       "awayTeam": "Golden State Warriors",
@@ -263,7 +262,15 @@
         "name": "Golden State Warriors",
         "logo": "https://img.sofascore.com/api/v1/team/3428/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22577",
@@ -273,11 +280,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-15T01:00:00.000Z",
       "endTime": "2026-12-15T03:30:00.000Z",
       "channel": "Chicago Bulls vs Miami Heat",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Chicago Bulls",
       "awayTeam": "Miami Heat",
@@ -291,7 +299,15 @@
         "name": "Miami Heat",
         "logo": "https://img.sofascore.com/api/v1/team/3435/image"
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
     },
     {
       "id": "22578",
@@ -301,11 +317,12 @@
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-15T01:00:00.000Z",
       "endTime": "2026-12-15T03:30:00.000Z",
       "channel": "Dallas Mavericks vs Milwaukee Bucks",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "homeTeam": "Dallas Mavericks",
       "awayTeam": "Milwaukee Bucks",
@@ -319,8 +336,18 @@
         "name": "Milwaukee Bucks",
         "logo": "https://img.sofascore.com/api/v1/team/3410/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "LiveXo HD",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22571",
       "slug": "22571",
