@@ -2,8 +2,8 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:15:22 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T01:15:22.011974Z",
+  "last_update_time": "01:30:29 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T01:30:29.448135Z",
   "count": 39,
   "liveCount": 10,
   "upcomingCount": 29,
@@ -207,7 +207,7 @@
           "title": "LiveXo HD",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/58315/load-playlist?|Referer=https://gooz.aapmains.net",
+          "streamURL": "https://chatgpt.hereisman.net/playlist/62654/load-playlist?|Referer=https://gooz.aapmains.net",
           "directPlaybackPreferred": true
         },
         {
@@ -215,13 +215,6 @@
           "manifestType": "hls",
           "drm": false,
           "streamURL": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "ALT SERVER",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://streamscenter.online/&Origin=https://streamscenter.online",
           "directPlaybackPreferred": true
         },
         {
@@ -235,7 +228,7 @@
           "title": "LOW QUALITY",
           "manifestType": "hls",
           "drm": false,
-          "streamURL": "http://193.47.62.41/hls/TGGGAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "streamURL": "http://193.47.62.59/hls/nnnn.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "directPlaybackPreferred": true
         }
       ]
