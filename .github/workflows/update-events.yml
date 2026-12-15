@@ -1,7 +1,12 @@
 name: Update Tonight Events
 
 on:
-  workflow_dispatch:              # ম্যানুয়াল রান
+  workflow_dispatch:
+
+  # প্রতি ৩০ মিনিটে অটো আপডেট চাইলে
+  # নিচের schedule অংশের comment তুলে দেবে।
+  # schedule:
+  #   - cron: "*/30 * * * *"
 
 permissions:
   contents: write
@@ -16,25 +21,78 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Checkout repo
+      # 1. Checkout Public Repository
+      - name: Checkout Public repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
+      # 2. Checkout Private Repository
+      - name: Checkout Private Python script
+        uses: actions/checkout@v4
+        with:
+          repository: nista5/new-sports-private
+          token: ${{ secrets.PRIVATE_FETCH_TOKEN }}
+          path: private-source
+          persist-credentials: false
+
+      # 3. Setup Python
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
-      - name: Fetch & process JSON
-        run: python3 scripts/fetch_events.py
-
-      - name: Commit & Push (only if changed)
+      # 4. Check Private Script
+      - name: Check private script
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          test -f private-source/scripts/fetch_events.py
+          echo "Private Python script found."
+
+      # 5. Git config
+      - name: Git config
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # 6. Fetch & Process JSON
+      - name: Fetch & process JSON
+        run: |
+          python3 private-source/scripts/fetch_events.py
+
+      # 7. Validate JSON
+      - name: Validate JSON
+        run: |
+          test -s tonight-events.json
+
+          python3 - <<'PY'
+          import json
+
+          with open("tonight-events.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          for key in ("live", "upcoming", "recent"):
+              if not isinstance(data.get(key), list):
+                  raise ValueError(f"Invalid or missing {key} list")
+
+          print("JSON validation successful")
+          print("Total:", data.get("count"))
+          print("LIVE:", data.get("liveCount"))
+          print("UPCOMING:", data.get("upcomingCount"))
+          print("RECENT:", data.get("recentCount"))
+          PY
+
+      # 8. Commit & Push Public JSON
+      - name: Commit & Push
+        run: |
           git add tonight-events.json
+
           if git diff --cached --quiet; then
             echo "No changes — skipping commit"
-          else
-            git commit -m "update tonight-events $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push
+            exit 0
           fi
+
+          git commit -m "update tonight-events $(TZ='Asia/Dhaka' date +'%Y-%m-%d %I:%M:%S %p')"
+
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+
+          git push
