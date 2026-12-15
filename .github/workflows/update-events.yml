@@ -3,13 +3,12 @@ name: Update Tonight Events
 on:
   workflow_dispatch:
 
-  # প্রতি ৩০ মিনিটে অটো আপডেট চাইলে
-  # নিচের schedule অংশের comment তুলে দেবে।
+  # প্রতি ৩০ মিনিটে চালাতে চাইলে comment তুলে দেবে।
   # schedule:
   #   - cron: "*/30 * * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: update-events
@@ -25,16 +24,15 @@ jobs:
       - name: Checkout Public repo
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          persist-credentials: false
 
       # 2. Checkout Private Repository
-      - name: Checkout Private Python script
+      - name: Checkout Private repo
         uses: actions/checkout@v4
         with:
           repository: nista5/new-sports-private
           token: ${{ secrets.PRIVATE_FETCH_TOKEN }}
           path: private-source
-          persist-credentials: false
 
       # 3. Setup Python
       - name: Setup Python
@@ -43,24 +41,20 @@ jobs:
           python-version: "3.12"
 
       # 4. Check Private Script
-      - name: Check private script
+      - name: Check private files
         run: |
           test -f private-source/scripts/fetch_events.py
-          echo "Private Python script found."
+          echo "Private script found."
 
-      # 5. Git config
-      - name: Git config
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      # 6. Fetch & Process JSON
+      # 5. Fetch & Process JSON
       - name: Fetch & process JSON
+        working-directory: private-source
         run: |
-          python3 private-source/scripts/fetch_events.py
+          python3 scripts/fetch_events.py
 
-      # 7. Validate JSON
+      # 6. Validate Private JSON
       - name: Validate JSON
+        working-directory: private-source
         run: |
           test -s tonight-events.json
 
@@ -72,7 +66,7 @@ jobs:
 
           for key in ("live", "upcoming", "recent"):
               if not isinstance(data.get(key), list):
-                  raise ValueError(f"Invalid or missing {key} list")
+                  raise ValueError(f"Invalid {key} data")
 
           print("JSON validation successful")
           print("Total:", data.get("count"))
@@ -81,8 +75,16 @@ jobs:
           print("RECENT:", data.get("recentCount"))
           PY
 
-      # 8. Commit & Push Public JSON
-      - name: Commit & Push
+      # 7. Git config
+      - name: Git config
+        working-directory: private-source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # 8. Commit & Push to Private Repository
+      - name: Commit & Push Private JSON
+        working-directory: private-source
         run: |
           git add tonight-events.json
 
@@ -93,6 +95,5 @@ jobs:
 
           git commit -m "update tonight-events $(TZ='Asia/Dhaka' date +'%Y-%m-%d %I:%M:%S %p')"
 
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-
+          git pull --rebase origin HEAD
           git push
