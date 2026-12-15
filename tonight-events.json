@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:41 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T05:00:41.902676Z",
-  "count": 31,
+  "last_update_time": "05:15:22 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T05:15:22.078420Z",
+  "count": 30,
   "liveCount": 4,
   "upcomingCount": 24,
-  "recentCount": 3,
+  "recentCount": 2,
   "live": [
     {
       "id": "22582",
@@ -957,34 +957,6 @@
       "teamB": {
         "name": "Atlanta Hawks",
         "logo": "https://img.sofascore.com/api/v1/team/3423/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22571",
-      "slug": "22571",
-      "title": "Jacksonville Jaguars vs Pittsburgh Steelers",
-      "sport": "Football",
-      "sportEmoji": "🏈",
-      "eventType": "NFL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-15T01:15:00.000Z",
-      "endTime": "2026-12-15T04:15:00.000Z",
-      "channel": "Jacksonville Jaguars vs Pittsburgh Steelers",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "homeTeam": "Jacksonville Jaguars",
-      "awayTeam": "Pittsburgh Steelers",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/4386/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/4345/image",
-      "teamA": {
-        "name": "Jacksonville Jaguars",
-        "logo": "https://img.sofascore.com/api/v1/team/4386/image"
-      },
-      "teamB": {
-        "name": "Pittsburgh Steelers",
-        "logo": "https://img.sofascore.com/api/v1/team/4345/image"
       },
       "sources": []
     }
