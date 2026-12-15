@@ -2,71 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:35 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T03:00:35.890923Z",
+  "last_update_time": "03:15:22 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T03:15:22.305441Z",
   "count": 39,
-  "liveCount": 10,
+  "liveCount": 9,
   "upcomingCount": 25,
-  "recentCount": 4,
+  "recentCount": 5,
   "live": [
-    {
-      "id": "14",
-      "slug": "14",
-      "title": "WWE Raw",
-      "sport": "Boxing",
-      "sportEmoji": "🥊",
-      "eventType": "Monday Night Raw",
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-15T00:00:46.000Z",
-      "endTime": "2026-12-15T03:00:50.000Z",
-      "channel": "WWE Raw",
-      "badge": "LIVE",
-      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-      "homeTeam": "Raw",
-      "awayTeam": "Raw",
-      "homeLogo": "https://iili.io/C3vwB0Q.png",
-      "awayLogo": "https://iili.io/C3vwB0Q.png",
-      "teamA": {
-        "name": "Raw",
-        "logo": "https://iili.io/C3vwB0Q.png"
-      },
-      "teamB": {
-        "name": "Raw",
-        "logo": "https://iili.io/C3vwB0Q.png"
-      },
-      "sources": [
-        {
-          "title": "LiveXo HD",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://chatgpt.hereisman.net/playlist/62654/load-playlist?|Referer=https://gooz.aapmains.net",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LiveXo LIVE",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?|Referer=https://26hrwgorfcmh.windows-devs.top/",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/nnnn.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22576",
       "slug": "22576",
@@ -1210,6 +1152,34 @@
     }
   ],
   "recent": [
+    {
+      "id": "14",
+      "slug": "14",
+      "title": "WWE Raw",
+      "sport": "Boxing",
+      "sportEmoji": "🥊",
+      "eventType": "Monday Night Raw",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-15T00:00:46.000Z",
+      "endTime": "2026-12-15T03:00:50.000Z",
+      "channel": "WWE Raw",
+      "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+      "homeTeam": "Raw",
+      "awayTeam": "Raw",
+      "homeLogo": "https://iili.io/C3vwB0Q.png",
+      "awayLogo": "https://iili.io/C3vwB0Q.png",
+      "teamA": {
+        "name": "Raw",
+        "logo": "https://iili.io/C3vwB0Q.png"
+      },
+      "teamB": {
+        "name": "Raw",
+        "logo": "https://iili.io/C3vwB0Q.png"
+      },
+      "sources": []
+    },
     {
       "id": "22575",
       "slug": "22575",
