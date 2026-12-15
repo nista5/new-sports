@@ -2,101 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:15:22 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T04:15:22.245850Z",
-  "count": 35,
-  "liveCount": 5,
+  "last_update_time": "04:30:26 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T04:30:26.580722Z",
+  "count": 32,
+  "liveCount": 3,
   "upcomingCount": 25,
-  "recentCount": 5,
+  "recentCount": 4,
   "live": [
-    {
-      "id": "22580",
-      "slug": "22580",
-      "title": "Utah Jazz vs Minnesota Timberwolves",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-15T02:00:00.000Z",
-      "endTime": "2026-12-15T04:30:00.000Z",
-      "channel": "Utah Jazz vs Minnesota Timberwolves",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Utah Jazz",
-      "awayTeam": "Minnesota Timberwolves",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3434/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
-      "teamA": {
-        "name": "Utah Jazz",
-        "logo": "https://img.sofascore.com/api/v1/team/3434/image"
-      },
-      "teamB": {
-        "name": "Minnesota Timberwolves",
-        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
-      },
-      "sources": [
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2533fc41-90a5-4798-a534-9e4a3aa9040d/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.41/hls/JJJJAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
-    {
-      "id": "22581",
-      "slug": "22581",
-      "title": "Phoenix Suns vs Atlanta Hawks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-15T02:00:00.000Z",
-      "endTime": "2026-12-15T04:30:00.000Z",
-      "channel": "Phoenix Suns vs Atlanta Hawks",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Atlanta Hawks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3416/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
-      "teamA": {
-        "name": "Phoenix Suns",
-        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
-      },
-      "teamB": {
-        "name": "Atlanta Hawks",
-        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
-      },
-      "sources": [
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/109d616d-ada2-481b-996a-a492718d6a60/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.59/hls/OOOOAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22582",
       "slug": "22582",
@@ -940,6 +852,62 @@
   ],
   "recent": [
     {
+      "id": "22580",
+      "slug": "22580",
+      "title": "Utah Jazz vs Minnesota Timberwolves",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-15T02:00:00.000Z",
+      "endTime": "2026-12-15T04:30:00.000Z",
+      "channel": "Utah Jazz vs Minnesota Timberwolves",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Minnesota Timberwolves",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3434/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
+      "teamA": {
+        "name": "Utah Jazz",
+        "logo": "https://img.sofascore.com/api/v1/team/3434/image"
+      },
+      "teamB": {
+        "name": "Minnesota Timberwolves",
+        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
+      },
+      "sources": []
+    },
+    {
+      "id": "22581",
+      "slug": "22581",
+      "title": "Phoenix Suns vs Atlanta Hawks",
+      "sport": "Basketball",
+      "sportEmoji": "🏀",
+      "eventType": "NBA",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "status": "finished",
+      "statusLabel": "Finished",
+      "startTime": "2026-12-15T02:00:00.000Z",
+      "endTime": "2026-12-15T04:30:00.000Z",
+      "channel": "Phoenix Suns vs Atlanta Hawks",
+      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Atlanta Hawks",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3416/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
+      "teamA": {
+        "name": "Phoenix Suns",
+        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
+      },
+      "teamB": {
+        "name": "Atlanta Hawks",
+        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
+      },
+      "sources": []
+    },
+    {
       "id": "22571",
       "slug": "22571",
       "title": "Jacksonville Jaguars vs Pittsburgh Steelers",
@@ -992,90 +960,6 @@
       "teamB": {
         "name": "New York Knicks",
         "logo": "https://img.sofascore.com/api/v1/team/3421/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22576",
-      "slug": "22576",
-      "title": "Memphis Grizzlies vs Golden State Warriors",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-15T01:00:00.000Z",
-      "endTime": "2026-12-15T03:30:00.000Z",
-      "channel": "Memphis Grizzlies vs Golden State Warriors",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "Golden State Warriors",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3415/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3428/image",
-      "teamA": {
-        "name": "Memphis Grizzlies",
-        "logo": "https://img.sofascore.com/api/v1/team/3415/image"
-      },
-      "teamB": {
-        "name": "Golden State Warriors",
-        "logo": "https://img.sofascore.com/api/v1/team/3428/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22577",
-      "slug": "22577",
-      "title": "Chicago Bulls vs Miami Heat",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-15T01:00:00.000Z",
-      "endTime": "2026-12-15T03:30:00.000Z",
-      "channel": "Chicago Bulls vs Miami Heat",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Miami Heat",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3409/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3435/image",
-      "teamA": {
-        "name": "Chicago Bulls",
-        "logo": "https://img.sofascore.com/api/v1/team/3409/image"
-      },
-      "teamB": {
-        "name": "Miami Heat",
-        "logo": "https://img.sofascore.com/api/v1/team/3435/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22578",
-      "slug": "22578",
-      "title": "Dallas Mavericks vs Milwaukee Bucks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-15T01:00:00.000Z",
-      "endTime": "2026-12-15T03:30:00.000Z",
-      "channel": "Dallas Mavericks vs Milwaukee Bucks",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Milwaukee Bucks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3411/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3410/image",
-      "teamA": {
-        "name": "Dallas Mavericks",
-        "logo": "https://img.sofascore.com/api/v1/team/3411/image"
-      },
-      "teamB": {
-        "name": "Milwaukee Bucks",
-        "logo": "https://img.sofascore.com/api/v1/team/3410/image"
       },
       "sources": []
     }
