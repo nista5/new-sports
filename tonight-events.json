@@ -2,14 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:33 PM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T14:30:33.173412Z",
+  "last_update_time": "02:40:21 PM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T14:40:21.098256Z",
   "count": 29,
-  "liveCount": 0,
-  "upcomingCount": 29,
+  "liveCount": 1,
+  "upcomingCount": 28,
   "recentCount": 0,
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "id": "22561",
       "slug": "22561",
@@ -18,11 +17,12 @@
       "sportEmoji": "⚽",
       "eventType": "Saudi Pro League",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "status": "upcoming",
-      "statusLabel": "Upcoming",
+      "status": "live",
+      "statusLabel": "LIVE",
       "startTime": "2026-12-15T14:50:00.000Z",
       "endTime": "2026-12-15T17:10:00.000Z",
       "channel": "Al-Hazem vs Al-Qadsiah",
+      "badge": "LIVE",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
       "homeTeam": "Al-Hazem",
       "awayTeam": "Al-Qadsiah",
@@ -36,8 +36,28 @@
         "name": "Al-Qadsiah",
         "logo": "https://img.sofascore.com/api/v1/team/56027/image"
       },
-      "sources": []
-    },
+      "sources": [
+        {
+          "title": "FOX DEPORTES FHD",
+          "manifestType": "mpd",
+          "drm": true,
+          "streamURL": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "clearKeys": {
+            "d1a163914db8ffad2c3e94f979896a0d": "9728800a3959aafdd5b0bcfbf3768811"
+          },
+          "directPlaybackPreferred": true
+        },
+        {
+          "title": "LOW QUALITY",
+          "manifestType": "hls",
+          "drm": false,
+          "streamURL": "http://193.47.62.59/hls/NDDDAAAaA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "directPlaybackPreferred": true
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "22562",
       "slug": "22562",
