@@ -2,57 +2,13 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:15:22 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T05:15:22.078420Z",
-  "count": 30,
-  "liveCount": 4,
+  "last_update_time": "05:30:25 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T05:30:25.532053Z",
+  "count": 28,
+  "liveCount": 3,
   "upcomingCount": 24,
-  "recentCount": 2,
+  "recentCount": 1,
   "live": [
-    {
-      "id": "22582",
-      "slug": "22582",
-      "title": "Los Angeles Lakers vs New Orleans Pelicans",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "live",
-      "statusLabel": "LIVE",
-      "startTime": "2026-12-15T03:00:00.000Z",
-      "endTime": "2026-12-15T05:30:00.000Z",
-      "channel": "Los Angeles Lakers vs New Orleans Pelicans",
-      "badge": "LIVE",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Los Angeles Lakers",
-      "awayTeam": "New Orleans Pelicans",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3427/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/5539/image",
-      "teamA": {
-        "name": "Los Angeles Lakers",
-        "logo": "https://img.sofascore.com/api/v1/team/3427/image"
-      },
-      "teamB": {
-        "name": "New Orleans Pelicans",
-        "logo": "https://img.sofascore.com/api/v1/team/5539/image"
-      },
-      "sources": [
-        {
-          "title": "HD QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e63144a-3204-4f37-8671-02dc756129e6/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        },
-        {
-          "title": "LOW QUALITY",
-          "manifestType": "hls",
-          "drm": false,
-          "streamURL": "http://193.47.62.44/hls/LLLLAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "directPlaybackPreferred": true
-        }
-      ]
-    },
     {
       "id": "22230",
       "slug": "22230",
@@ -905,58 +861,30 @@
   ],
   "recent": [
     {
-      "id": "22580",
-      "slug": "22580",
-      "title": "Utah Jazz vs Minnesota Timberwolves",
+      "id": "22582",
+      "slug": "22582",
+      "title": "Los Angeles Lakers vs New Orleans Pelicans",
       "sport": "Basketball",
       "sportEmoji": "🏀",
       "eventType": "NBA",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
       "status": "finished",
       "statusLabel": "Finished",
-      "startTime": "2026-12-15T02:00:00.000Z",
-      "endTime": "2026-12-15T04:30:00.000Z",
-      "channel": "Utah Jazz vs Minnesota Timberwolves",
+      "startTime": "2026-12-15T03:00:00.000Z",
+      "endTime": "2026-12-15T05:30:00.000Z",
+      "channel": "Los Angeles Lakers vs New Orleans Pelicans",
       "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Utah Jazz",
-      "awayTeam": "Minnesota Timberwolves",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3434/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3426/image",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "New Orleans Pelicans",
+      "homeLogo": "https://img.sofascore.com/api/v1/team/3427/image",
+      "awayLogo": "https://img.sofascore.com/api/v1/team/5539/image",
       "teamA": {
-        "name": "Utah Jazz",
-        "logo": "https://img.sofascore.com/api/v1/team/3434/image"
+        "name": "Los Angeles Lakers",
+        "logo": "https://img.sofascore.com/api/v1/team/3427/image"
       },
       "teamB": {
-        "name": "Minnesota Timberwolves",
-        "logo": "https://img.sofascore.com/api/v1/team/3426/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22581",
-      "slug": "22581",
-      "title": "Phoenix Suns vs Atlanta Hawks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-15T02:00:00.000Z",
-      "endTime": "2026-12-15T04:30:00.000Z",
-      "channel": "Phoenix Suns vs Atlanta Hawks",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Atlanta Hawks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3416/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3423/image",
-      "teamA": {
-        "name": "Phoenix Suns",
-        "logo": "https://img.sofascore.com/api/v1/team/3416/image"
-      },
-      "teamB": {
-        "name": "Atlanta Hawks",
-        "logo": "https://img.sofascore.com/api/v1/team/3423/image"
+        "name": "New Orleans Pelicans",
+        "logo": "https://img.sofascore.com/api/v1/team/5539/image"
       },
       "sources": []
     }
