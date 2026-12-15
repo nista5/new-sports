@@ -2,12 +2,12 @@
   "succeeded": true,
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:45:22 AM 15-12-2026",
-  "fetched_at_utc": "2026-12-15T04:45:22.110590Z",
-  "count": 32,
+  "last_update_time": "05:00:41 AM 15-12-2026",
+  "fetched_at_utc": "2026-12-15T05:00:41.902676Z",
+  "count": 31,
   "liveCount": 4,
   "upcomingCount": 24,
-  "recentCount": 4,
+  "recentCount": 3,
   "live": [
     {
       "id": "22582",
@@ -985,34 +985,6 @@
       "teamB": {
         "name": "Pittsburgh Steelers",
         "logo": "https://img.sofascore.com/api/v1/team/4345/image"
-      },
-      "sources": []
-    },
-    {
-      "id": "22579",
-      "slug": "22579",
-      "title": "Houston Rockets vs New York Knicks",
-      "sport": "Basketball",
-      "sportEmoji": "🏀",
-      "eventType": "NBA",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "status": "finished",
-      "statusLabel": "Finished",
-      "startTime": "2026-12-15T01:30:00.000Z",
-      "endTime": "2026-12-15T04:00:00.000Z",
-      "channel": "Houston Rockets vs New York Knicks",
-      "banner": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "homeTeam": "Houston Rockets",
-      "awayTeam": "New York Knicks",
-      "homeLogo": "https://img.sofascore.com/api/v1/team/3412/image",
-      "awayLogo": "https://img.sofascore.com/api/v1/team/3421/image",
-      "teamA": {
-        "name": "Houston Rockets",
-        "logo": "https://img.sofascore.com/api/v1/team/3412/image"
-      },
-      "teamB": {
-        "name": "New York Knicks",
-        "logo": "https://img.sofascore.com/api/v1/team/3421/image"
       },
       "sources": []
     }
